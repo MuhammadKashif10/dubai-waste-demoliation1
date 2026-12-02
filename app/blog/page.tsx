@@ -6,7 +6,7 @@ import { breadcrumbLd, pageMetadata } from '@/lib/seo';
 import { site, absoluteUrl } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Blog: Demolition, Removal and Construction Waste Advice',
+  title: 'Demolition and Removal Advice for Dubai Projects',
   description: 'Practical notes on demolition, removal and construction waste in Dubai, written to help you plan a job and describe it clearly.',
   path: '/blog',
   image: posts[0].image,

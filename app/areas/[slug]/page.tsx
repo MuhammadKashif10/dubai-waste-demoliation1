@@ -1,11 +1,11 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import JsonLd from '@/components/JsonLd';
-import { Breadcrumbs } from '@/components/Blocks';
-import { areas, getArea, nearbyAreas } from '@/lib/areas';
-import { services } from '@/lib/services';
+import { Breadcrumbs, ContactButtons } from '@/components/Blocks';
+import { areas, getArea, getAreaGroup, nearbyAreas } from '@/lib/areas';
+import { groups, servicesInGroup } from '@/lib/services';
 import { breadcrumbLd, pageMetadata, serviceLd } from '@/lib/seo';
+import { site } from '@/lib/site';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: Props) {
   const a = getArea(slug);
   if (!a) return {};
   return pageMetadata({
-    title: `Demolition and Waste Services in ${a.name}, Dubai`,
-    description: `Removal, demolition and construction waste services for projects in ${a.name}, Dubai: tile and stone removal, strip-outs, wall, roof and building demolition, and waste collection.`,
+    title: `Demolition and Removal in ${a.name}, Dubai`,
+    description: `Tile, marble and ceiling removal, strip-outs, demolition and waste collection in ${a.name}, Dubai. Call or WhatsApp ${site.phone}.`,
     path: `/areas/${a.slug}`,
     image: '/media/services-header.jpg',
   });
@@ -33,14 +33,16 @@ export default async function AreaPage({ params }: Props) {
   if (!a) notFound();
   const path = `/areas/${a.slug}`;
   const near = nearbyAreas(a);
+  const group = getAreaGroup(a.group);
+  const waMessage = `Hello, I'd like to ask about a project in ${a.name}, Dubai.`;
 
   return (
     <main className="ruled">
       <JsonLd
         data={[
           serviceLd({
-            name: `Demolition and waste services in ${a.name}`,
-            summary: `Removal, demolition and construction waste services for projects in ${a.name}, Dubai.`,
+            name: `Demolition and removal services in ${a.name}`,
+            summary: a.intro,
             path,
             image: '/media/services-header.jpg',
             areaName: a.name,
@@ -56,43 +58,71 @@ export default async function AreaPage({ params }: Props) {
         <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Areas', href: '/areas' }, { name: a.name }]} />
       </div>
       <section className="sec" style={{ paddingTop: 64, paddingBottom: 56 }}>
-        <div className="wrap grid" style={{ rowGap: 24, alignItems: 'end' }}>
-          <h1 className="disp h-l tf" style={{ gridColumn: '1 / span 8', maxWidth: '12em' }}>
-            Demolition and waste services in {a.name}
-          </h1>
-          <p className="tf" style={{ gridColumn: '9 / span 4', fontSize: 20 }}>
-            {a.intro ?? `Removal, demolition and construction waste services for projects in ${a.name}, Dubai.`}
-          </p>
+        <div className="wrap grid" style={{ rowGap: 32, alignItems: 'end' }}>
+          <div className="tf" style={{ gridColumn: '1 / span 7' }}>
+            <p className="small" style={{ marginBottom: 16 }}>
+              {a.group}
+            </p>
+            <h1 className="disp h-l" style={{ maxWidth: '12em' }}>
+              Demolition and removal in {a.name}
+            </h1>
+          </div>
+          <div className="tf" style={{ gridColumn: '8 / span 5' }}>
+            <p className="answer">{a.intro}</p>
+            <div style={{ marginTop: 28 }}>
+              <ContactButtons message={waMessage} />
+            </div>
+          </div>
         </div>
       </section>
-      <div className="wrap">
-        <Image className="ph band" src="/media/services-header.jpg" alt="Large empty concrete floor with rows of columns in soft daylight" width={1376} height={768} sizes="100vw" priority />
-      </div>
-      <section className="sec" style={{ paddingTop: 72 }}>
+      <section className="sec" style={{ paddingTop: 0 }}>
         <div className="wrap grid" style={{ rowGap: 56 }}>
           <div className="tf" style={{ gridColumn: '1 / span 7' }}>
-            <h2 className="sub" style={{ fontSize: 24, marginBottom: 8 }}>
+            {group && (
+              <div style={{ borderTop: '1px solid var(--color-ink)', paddingTop: 24, marginBottom: 56 }}>
+                <h2 className="disp h-s" style={{ marginBottom: 20 }}>
+                  {group.planning.heading}
+                </h2>
+                <ul className="ticks">
+                  {group.planning.points.map((p) => (
+                    <li key={p}>{p}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            <h2 className="disp h-s" style={{ marginBottom: 8 }}>
               Services in {a.name}
             </h2>
             <p className="muted" style={{ marginBottom: 20, maxWidth: '34em' }}>
-              All eight services are available for projects in this area.
+              Every service is available for projects in {a.name}.
             </p>
-            <ul className="list closed">
-              {services.map((s) => (
-                <li key={s.slug}>
-                  <Link className="plain" href={`/services/${s.slug}`} style={{ padding: '14px 0' }}>
-                    <span className="t" style={{ fontWeight: 600 }}>
-                      {s.name}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            {groups.map((g) => (
+              <div key={g.key} style={{ marginBottom: 24 }}>
+                <h3 className="small" style={{ fontWeight: 600, margin: '0 0 4px' }}>
+                  {g.label}
+                </h3>
+                <ul className="list closed">
+                  {servicesInGroup(g.key).map((s) => (
+                    <li key={s.slug}>
+                      <Link className="plain" href={`/services/${s.slug}`} style={{ padding: '14px 0' }}>
+                        <span className="t" style={{ fontWeight: 600 }}>
+                          {s.name}
+                        </span>
+                        <span className="muted" style={{ display: 'block', fontSize: 16 }}>
+                          {s.summary}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
             <div className="prose">
-              <h2>What to tell us about the project</h2>
+              <h2>What to tell us about a project in {a.name}</h2>
               <ul>
-                <li>The building or community name, and the floor or unit if relevant</li>
+                <li>The building or community name, and the floor or unit number if relevant</li>
                 <li>What needs to come out, and what should stay</li>
+                <li>Any building or community rules you already know about, such as permits, working hours or lift bookings</li>
                 <li>Whether you also need the construction waste cleared</li>
                 <li>Any date you are working to</li>
               </ul>
@@ -104,11 +134,14 @@ export default async function AreaPage({ params }: Props) {
                 A project in {a.name}?
               </h2>
               <p className="muted" style={{ margin: '12px 0 24px', fontSize: 17 }}>
-                Send the details through the enquiry form.
+                Call or WhatsApp with the details and a few photos.
               </p>
-              <Link className="btn" href={`/contact?area=${a.slug}`}>
-                Discuss a project
-              </Link>
+              <ContactButtons message={waMessage} compact />
+              <p style={{ marginTop: 16 }}>
+                <Link href={`/contact?area=${a.slug}`} style={{ fontWeight: 600 }}>
+                  Use the enquiry form
+                </Link>
+              </p>
             </div>
             <nav aria-labelledby="near-h" style={{ borderTop: '1px solid var(--color-ink)', paddingTop: 20 }}>
               <h2 id="near-h" style={{ fontSize: 17, fontWeight: 600, margin: '0 0 12px' }}>

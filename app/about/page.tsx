@@ -1,14 +1,15 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import JsonLd from '@/components/JsonLd';
-import { Breadcrumbs, EnquiryBand } from '@/components/Blocks';
+import { Breadcrumbs, EnquiryBand, Process } from '@/components/Blocks';
 import { groups, servicesInGroup } from '@/lib/services';
 import { breadcrumbLd, pageMetadata } from '@/lib/seo';
-import { site } from '@/lib/site';
+import { site, telHref } from '@/lib/site';
+import { areaGroups } from '@/lib/areas';
 
 export const metadata = pageMetadata({
   title: 'About Us',
-  description: `${site.name} carries out demolition, removal and post-demolition construction-waste work in Dubai, from single finishes to whole buildings.`,
+  description: `${site.name} handles demolition, removal and construction waste across Dubai, from single finishes to whole buildings. Call or WhatsApp ${site.phone}.`,
   path: '/about',
   image: '/media/about-portrait.jpg',
 });
@@ -43,11 +44,20 @@ export default function AboutPage() {
             <p className="muted" style={{ marginTop: 24, maxWidth: '34em' }}>
               Jobs range from removing a single finish, such as floor tiles, stone or a false ceiling, to taking down walls, roofs and whole buildings. The construction waste that demolition produces can be collected, transported and disposed of as part of the same enquiry.
             </p>
+            <p className="muted" style={{ marginTop: 16, maxWidth: '34em' }}>
+              Work covers apartments, villas, offices, shops and commercial and industrial buildings across Dubai, from the older districts around the Creek to the towers of Business Bay and Dubai Marina, the villa communities and the industrial areas of Al Quoz and Jebel Ali.
+            </p>
             <dl style={{ margin: '48px 0 0', display: 'grid', gridTemplateColumns: '160px minmax(0, 1fr)', borderTop: '1px solid var(--color-rule)' }}>
               <dt className="muted" style={{ padding: '14px 0', borderBottom: '1px solid var(--color-rule)' }}>Location</dt>
               <dd style={{ margin: 0, padding: '14px 0', borderBottom: '1px solid var(--color-rule)' }}>Dubai</dd>
-              <dt className="muted" style={{ padding: '14px 0', borderBottom: '1px solid var(--color-rule)' }}>Website</dt>
-              <dd style={{ margin: 0, padding: '14px 0', borderBottom: '1px solid var(--color-rule)' }}>{site.domain}</dd>
+              <dt className="muted" style={{ padding: '14px 0', borderBottom: '1px solid var(--color-rule)' }}>Service area</dt>
+              <dd style={{ margin: 0, padding: '14px 0', borderBottom: '1px solid var(--color-rule)' }}>
+                <Link href="/areas">{areaGroups.join(', ')}</Link>
+              </dd>
+              <dt className="muted" style={{ padding: '14px 0', borderBottom: '1px solid var(--color-rule)' }}>Phone and WhatsApp</dt>
+              <dd style={{ margin: 0, padding: '14px 0', borderBottom: '1px solid var(--color-rule)' }}>
+                <a href={telHref}>{site.phone}</a>
+              </dd>
             </dl>
           </div>
         </div>
@@ -76,6 +86,11 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <div className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <Process />
+        </div>
+      </div>
       <EnquiryBand />
     </main>
   );

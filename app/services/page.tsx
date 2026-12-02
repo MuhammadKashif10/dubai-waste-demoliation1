@@ -4,11 +4,12 @@ import JsonLd from '@/components/JsonLd';
 import { Breadcrumbs, EnquiryBand } from '@/components/Blocks';
 import { groups, services, servicesInGroup } from '@/lib/services';
 import { breadcrumbLd, itemListLd, pageMetadata } from '@/lib/seo';
+import { site } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Demolition, Removal and Waste Services in Dubai',
+  title: 'Demolition and Removal Services in Dubai',
   description:
-    'Eight services in Dubai: tile, marble, granite and ceiling removal, wall, roof, interior and building demolition, and construction waste collection and disposal.',
+    `Tile, marble and ceiling removal, wall, roof and building demolition, strip-outs and waste collection across Dubai. Call or WhatsApp ${site.phone}.`,
   path: '/services',
   image: '/media/services-header.jpg',
 });
@@ -31,7 +32,7 @@ export default function ServicesPage() {
       <section className="sec" aria-labelledby="svc-h" style={{ paddingTop: 72, paddingBottom: 72 }}>
         <div className="wrap grid" style={{ rowGap: 24, alignItems: 'end' }}>
           <h1 id="svc-h" className="disp h-xl tf" style={{ gridColumn: '1 / span 6' }}>
-            Services
+            Services in Dubai
           </h1>
           <p className="tf" style={{ gridColumn: '7 / span 5', fontSize: 20 }}>
             Eight services in Dubai, from removing a single finish to demolishing a building, plus clearing the construction waste afterwards.
@@ -66,7 +67,7 @@ export default function ServicesPage() {
           </section>
         ))}
       </div>
-      <EnquiryBand heading="Not sure which one you need?" text="Describe the job in your own words. The enquiry form has a “Not sure yet” option." />
+      <EnquiryBand heading="Not sure which one you need?" text="Describe the job in your own words, or send a few photos on WhatsApp. The enquiry form also has a “Not sure yet” option." />
     </main>
   );
 }

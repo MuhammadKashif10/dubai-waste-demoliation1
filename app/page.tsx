@@ -4,17 +4,18 @@ import Image from 'next/image';
 import { preload } from 'react-dom';
 import HeroVideo from '@/components/HeroVideo';
 import JsonLd from '@/components/JsonLd';
-import { EnquiryBand, PostRow, ServiceItem } from '@/components/Blocks';
-import { groups, servicesInGroup, services } from '@/lib/services';
+import { ContactButtons, EnquiryBand, FaqList, PostRow, Process, ServiceItem } from '@/components/Blocks';
+import { generalFaqs, groups, servicesInGroup, services } from '@/lib/services';
 import { posts } from '@/lib/posts';
 import { itemListLd, pageMetadata } from '@/lib/seo';
 import { site } from '@/lib/site';
 
 const homeTitle = `Demolition and Waste Services in Dubai | ${site.name}`;
+const homeDescription = `Tile, marble and ceiling removal, strip-outs, wall, roof and building demolition, and construction waste collection across Dubai. Call or WhatsApp ${site.phone}.`;
 
 // `absolute` stops the layout's title template from adding the brand a second time.
 export const metadata: Metadata = {
-  ...pageMetadata({ title: homeTitle, description: site.description, path: '/' }),
+  ...pageMetadata({ title: homeTitle, description: homeDescription, path: '/' }),
   title: { absolute: homeTitle },
 };
 
@@ -33,21 +34,27 @@ export default function HomePage() {
 
       <section aria-labelledby="hero-h" style={{ overflow: 'hidden' }}>
         <div className="wrap grid">
-          <div className="tf sec" style={{ gridColumn: '1 / span 7', paddingTop: 120, paddingBottom: 120, paddingRight: 32, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+          <div className="tf hero-copy" style={{ gridColumn: '1 / span 7' }}>
             <h1 id="hero-h" className="disp h-xl" style={{ maxWidth: '9em' }}>
-              Demolition and waste services in Dubai.
+              Demolition and waste services in Dubai
             </h1>
             <p className="lead" style={{ marginTop: 32 }}>
-              Tile, stone and ceiling removal, interior strip-outs, wall, roof and building demolition, and clearing the construction waste once the work is done.
+              Tile, marble and ceiling removal, interior strip-outs, wall, roof and building demolition, and collection of the construction waste once the work is done, for apartments, villas, offices and commercial buildings across Dubai.
             </p>
-            <div className="m-stack" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '16px 32px', marginTop: 44 }}>
-              <Link className="btn" href="/contact">
-                Discuss a project
-              </Link>
+            <div style={{ marginTop: 40 }}>
+              <ContactButtons />
+            </div>
+            <p style={{ marginTop: 20 }}>
               <Link href="/services" style={{ fontWeight: 600 }}>
                 See the services
               </Link>
-            </div>
+              <span className="muted" aria-hidden="true">
+                {' '}·{' '}
+              </span>
+              <Link href="/contact" style={{ fontWeight: 600 }}>
+                Send an enquiry
+              </Link>
+            </p>
           </div>
           <HeroVideo src="/media/hero.mp4" poster="/media/hero-poster.jpg" />
         </div>
@@ -96,7 +103,26 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="sec" aria-labelledby="blog-h">
+      <div className="sec" style={{ paddingBottom: 0 }}>
+        <div className="wrap">
+          <Process headingId="how-h" />
+        </div>
+      </div>
+
+      <div className="sec">
+        <div className="wrap grid" style={{ rowGap: 32 }}>
+          <div className="tf" style={{ gridColumn: '1 / span 4' }}>
+            <p className="muted" style={{ maxWidth: '18em' }}>
+              Short answers to the questions people ask most before booking removal or demolition work in Dubai.
+            </p>
+          </div>
+          <div className="tf" style={{ gridColumn: '5 / span 8' }}>
+            <FaqList faqs={generalFaqs} headingId="faq-h" />
+          </div>
+        </div>
+      </div>
+
+      <section className="sec ruled" aria-labelledby="blog-h">
         <div className="wrap">
           <div className="m-stack" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 16, marginBottom: 40 }}>
             <h2 id="blog-h" className="disp h-m">

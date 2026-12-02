@@ -2,9 +2,11 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import JsonLd from '@/components/JsonLd';
-import { Breadcrumbs } from '@/components/Blocks';
+import { Breadcrumbs, ContactButtons, EnquiryBand, FaqList, Process } from '@/components/Blocks';
 import { getService, groups, services } from '@/lib/services';
+import { getArea, popularAreaSlugs } from '@/lib/areas';
 import { breadcrumbLd, pageMetadata, serviceLd } from '@/lib/seo';
+import { site } from '@/lib/site';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -20,7 +22,7 @@ export async function generateMetadata({ params }: Props) {
   if (!s) return {};
   return pageMetadata({
     title: `${s.shortName} in Dubai`,
-    description: `${s.summary} ${s.name} for projects in Dubai. Send an enquiry with your project details.`,
+    description: `${s.summary} Across Dubai. Call or WhatsApp ${site.phone}.`,
     path: `/services/${s.slug}`,
     image: s.image,
     imageAlt: s.imageAlt,
@@ -32,14 +34,16 @@ export default async function ServicePage({ params }: Props) {
   const s = getService(slug);
   if (!s) notFound();
   const group = groups.find((g) => g.key === s.group)!;
-  const related = s.related.map(getService).filter(Boolean) as NonNullable<ReturnType<typeof getService>>[];
+  const related = s.related.map(getService).filter((x): x is NonNullable<typeof x> => Boolean(x));
+  const popular = popularAreaSlugs.map(getArea).filter((x): x is NonNullable<typeof x> => Boolean(x));
   const path = `/services/${s.slug}`;
+  const waMessage = `Hello, I'd like to ask about ${s.name.toLowerCase()} in Dubai.`;
 
   return (
     <main className="ruled">
       <JsonLd
         data={[
-          serviceLd({ name: s.name, summary: s.summary, path, image: s.image }),
+          serviceLd({ name: s.name, summary: s.answer, path, image: s.image }),
           breadcrumbLd([
             { name: 'Home', path: '/' },
             { name: 'Services', path: '/services' },
@@ -57,23 +61,40 @@ export default async function ServicePage({ params }: Props) {
               {group.label}
             </p>
             <h1 className="disp h-l" style={{ maxWidth: '12em' }}>
-              {s.name}
+              {s.name} in Dubai
             </h1>
-            <p className="lead" style={{ marginTop: 32 }}>
-              {s.summary}
+            <p className="answer" style={{ marginTop: 32 }}>
+              {s.answer}
             </p>
+            <div style={{ marginTop: 32 }}>
+              <ContactButtons message={waMessage} />
+            </div>
             <Image className="ph r-4-3" src={s.image} alt={s.imageAlt} width={1200} height={900} sizes="(max-width: 1023px) 100vw, 55vw" priority style={{ marginTop: 48 }} />
             <div className="prose" style={{ marginTop: 24 }}>
               <h2>What it covers</h2>
               {s.body.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
+              <h2>What can be included</h2>
+            </div>
+            <ul className="ticks" style={{ maxWidth: '38em' }}>
+              {s.includes.map((x) => (
+                <li key={x}>{x}</li>
+              ))}
+            </ul>
+            <div className="prose">
               <h2>What to tell us</h2>
               <ul>
                 {s.enquiry.map((e) => (
                   <li key={e}>{e}</li>
                 ))}
               </ul>
+            </div>
+            <div style={{ marginTop: 64 }}>
+              <Process />
+            </div>
+            <div style={{ marginTop: 64 }}>
+              <FaqList faqs={s.faqs} headingId="faq-h" heading={`${s.shortName}: common questions`} />
             </div>
           </article>
           <aside className="tf" style={{ gridColumn: '9 / span 4', display: 'flex', flexDirection: 'column', gap: 48 }}>
@@ -82,11 +103,14 @@ export default async function ServicePage({ params }: Props) {
                 Ask about this service
               </h2>
               <p className="muted" style={{ margin: '12px 0 24px', fontSize: 17 }}>
-                Send the details of your project through the enquiry form.
+                Call or WhatsApp with the details. Photos help.
               </p>
-              <Link className="btn" href={`/contact?service=${s.slug}`}>
-                Discuss a project
-              </Link>
+              <ContactButtons message={waMessage} compact />
+              <p style={{ marginTop: 16 }}>
+                <Link href={`/contact?service=${s.slug}`} style={{ fontWeight: 600 }}>
+                  Use the enquiry form
+                </Link>
+              </p>
             </div>
             <nav aria-labelledby="rel-h">
               <h2 id="rel-h" style={{ fontSize: 17, fontWeight: 600, margin: '0 0 8px' }}>
@@ -104,14 +128,27 @@ export default async function ServicePage({ params }: Props) {
                 ))}
               </ul>
             </nav>
-            <p>
-              <Link href="/areas" style={{ fontWeight: 600 }}>
-                Areas we cover in Dubai
-              </Link>
-            </p>
+            <nav aria-labelledby="pa-h">
+              <h2 id="pa-h" style={{ fontSize: 17, fontWeight: 600, margin: '0 0 12px' }}>
+                Popular areas
+              </h2>
+              <ul className="list" style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 20px', fontSize: 17 }}>
+                {popular.map((a) => (
+                  <li key={a.slug} style={{ border: 0 }}>
+                    <Link href={`/areas/${a.slug}`}>{a.name}</Link>
+                  </li>
+                ))}
+              </ul>
+              <p style={{ marginTop: 16 }}>
+                <Link href="/areas" style={{ fontWeight: 600 }}>
+                  All areas we cover in Dubai
+                </Link>
+              </p>
+            </nav>
           </aside>
         </div>
       </section>
+      <EnquiryBand heading={`Need ${s.shortName.toLowerCase()}?`} message={waMessage} />
     </main>
   );
 }

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import JsonLd from '@/components/JsonLd';
-import { Breadcrumbs, PostRow } from '@/components/Blocks';
+import { Breadcrumbs, ContactButtons, PostRow } from '@/components/Blocks';
 import { formatDate, getPost, posts, readingMinutes } from '@/lib/posts';
 import { getService } from '@/lib/services';
 import { articleLd, breadcrumbLd, pageMetadata } from '@/lib/seo';
@@ -96,9 +96,12 @@ export default async function PostPage({ params }: Props) {
           <aside className="tf" style={{ gridColumn: '9 / span 4', display: 'flex', flexDirection: 'column', gap: 40 }}>
             <div style={{ borderTop: '1px solid var(--color-ink)', paddingTop: 20 }}>
               <h2 style={{ fontSize: 17, fontWeight: 600, margin: '0 0 12px' }}>Ready to send the details?</h2>
-              <Link className="btn" href="/contact">
-                Discuss a project
-              </Link>
+              <ContactButtons compact />
+              <p style={{ marginTop: 12 }}>
+                <Link href="/contact" style={{ fontWeight: 600 }}>
+                  Use the enquiry form
+                </Link>
+              </p>
             </div>
             <nav aria-labelledby="rs-h" style={{ borderTop: '1px solid var(--color-ink)', paddingTop: 20 }}>
               <h2 id="rs-h" style={{ fontSize: 17, fontWeight: 600, margin: '0 0 8px' }}>

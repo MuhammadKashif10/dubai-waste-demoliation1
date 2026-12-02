@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { site, absoluteUrl } from './site';
+import { areas } from './areas';
+import { services } from './services';
 
 type PageMeta = {
   title: string;
@@ -31,8 +33,11 @@ export function pageMetadata(m: PageMeta): Metadata {
       ...(m.modifiedTime ? { modifiedTime: m.modifiedTime } : {}),
     });
   }
+  // Keep titles within ~60 characters: add the brand suffix (from the layout template)
+  // only when it fits, otherwise send the page title on its own.
+  const withBrand = `${m.title} | ${site.name}`;
   return {
-    title: m.title,
+    title: withBrand.length <= 60 ? m.title : { absolute: m.title },
     description: m.description,
     alternates: { canonical: m.path },
     openGraph: og,
@@ -46,7 +51,10 @@ export function pageMetadata(m: PageMeta): Metadata {
 const orgId = `${site.url}/#organization`;
 const websiteId = `${site.url}/#website`;
 
-/** The business entity. Contact fields are only included once the owner supplies them. */
+/**
+ * The business entity: a service-area business in Dubai. Only verified facts go here;
+ * address, opening hours and profiles are added automatically once set in lib/site.ts.
+ */
 export function organizationLd() {
   return {
     '@context': 'https://schema.org',
@@ -57,9 +65,26 @@ export function organizationLd() {
     logo: absoluteUrl('/brand/logo.svg'),
     image: absoluteUrl(site.ogImage),
     description: site.description,
-    areaServed: { '@type': 'City', name: site.city, containedInPlace: { '@type': 'Country', name: site.country } },
-    ...(site.phone ? { telephone: site.phone } : {}),
-    ...(site.email ? { email: site.email } : {}),
+    telephone: site.phoneE164,
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: site.phoneE164,
+      contactType: 'customer service',
+      areaServed: site.countryCode,
+      availableLanguage: ['English'],
+    },
+    areaServed: [
+      { '@type': 'City', name: site.city, containedInPlace: { '@type': 'Country', name: site.country } },
+      ...areas.map((a) => ({ '@type': 'Place', name: `${a.name}, ${site.city}` })),
+    ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Demolition, removal and construction waste services',
+      itemListElement: services.map((s) => ({
+        '@type': 'Offer',
+        itemOffered: { '@type': 'Service', name: s.name, url: absoluteUrl(`/services/${s.slug}`) },
+      })),
+    },
     ...(site.address
       ? { address: { '@type': 'PostalAddress', ...site.address, addressCountry: site.countryCode } }
       : {}),
