@@ -21,6 +21,7 @@ _Last updated: 2026-12-02_
 ## Decisions
 
 - **2026-12-02: the owner decided to keep all 8 services as they are**, including construction-waste collection and roof and building demolition. No new waste or debris pages were created.
+- **2026-12-02: the owner decided not to deploy to Vercel.** Deployment is left to the owner. The project is a standard Next.js app (`npm run build && npm start`) and runs on any Node 18.18+ host.
 
 ## Still to confirm
 
@@ -28,7 +29,7 @@ _Last updated: 2026-12-02_
 
 ## External tasks (need your accounts)
 
-- **Hosting:** deploy (Vercel or any Node host). Point `dubaidemolitionwaste.com` and `www` at it (`www` redirects to the apex domain).
+- **Hosting:** deploy to a host of your choice (any Node 18.18+ host that runs `npm run build && npm start`). Point `dubaidemolitionwaste.com` and `www` at it (`www` redirects to the apex domain).
 - **Optional webhook:** set `ENQUIRY_WEBHOOK_URL` if you want form submissions delivered somewhere other than WhatsApp.
 - **Google Search Console and Bing Webmaster Tools:** verify the domain: set `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` in hosting (see `.env.example`), no code change needed, then submit `https://dubaidemolitionwaste.com/sitemap.xml`.
 - **Google Business Profile:** create it as a service-area business with exactly the same name and phone. Then add its URL to `site.sameAs`.
