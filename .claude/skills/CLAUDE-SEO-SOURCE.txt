@@ -1,0 +1,2 @@
+Source: https://github.com/AgriciDaniel/claude-seo v2.7.1 @ b209a09 (MIT)
+Installed: 2026-12-02, project scope, skills only (no hooks, agents, Python scripts or paid-API extensions).
