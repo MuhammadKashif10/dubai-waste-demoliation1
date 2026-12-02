@@ -76,6 +76,10 @@ export default async function PostPage({ params }: Props) {
         </div>
         <div className="wrap grid" style={{ rowGap: 56, paddingTop: 64, paddingBottom: 104 }}>
           <div className="tf prose" style={{ gridColumn: '1 / span 7' }}>
+            <div className="answer" style={{ marginBottom: 40 }}>
+              <strong style={{ display: 'block', fontSize: 15, letterSpacing: '0.04em', textTransform: 'uppercase', color: 'var(--color-muted)', marginBottom: 6 }}>In short</strong>
+              {p.answer}
+            </div>
             {p.body.map((b, i) => {
               if (b.type === 'h2') return <h2 key={i}>{b.text}</h2>;
               if (b.type === 'ul')
@@ -86,12 +90,13 @@ export default async function PostPage({ params }: Props) {
                     ))}
                   </ul>
                 );
-              return (
-                <p key={i} style={i === 0 ? { fontSize: 22, lineHeight: 1.5 } : undefined}>
-                  {b.text}
-                </p>
-              );
+              return <p key={i}>{b.text}</p>;
             })}
+            <div className="card" style={{ marginTop: 48 }}>
+              <h2 style={{ marginTop: 0 }}>Planning a job like this in Dubai?</h2>
+              <p className="muted">Call or WhatsApp with the details. Photos are the quickest way to show what needs doing.</p>
+              <ContactButtons />
+            </div>
           </div>
           <aside className="tf" style={{ gridColumn: '9 / span 4', display: 'flex', flexDirection: 'column', gap: 40 }}>
             <div style={{ borderTop: '1px solid var(--color-ink)', paddingTop: 20 }}>

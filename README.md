@@ -66,7 +66,7 @@ These are deliberately left empty. Nothing invented is shown, and none of it goe
 4. **Blog (`lib/posts.ts`)**: review or replace the six draft articles and set `publishedAt` dates.
 5. **Service copy (`lib/services.ts`)**: descriptions are kept general; add confirmed detail (methods, typical jobs, what's included).
 6. **Photography**: the current images and video are AI-generated mood imagery. `/media` is cached for a year, so give replacement photos **new file names**. Do not caption them as company projects; replace them with real project photos when available. Real photos with descriptive alt text help image search.
-7. **Search Console and Bing Webmaster Tools**: verify the domain (add codes in `app/layout.tsx`), then submit `https://dubaidemolitionwaste.com/sitemap.xml`.
+7. **Search Console and Bing Webmaster Tools**: verify the domain (set `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION`, see `.env.example`), then submit `https://dubaidemolitionwaste.com/sitemap.xml`.
 8. **Google Business Profile**: create or claim it with the same name, phone and address as the site. This matters most for "near me" and map results.
 9. **Logo**: the approved SVG uses live text. Outline the wordmark for production and add a reversed version.
 10. **Credentials**: add licences, approvals or certifications only with proof.

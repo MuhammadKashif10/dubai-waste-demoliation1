@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ContactButtons } from '@/components/Blocks';
 
 export const metadata = { title: 'Page not found', robots: { index: false } };
 
@@ -15,6 +16,8 @@ export default function NotFound() {
             <li><Link href="/areas">Areas</Link></li>
             <li><Link href="/contact">Discuss a project</Link></li>
           </ul>
+          <p style={{ marginTop: 32, marginBottom: 16 }}>Or get in touch directly:</p>
+          <ContactButtons />
         </div>
       </section>
     </main>

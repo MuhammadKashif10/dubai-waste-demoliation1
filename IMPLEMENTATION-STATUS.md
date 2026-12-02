@@ -15,6 +15,7 @@ _Last updated: 2026-12-02_
 | 4 · AEO | Answer-first summaries on 8 service and 33 area pages. 29 service FAQs and 5 home-page FAQs, written as conversational questions. A "How a job runs" process section. | Service pages are now about 640–720 words (previously about 300) |
 | 4 · GEO | A unique, factual intro for each of the 33 areas. Planning guidance for each of the 5 property-type groups (towers, villa communities, industrial). Popular-area links on service pages. Consistent name and phone (single source). Generated `/llms.txt`. | Area pages render the area-specific copy |
 | 5 · UX / a11y | Responsive hero spacing, Escape closes the mobile menu (focus returns to the toggle), fixed nav-button styling, mobile call bar with safe-area padding, expanded About page, apple-touch icon | Chrome at 1440 px and 390 px: no horizontal overflow, no console errors |
+| 5 · Round 2 | All 6 blog posts open with an "In short" answer and end with a call/WhatsApp CTA. The 404 page has contact buttons. The unused Bodoni 400 weight was removed (one less font file). A 512 px PNG logo (`/logo.png`) is used in the Organization schema. | Smoke test: 0 issues. `/logo.png` is 200 image/png. The 404 page shows the tel link. |
 | 7 · Production | ESLint 9 flat config (`npm run lint` passes). `npm run typecheck` added. `outputFileTracingRoot` fixes the workspace-root warning. A PostCSS override clears `npm audit` (0 vulnerabilities). Security headers (nosniff, referrer policy, frame options, permissions policy, HSTS). `robots.txt` cleaned up. README fixed. | `next build`: 63 static pages, no warnings. Headers confirmed on `next start`. |
 
 ## Blocked / needs your decision
@@ -27,7 +28,7 @@ _Last updated: 2026-12-02_
 
 - **Hosting:** deploy (Vercel or any Node host). Point `dubaidemolitionwaste.com` and `www` at it (`www` redirects to the apex domain).
 - **Optional webhook:** set `ENQUIRY_WEBHOOK_URL` if you want form submissions delivered somewhere other than WhatsApp.
-- **Google Search Console and Bing Webmaster Tools:** verify the domain (codes go in `app/layout.tsx` → `verification`), then submit `https://dubaidemolitionwaste.com/sitemap.xml`.
+- **Google Search Console and Bing Webmaster Tools:** verify the domain: set `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` in hosting (see `.env.example`), no code change needed, then submit `https://dubaidemolitionwaste.com/sitemap.xml`.
 - **Google Business Profile:** create it as a service-area business with exactly the same name and phone. Then add its URL to `site.sameAs`.
 - **Content the owner must supply:** real project photos (use new file names, because `/media` is cached for a year), blog publish dates (`publishedAt`), opening hours, and any licences or approvals (only with proof).
 - **After launch:** check Core Web Vitals field data (PageSpeed Insights or CrUX) and Rich Results Test on the live URLs. None of this could be measured before deployment.

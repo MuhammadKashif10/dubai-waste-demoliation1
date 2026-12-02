@@ -10,7 +10,7 @@ import './globals.css';
 
 const display = Bodoni_Moda({
   subsets: ['latin'],
-  weight: ['400', '500'],
+  weight: ['500'], // display type only uses 500
   display: 'swap',
   variable: '--font-display',
 });
@@ -44,8 +44,15 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
   },
   formatDetection: { telephone: false, email: false, address: false },
-  // OWNER: add Google Search Console / Bing verification codes here once the site is live.
-  // verification: { google: 'xxxx', other: { 'msvalidate.01': 'xxxx' } },
+  // Search Console / Bing verification: set the env vars in hosting (see .env.example); no code change needed.
+  ...(process.env.GOOGLE_SITE_VERIFICATION || process.env.BING_SITE_VERIFICATION
+    ? {
+        verification: {
+          ...(process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : {}),
+          ...(process.env.BING_SITE_VERIFICATION ? { other: { 'msvalidate.01': process.env.BING_SITE_VERIFICATION } } : {}),
+        },
+      }
+    : {}),
 };
 
 export const viewport: Viewport = {

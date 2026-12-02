@@ -5,6 +5,8 @@ export type Post = {
   title: string;
   category: 'Planning' | 'Removal' | 'Demolition' | 'Construction waste';
   excerpt: string;
+  /** Answer-first summary shown at the top of the article ("In short"). */
+  answer: string;
   image: string;
   imageAlt: string;
   /** OWNER TO PROVIDE: ISO date (YYYY-MM-DD). Posts without a date show no date and send none to search engines. */
@@ -24,6 +26,7 @@ export const posts: Post[] = [
     title: 'What to include in a demolition enquiry',
     category: 'Planning',
     excerpt: 'The plain details that make a first conversation about demolition or removal quicker and more useful.',
+    answer: "A useful demolition enquiry covers five things: where the property is in Dubai and what type it is, what needs to come out and what stays, roughly how big the area is, whether the waste must be collected, and any date you are working to. Photos help, and drawings are optional.",
     image: '/media/blog-enquiry.jpg',
     imageAlt: 'Architectural floor plan and pencils on a concrete surface',
     publishedAt: null,
@@ -50,6 +53,7 @@ export const posts: Post[] = [
     title: 'Strip-out or demolition: which does your project need?',
     category: 'Planning',
     excerpt: 'The difference between clearing an interior and taking down structure, and why it matters when you describe a job.',
+    answer: "A strip-out removes what is fitted inside a space, such as finishes, ceilings, partitions and fixtures, and the building stays. Demolition takes down structure, such as a roof, a wing or a whole building. Many projects need both. If you are unsure, describe the end result you need.",
     image: '/media/blog-stripout.jpg',
     imageAlt: 'View through a doorway from a stripped concrete interior to open sky',
     publishedAt: null,
@@ -71,6 +75,7 @@ export const posts: Post[] = [
     title: 'Before marble and granite come up',
     category: 'Removal',
     excerpt: 'Questions worth settling before natural stone is removed: what is being replaced, what stays, and where the stone goes.',
+    answer: "Before marble or granite is removed, settle four things: what will replace it, exactly where removal stops, which surfaces are involved (floors, walls, stairs, thresholds), and whether the removed stone should be collected and disposed of as part of the same job.",
     image: '/media/blog-marble.jpg',
     imageAlt: 'White marble tile meeting a strip of bare screed',
     publishedAt: null,
@@ -92,6 +97,7 @@ export const posts: Post[] = [
     title: 'Planning for construction waste before work starts',
     category: 'Construction waste',
     excerpt: 'Why it helps to decide early who collects, transports and disposes of the waste a demolition produces.',
+    answer: "Plan demolition waste before work starts. Decide who collects it, check site access and building rules for loading, give a rough idea of the volume by describing what is being removed, and set the date the site must be clear by.",
     image: '/media/blog-waste.jpg',
     imageAlt: 'Small pile of broken concrete on a swept floor inside an empty building',
     publishedAt: null,
@@ -113,6 +119,7 @@ export const posts: Post[] = [
     title: 'Partial demolition: when part of a building stays',
     category: 'Demolition',
     excerpt: 'How to describe a job where some of a structure is kept and the rest comes down.',
+    answer: "For partial demolition, describe what stays as clearly as what goes. Say where the boundary sits (a wall, a floor level or a column line), whether the remaining part will be in use during the work, and whether the waste should be collected.",
     image: '/media/blog-partial.jpg',
     imageAlt: 'Concrete building with one wing removed beside an open, level plot',
     publishedAt: null,
@@ -134,6 +141,7 @@ export const posts: Post[] = [
     title: 'Taking down a false ceiling during a refit',
     category: 'Removal',
     excerpt: 'What to think about when a false ceiling is removed as part of a wider interior project.',
+    answer: "When a false ceiling comes down during a refit, say whether all of it or only some areas are being removed, what sits above it (lighting, ducts and other services) and whether any of that stays, and what other interior work follows, so everything can be planned together.",
     image: '/media/blog-ceiling.jpg',
     imageAlt: 'Exposed concrete ceiling slab with part of a suspended ceiling grid still in place',
     publishedAt: null,

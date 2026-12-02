@@ -39,6 +39,13 @@ Findings are referenced by their ID in `SEO-AUDIT.md`. Progress and blockers are
 - [x] Apple touch icon (T6)
 - [x] Security headers (T4)
 
+## Phase 5b: Follow-up improvements
+- [x] Blog posts: answer-first "In short" summaries and a contact CTA
+- [x] 404 page contact buttons
+- [x] Remove the unused display font weight
+- [x] PNG logo for structured data
+- [x] Verification codes from env vars, plus `.env.example`
+
 ## Phase 6: Content accuracy
 - [x] Review all copy. No invented credentials, reviews, addresses, prices or timings.
 - [x] No new waste or debris pages created

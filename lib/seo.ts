@@ -62,7 +62,7 @@ export function organizationLd() {
     '@id': orgId,
     name: site.name,
     url: site.url,
-    logo: absoluteUrl('/brand/logo.svg'),
+    logo: { '@type': 'ImageObject', url: absoluteUrl('/logo.png'), width: 512, height: 512 },
     image: absoluteUrl(site.ogImage),
     description: site.description,
     telephone: site.phoneE164,

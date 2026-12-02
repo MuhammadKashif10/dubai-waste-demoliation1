@@ -621,6 +621,7 @@ fieldset.field {
 }
 .step-n {
   font-family: var(--font-display), Georgia, serif;
+  font-weight: 500;
   font-size: 28px;
   line-height: 1;
   color: var(--color-steel-deep);
