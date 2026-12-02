@@ -49,7 +49,7 @@ Findings are referenced by their ID in `SEO-AUDIT.md`. Progress and blockers are
 ## Phase 6: Content accuracy
 - [x] Review all copy. No invented credentials, reviews, addresses, prices or timings.
 - [x] No new waste or debris pages created
-- [ ] **Decision needed:** keep or remove the existing construction-waste service (see status file)
+- [x] Decision: keep all 8 existing services (owner, 2026-12-02)
 - [ ] **Owner:** blog publish dates, real project photos
 
 ## Phase 7: Production readiness

@@ -18,11 +18,13 @@ _Last updated: 2026-12-02_
 | 5 · Round 2 | All 6 blog posts open with an "In short" answer and end with a call/WhatsApp CTA. The 404 page has contact buttons. The unused Bodoni 400 weight was removed (one less font file). A 512 px PNG logo (`/logo.png`) is used in the Organization schema. | Smoke test: 0 issues. `/logo.png` is 200 image/png. The 404 page shows the tel link. |
 | 7 · Production | ESLint 9 flat config (`npm run lint` passes). `npm run typecheck` added. `outputFileTracingRoot` fixes the workspace-root warning. A PostCSS override clears `npm audit` (0 vulnerabilities). Security headers (nosniff, referrer policy, frame options, permissions policy, HSTS). `robots.txt` cleaned up. README fixed. | `next build`: 63 static pages, no warnings. Headers confirmed on `next start`. |
 
-## Blocked / needs your decision
+## Decisions
 
-1. **Construction-waste service.** Your brief says not to create pages for construction or demolition waste. No new ones were created. The existing service *Post-demolition construction waste collection, transportation and disposal* (owner-supplied, and part of the domain name) has been **kept**. If it should go, remove it from `lib/services.ts` and the page, sitemap, schema and links update automatically. Waste is also mentioned in the home copy and the blog post "Planning for construction waste".
-2. **Building and roof demolition.** Your brief mentions "light demolition and dismantling". If the business does not take on full building or roof demolition, those two services should be removed in the same way.
-3. **Process wording.** The "How a job runs" steps and the FAQ answers describe a typical workflow, with no prices, timings or credentials. Please confirm they match how you actually work (`components/Blocks.tsx`, `lib/services.ts`).
+- **2026-12-02: the owner decided to keep all 8 services as they are**, including construction-waste collection and roof and building demolition. No new waste or debris pages were created.
+
+## Still to confirm
+
+1. **Process wording.** The "How a job runs" steps and the FAQ answers describe a typical workflow, with no prices, timings or credentials. Please confirm they match how you actually work (`components/Blocks.tsx`, `lib/services.ts`).
 
 ## External tasks (need your accounts)
 
