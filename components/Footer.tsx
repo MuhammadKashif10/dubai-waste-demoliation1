@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { site } from '@/lib/site';
+import { site, telHref, whatsappHref } from '@/lib/site';
 import { services } from '@/lib/services';
 
 export default function Footer() {
@@ -8,12 +8,21 @@ export default function Footer() {
       <div className="wrap grid sec" style={{ paddingTop: 64, paddingBottom: 40, rowGap: 40, alignItems: 'start' }}>
         <div className="tf" style={{ gridColumn: '1 / span 4' }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/logo.svg" alt="Dubai Demolition Waste" width={358} height={104} style={{ display: 'block', height: 104, width: 'auto', marginLeft: -22 }} />
+          <img src="/brand/logo.svg" alt={site.name} width={358} height={104} loading="lazy" style={{ display: 'block', height: 104, width: 'auto', marginLeft: -22 }} />
           <p style={{ marginTop: 16, maxWidth: '22em' }}>
-            Demolition, removal and construction waste services in {site.city}, {site.country}.
+            Demolition, removal and construction waste services across {site.city}, {site.country}.
           </p>
-          {site.phone && <p style={{ marginTop: 12 }}><a href={`tel:${site.phone.replace(/\s/g, '')}`}>{site.phone}</a></p>}
-          {site.email && <p><a href={`mailto:${site.email}`}>{site.email}</a></p>}
+          <p style={{ marginTop: 16 }}>
+            <span className="small" style={{ display: 'block' }}>Call or WhatsApp</span>
+            <a href={telHref} style={{ fontSize: 22, fontWeight: 600 }}>
+              {site.phone}
+            </a>
+          </p>
+          <p style={{ marginTop: 8 }}>
+            <a href={whatsappHref()} target="_blank" rel="noopener noreferrer">
+              Message on WhatsApp<span className="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </p>
         </div>
         <nav className="tf" aria-label="Services" style={{ gridColumn: '6 / span 4' }}>
           <p className="small" style={{ marginBottom: 12, fontWeight: 600 }}>Services</p>
@@ -49,7 +58,7 @@ export default function Footer() {
       <div className="wrap" style={{ paddingBottom: 32 }}>
         <div className="bottom small m-stack">
           <span>© {new Date().getFullYear()} {site.name}</span>
-          <span>{site.domain}</span>
+          <span>Serving all of {site.city}</span>
         </div>
       </div>
     </footer>

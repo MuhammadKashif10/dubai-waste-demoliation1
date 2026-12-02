@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Bodoni_Moda, Source_Sans_3 } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import MobileContactBar from '@/components/MobileContactBar';
 import JsonLd from '@/components/JsonLd';
 import { site } from '@/lib/site';
 import { organizationLd, websiteLd } from '@/lib/seo';
@@ -66,6 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </div>
         <Footer />
+        <MobileContactBar />
       </body>
     </html>
   );

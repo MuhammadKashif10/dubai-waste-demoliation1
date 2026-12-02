@@ -10,20 +10,30 @@ export const site = {
   countryCode: 'AE',
   ogImage: '/og.jpg',
 
+  // Business phone: the only public contact channel (call and WhatsApp).
+  // Keep the display format and E.164 form in step if it ever changes.
+  phone: '+971 55 765 1866',
+  phoneE164: '+971557651866',
+
   // OWNER TO PROVIDE. Leave as null until confirmed; nothing is shown or added to
   // structured data while a value is null.
-  phone: null as string | null, // e.g. '+971 4 000 0000'
-  email: null as string | null,
-  whatsapp: null as string | null,
   address: null as null | {
     streetAddress: string;
     addressLocality: string;
     postalCode?: string;
   },
   openingHours: null as string[] | null, // e.g. ['Mo-Sa 08:00-18:00']
-  sameAs: [] as string[], // social profile URLs, once they exist
+  sameAs: [] as string[], // social and Google Business Profile URLs, once they exist
 };
 
 export function absoluteUrl(path = '/') {
   return new URL(path, site.url).toString();
+}
+
+/** `tel:` link in E.164 form (no spaces), e.g. tel:+971557651866 */
+export const telHref = `tel:${site.phoneE164}`;
+
+/** WhatsApp click-to-chat link. wa.me takes the number without "+" or spaces. */
+export function whatsappHref(message = `Hello, I'd like to ask about a project in Dubai.`) {
+  return `https://wa.me/${site.phoneE164.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
 }

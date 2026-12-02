@@ -5,10 +5,11 @@ import { NextResponse } from 'next/server';
  *
  * OWNER TO CONFIGURE: set ENQUIRY_WEBHOOK_URL to wherever enquiries should go
  * (for example a Zapier/Make webhook, a CRM endpoint, or an email-sending service).
- * Until it is set, production requests return an error so the site never tells a
- * visitor their enquiry was sent when it was not.
+ * Until it is set, production requests answer with `fallback: 'whatsapp'` and the form
+ * hands the same details over to WhatsApp, so the site never tells a visitor their
+ * enquiry was sent when it was not.
  */
-const MAX = { name: 120, method: 10, contact: 160, service: 120, location: 160, details: 4000 } as const;
+const MAX = { name: 120, method: 10, contact: 40, service: 120, location: 160, details: 4000 } as const;
 type Field = keyof typeof MAX;
 
 export async function POST(req: Request) {
@@ -41,7 +42,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: true, delivered: false });
     }
     return NextResponse.json(
-      { error: 'Enquiries cannot be sent from the website yet. Please try again later.' },
+      { error: 'Online enquiries are not connected yet.', fallback: 'whatsapp' },
       { status: 503 },
     );
   }
@@ -54,7 +55,7 @@ export async function POST(req: Request) {
     });
     if (!res.ok) throw new Error(String(res.status));
   } catch {
-    return NextResponse.json({ error: 'The enquiry could not be sent. Please try again in a moment.' }, { status: 502 });
+    return NextResponse.json({ error: 'The enquiry could not be sent online.', fallback: 'whatsapp' }, { status: 502 });
   }
 
   return NextResponse.json({ ok: true });
