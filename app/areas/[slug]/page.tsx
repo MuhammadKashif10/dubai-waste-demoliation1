@@ -5,7 +5,7 @@ import { Breadcrumbs, ContactButtons } from '@/components/Blocks';
 import { areas, getArea, getAreaGroup, nearbyAreas } from '@/lib/areas';
 import { groups, servicesInGroup } from '@/lib/services';
 import { breadcrumbLd, pageMetadata, serviceLd } from '@/lib/seo';
-import { site } from '@/lib/site';
+import { reviewedLabel, site } from '@/lib/site';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -91,7 +91,7 @@ export default async function AreaPage({ params }: Props) {
               </div>
             )}
             <h2 className="disp h-s" style={{ marginBottom: 8 }}>
-              Services in {a.name}
+              Which services are available in {a.name}?
             </h2>
             <p className="muted" style={{ marginBottom: 20, maxWidth: '34em' }}>
               Every service is available for projects in {a.name}.
@@ -118,7 +118,7 @@ export default async function AreaPage({ params }: Props) {
               </div>
             ))}
             <div className="prose">
-              <h2>What to tell us about a project in {a.name}</h2>
+              <h2>What should I tell you about a project in {a.name}?</h2>
               <ul>
                 <li>The building or community name, and the floor or unit number if relevant</li>
                 <li>What needs to come out, and what should stay</li>
@@ -127,6 +127,9 @@ export default async function AreaPage({ params }: Props) {
                 <li>Any date you are working to</li>
               </ul>
             </div>
+            <p className="small muted" style={{ marginTop: 40 }}>
+              Last reviewed {reviewedLabel}
+            </p>
           </div>
           <aside className="tf" style={{ gridColumn: '9 / span 4', display: 'flex', flexDirection: 'column', gap: 48 }}>
             <div className="card">

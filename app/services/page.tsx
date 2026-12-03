@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import JsonLd from '@/components/JsonLd';
 import { Breadcrumbs, EnquiryBand } from '@/components/Blocks';
-import { groups, services, servicesInGroup } from '@/lib/services';
+import { getService, groups, services, servicesInGroup } from '@/lib/services';
 import { breadcrumbLd, itemListLd, pageMetadata } from '@/lib/seo';
 import { site } from '@/lib/site';
 
@@ -13,6 +13,18 @@ export const metadata = pageMetadata({
   path: '/services',
   image: '/media/services-header.jpg',
 });
+
+/** Plain-language situations mapped to the service that fits. Used for the "Which service do I need?" table. */
+const chooser: { situation: string; slug: string }[] = [
+  { situation: 'Old floor or wall tiles need to come up before retiling', slug: 'floor-and-wall-tile-removal' },
+  { situation: 'Marble or granite is being replaced on floors, walls or stairs', slug: 'marble-and-granite-removal' },
+  { situation: 'A gypsum or tile-and-grid false ceiling has to come down for a refit', slug: 'ceiling-and-false-ceiling-removal' },
+  { situation: 'Internal walls or partitions are in the way of a new layout', slug: 'wall-and-partition-demolition' },
+  { situation: 'A whole unit has to be cleared for a new fit-out or a lease handback', slug: 'interior-demolition-and-strip-out' },
+  { situation: 'All or part of a roof is coming off, for example before an extension', slug: 'roof-demolition' },
+  { situation: 'An extension, annex or the whole building is being taken down', slug: 'partial-and-complete-building-demolition' },
+  { situation: 'Debris is left on site after demolition or removal work', slug: 'construction-waste-collection-transportation-disposal' },
+];
 
 export default function ServicesPage() {
   return (
@@ -67,6 +79,41 @@ export default function ServicesPage() {
           </section>
         ))}
       </div>
+      <section className="sec" aria-labelledby="choose-h" style={{ paddingTop: 0 }}>
+        <div className="wrap grid" style={{ rowGap: 24 }}>
+          <div className="tf" style={{ gridColumn: '1 / span 4' }}>
+            <h2 id="choose-h" className="disp h-s">
+              Which service do I need?
+            </h2>
+            <p className="muted" style={{ marginTop: 16, fontSize: 17 }}>
+              Find the situation closest to yours. Many jobs combine two or more services, and the waste can be cleared as part of any of them.
+            </p>
+          </div>
+          <div className="tf table-wrap" style={{ gridColumn: '5 / span 8' }}>
+            <table className="choose">
+              <thead>
+                <tr>
+                  <th scope="col">If this is your situation</th>
+                  <th scope="col">The service that fits</th>
+                </tr>
+              </thead>
+              <tbody>
+                {chooser.map((row) => {
+                  const s = getService(row.slug);
+                  return s ? (
+                    <tr key={row.slug}>
+                      <td>{row.situation}</td>
+                      <td>
+                        <Link href={`/services/${s.slug}`}>{s.name}</Link>
+                      </td>
+                    </tr>
+                  ) : null;
+                })}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
       <EnquiryBand heading="Not sure which one you need?" text="Describe the job in your own words, or send a few photos on WhatsApp. The enquiry form also has a “Not sure yet” option." />
     </main>
   );

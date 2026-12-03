@@ -826,3 +826,46 @@ fieldset.field {
     transition: none;
   }
 }
+
+/* "Which service do I need?" table */
+.table-wrap {
+  overflow-x: auto;
+}
+.choose {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 17px;
+}
+.choose th,
+.choose td {
+  text-align: left;
+  vertical-align: top;
+  padding: 16px 20px 16px 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+.choose thead th {
+  border-bottom: 1px solid var(--color-ink);
+  font-weight: 600;
+  color: var(--color-muted);
+}
+.choose td:last-child {
+  font-weight: 600;
+}
+@media (max-width: 600px) {
+  .choose thead {
+    display: none;
+  }
+  .choose tr {
+    display: block;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--color-rule);
+  }
+  .choose td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+  .choose td:last-child {
+    margin-top: 6px;
+  }
+}

@@ -16,6 +16,7 @@ _Last updated: 2026-12-02_
 | 4 · GEO | A unique, factual intro for each of the 33 areas. Planning guidance for each of the 5 property-type groups (towers, villa communities, industrial). Popular-area links on service pages. Consistent name and phone (single source). Generated `/llms.txt`. | Area pages render the area-specific copy |
 | 5 · UX / a11y | Responsive hero spacing, Escape closes the mobile menu (focus returns to the toggle), fixed nav-button styling, floating round call (bottom-left) and WhatsApp (bottom-right) buttons on every page, expanded About page, apple-touch icon | Chrome at 1440 px and 390 px: no horizontal overflow, no console errors |
 | 5 · Round 2 | All 6 blog posts open with an "In short" answer and end with a call/WhatsApp CTA. The 404 page has contact buttons. The unused Bodoni 400 weight was removed (one less font file). A 512 px PNG logo (`/logo.png`) is used in the Organization schema. | Smoke test: 0 issues. `/logo.png` is 200 image/png. The 404 page shows the tel link. |
+| 4 · AEO/GEO round 2 | Question-style H2s on service and area pages. A "Which service do I need?" table on /services. A visible "Last reviewed" date and sitemap `lastmod` (from `site.contentReviewed`). IndexNow key and `npm run indexnow`. Findings in `GEO-ANALYSIS.md`. | Build, typecheck and lint pass. Page check: 0 issues on 53 URLs. Table checked at desktop and 390 px. |
 | 7 · Production | ESLint 9 flat config (`npm run lint` passes). `npm run typecheck` added. `outputFileTracingRoot` fixes the workspace-root warning. A PostCSS override clears `npm audit` (0 vulnerabilities). Security headers (nosniff, referrer policy, frame options, permissions policy, HSTS). `robots.txt` cleaned up. README fixed. | `next build`: 63 static pages, no warnings. Headers confirmed on `next start`. |
 
 ## Decisions
@@ -29,7 +30,7 @@ _Last updated: 2026-12-02_
 
 ## External tasks (need your accounts)
 
-- **Hosting:** deploy to a host of your choice (any Node 18.18+ host that runs `npm run build && npm start`). Point `dubaidemolitionwaste.com` and `www` at it (`www` redirects to the apex domain).
+- **Hosting:** live on Hostinger at https://dubaidemolitionwaste.com (verified 2026-12-03: 53 URLs, `www` and `http` redirects, headers). Google Search Console is verified by DNS TXT and the sitemap is submitted. **After each deploy:** run `npm run indexnow`.
 - **Optional webhook:** set `ENQUIRY_WEBHOOK_URL` if you want form submissions delivered somewhere other than WhatsApp.
 - **Google Search Console and Bing Webmaster Tools:** verify the domain: set `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` in hosting (see `.env.example`), no code change needed, then submit `https://dubaidemolitionwaste.com/sitemap.xml`.
 - **Google Business Profile:** create it as a service-area business with exactly the same name and phone. Then add its URL to `site.sameAs`.

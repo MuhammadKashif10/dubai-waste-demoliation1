@@ -6,7 +6,7 @@ import { Breadcrumbs, ContactButtons, EnquiryBand, FaqList, Process } from '@/co
 import { getService, groups, services } from '@/lib/services';
 import { getArea, popularAreaSlugs } from '@/lib/areas';
 import { breadcrumbLd, pageMetadata, serviceLd } from '@/lib/seo';
-import { site } from '@/lib/site';
+import { reviewedLabel, site } from '@/lib/site';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -71,11 +71,11 @@ export default async function ServicePage({ params }: Props) {
             </div>
             <Image className="ph r-4-3" src={s.image} alt={s.imageAlt} width={1200} height={900} sizes="(max-width: 1023px) 100vw, 55vw" priority style={{ marginTop: 48 }} />
             <div className="prose" style={{ marginTop: 24 }}>
-              <h2>What it covers</h2>
+              <h2>What does {s.shortName.toLowerCase()} involve?</h2>
               {s.body.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
-              <h2>What can be included</h2>
+              <h2>What can be included in the job?</h2>
             </div>
             <ul className="ticks" style={{ maxWidth: '38em' }}>
               {s.includes.map((x) => (
@@ -83,7 +83,7 @@ export default async function ServicePage({ params }: Props) {
               ))}
             </ul>
             <div className="prose">
-              <h2>What to tell us</h2>
+              <h2>What details help with a quote?</h2>
               <ul>
                 {s.enquiry.map((e) => (
                   <li key={e}>{e}</li>
@@ -96,6 +96,9 @@ export default async function ServicePage({ params }: Props) {
             <div style={{ marginTop: 64 }}>
               <FaqList faqs={s.faqs} headingId="faq-h" heading={`${s.shortName}: common questions`} />
             </div>
+            <p className="small muted" style={{ marginTop: 40 }}>
+              Last reviewed {reviewedLabel}
+            </p>
           </article>
           <aside className="tf" style={{ gridColumn: '9 / span 4', display: 'flex', flexDirection: 'column', gap: 48 }}>
             <div className="card">

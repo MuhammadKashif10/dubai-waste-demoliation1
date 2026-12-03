@@ -23,6 +23,8 @@ export const site = {
     postalCode?: string;
   },
   openingHours: null as string[] | null, // e.g. ['Mo-Sa 08:00-18:00']
+  /** Date the service and area copy was last reviewed. Update it whenever that copy is checked or changed. */
+  contentReviewed: "2026-12-03",
   sameAs: [] as string[], // social and Google Business Profile URLs, once they exist
 };
 
@@ -37,3 +39,10 @@ export const telHref = `tel:${site.phoneE164}`;
 export function whatsappHref(message = `Hello, I'd like to ask about a project in Dubai.`) {
   return `https://wa.me/${site.phoneE164.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
 }
+
+/** "December 2026", for the visible "Last reviewed" line. */
+export const reviewedLabel = new Date(`${site.contentReviewed}T00:00:00Z`).toLocaleDateString('en-GB', {
+  month: 'long',
+  year: 'numeric',
+  timeZone: 'UTC',
+});

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { absoluteUrl } from '@/lib/site';
+import { absoluteUrl, site } from '@/lib/site';
 import { services } from '@/lib/services';
 import { areas } from '@/lib/areas';
 import { posts } from '@/lib/posts';
@@ -18,11 +18,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...core,
     ...services.map((s) => ({
       url: absoluteUrl(`/services/${s.slug}`),
+      lastModified: site.contentReviewed,
       changeFrequency: 'monthly' as const,
       priority: 0.9,
       images: [absoluteUrl(s.image)],
     })),
-    ...areas.map((a) => ({ url: absoluteUrl(`/areas/${a.slug}`), changeFrequency: 'monthly' as const, priority: 0.7 })),
+    ...areas.map((a) => ({ url: absoluteUrl(`/areas/${a.slug}`), lastModified: site.contentReviewed, changeFrequency: 'monthly' as const, priority: 0.7 })),
     ...posts.map((p) => ({
       url: absoluteUrl(`/blog/${p.slug}`),
       ...(p.updatedAt || p.publishedAt ? { lastModified: (p.updatedAt ?? p.publishedAt) as string } : {}),
