@@ -414,6 +414,26 @@ a:hover {
   flex-direction: column;
   gap: 6px;
 }
+.prose h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 28px 0 8px;
+  line-height: 1.35;
+}
+.prose ol {
+  margin: 0 0 18px;
+  padding-left: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.prose a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose .sources {
+  font-size: 16px;
+}
 .card {
   background: var(--color-surface);
   border: 1px solid var(--color-rule);

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import JsonLd from '@/components/JsonLd';
+import { ArticleBody } from '@/components/RichText';
 import { Breadcrumbs, ContactButtons, PostRow } from '@/components/Blocks';
 import { formatDate, getPost, posts, readingMinutes } from '@/lib/posts';
 import { getService } from '@/lib/services';
@@ -80,18 +81,7 @@ export default async function PostPage({ params }: Props) {
               <strong style={{ display: 'block', fontSize: 15, letterSpacing: '0.04em', textTransform: 'uppercase', color: 'var(--color-muted)', marginBottom: 6 }}>In short</strong>
               {p.answer}
             </div>
-            {p.body.map((b, i) => {
-              if (b.type === 'h2') return <h2 key={i}>{b.text}</h2>;
-              if (b.type === 'ul')
-                return (
-                  <ul key={i}>
-                    {b.items.map((it) => (
-                      <li key={it}>{it}</li>
-                    ))}
-                  </ul>
-                );
-              return <p key={i}>{b.text}</p>;
-            })}
+            <ArticleBody blocks={p.body} />
             <div className="card" style={{ marginTop: 48 }}>
               <h2 style={{ marginTop: 0 }}>Planning a job like this in Dubai?</h2>
               <p className="muted">Call or WhatsApp with the details. Photos are the quickest way to show what needs doing.</p>
