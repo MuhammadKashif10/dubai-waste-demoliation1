@@ -1,0 +1,98 @@
+# 14 · Article registry
+
+_Created 2026-12-05. **Gate for all article work:** no article is briefed, written or published without a row here, and no two rows may share a primary keyword or intent. Keep it in step with `08-KEYWORD-MAP.md`. Status values: see `13` §2. `PLANNED` = an approved idea not yet briefed._
+
+## 1. Registry
+
+| ID | URL | Primary keyword (unique) | Intent | Cluster | Pillar service | Status | Priority | Must not target (siblings' keywords) | Sources needed | Owner input needed | Last checked |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| E-1 | `/blog/what-to-include-in-a-demolition-enquiry` | what to include in a demolition quote request | C / I-how | E | — (all; linked from `/contact`) | PUBLISHED (date: owner to supply) · UPDATE on plan day 17 | Expand P2 | demolition company Dubai (home), cost factors (I-5) | — | Real publish date | 2026-12-05 |
+| E-2 | `/blog/strip-out-or-demolition` | strip-out vs demolition | I-what | B | `interior-demolition-and-strip-out` | PUBLISHED (date: owner to supply) · UPDATE on plan day 13 | Expand P2 | strip out contractor Dubai (service), lease-end strip-out (I-6) | — | Real publish date; examples | 2026-12-05 |
+| E-3 | `/blog/before-marble-and-granite-come-up` | planning marble and granite removal | I-how | A | `marble-and-granite-removal` | PUBLISHED (date: owner to supply) · UPDATE on plan day 15 | Expand P2 | marble removal Dubai (service) | — | Real publish date; photos | 2026-12-05 |
+| E-4 | `/blog/planning-for-construction-waste` | planning construction waste before demolition | I-how | D (closed) | `construction-waste-collection-transportation-disposal` | PUBLISHED (date: owner to supply) · UPDATE on plan day 10 | Expand P2 | construction waste collection Dubai (service) | O-1 | Real publish date; which permits the business holds | 2026-12-05 |
+| E-5 | `/blog/partial-demolition` | partial demolition planning | I-how | C | `partial-and-complete-building-demolition` | PUBLISHED (date: owner to supply) · UPDATE on plan day 7 | Expand P2 | building demolition Dubai (service), demolition permit Dubai (I-2) | O-2, O-3 | Real publish date | 2026-12-05 |
+| E-6 | `/blog/taking-down-a-false-ceiling` | taking down a false ceiling during a refit | I-how | A | `ceiling-and-false-ceiling-removal` | PUBLISHED (date: owner to supply) · UPDATE on plan day 16 | Expand P2 | false ceiling removal Dubai (service) | — | Real publish date; photos | 2026-12-05 |
+| I-1 | `/blog/partition-wall-removal-permission-dubai` | partition wall removal permission Dubai | I-how | B | `wall-and-partition-demolition` | PLANNED (30-day plan, day 1) | **P1** | partition removal Dubai (service) | C-1, C-2, C-3; an official DM or DLD source to be found and read (level A) before writing | None required (general guidance) | 2026-12-05 |
+| I-2 | `/blog/demolition-permit-dubai` | demolition permit Dubai | I-how | C | `partial-and-complete-building-demolition` | PLANNED (30-day plan, day 2) | **P1** | villa demolition process (I-3), building demolition Dubai (service) | O-2 (A), O-3 and O-4 (upgrade to A by reading the DM service card and the DEWA page) | Which authorities' areas the business has worked in (optional) | 2026-12-05 |
+| I-3 | `/blog/villa-demolition-process-dubai` | villa demolition process Dubai | I-how | C | `partial-and-complete-building-demolition` | PLANNED (30-day plan, day 18) | P2 | demolition permit Dubai (I-2: link, don't repeat), villa demolition Dubai (service) | O-2, O-3, O-4, O-1 (waste step) | Real villa job steps | 2026-12-05 |
+| I-4 | `/blog/how-to-choose-a-demolition-contractor-dubai` | how to choose a demolition contractor Dubai | C | E | — (home `/` and all services) | PLANNED (30-day plan, day 3) | **P1** | demolition company Dubai (home), construction waste keywords (waste lock) | O-1 (licensed activity 3811004, registered vehicles, manifests), O-2 (contractor applies) | None to publish; **no claims about this business** unless evidenced | 2026-12-05 |
+| I-5 | `/blog/demolition-cost-factors-dubai` | demolition cost factors Dubai | C | E | — (`/services`) | PLANNED (30-day plan, day 24) | P2 | what to include in a quote (E-1) | — | **Required:** real cost drivers; prices only if the owner wants them published | 2026-12-05 |
+| I-6 | `/blog/office-strip-out-lease-end-dubai` | office strip out at lease end Dubai | I-how | B | `interior-demolition-and-strip-out` | PLANNED (30-day plan, day 19) | P2 | strip-out vs demolition (E-2), strip out contractor Dubai (service) | — (landlord and lease terms vary: general guidance) | **Required:** real handback jobs, typical scope | 2026-12-05 |
+| I-7 | `/blog/remove-tiles-or-tile-over` | remove tiles or tile over | I-what | A | `floor-and-wall-tile-removal` | PLANNED (30-day plan, day 14) | P2 | tile removal Dubai (service) | — | Practical criteria the team uses | 2026-12-05 |
+| I-8 | marble-removal-or-polishing (not created) | marble removal or polishing | I-what | A | `marble-and-granite-removal` | **MERGED into E-3** (2026-12-05; E-3 update on plan day 15) | P2 | marble removal Dubai (service), planning marble removal (E-3) | — | When the team advises replacing rather than restoring | 2026-12-05 |
+| I-9 | `/blog/roof-removal-for-extension-dubai` | roof removal for an extension Dubai | I-how | C | `roof-demolition` | PLANNED (30-day plan, day 25) | P3 | roof demolition Dubai (service), demolition permit Dubai (I-2) | O-6 (read first), O-2 | Real roof jobs | 2026-12-05 |
+| I-10 | `/blog/load-bearing-wall-dubai` | load-bearing wall Dubai | I-what / I-how | B | `wall-and-partition-demolition` | PLANNED (30-day plan, day 8) | P2 | wall demolition Dubai or knock down wall apartment (service) | O-17, O-5, O-16 | Confirm how the business works with engineers when structure is in doubt. | 2026-12-05 |
+| I-11 | `/blog/restore-rented-apartment-original-condition-dubai` | restore rented apartment to original condition Dubai | I-how | B | `wall-and-partition-demolition` | PLANNED (30-day plan, day 9) | P2 | Residential only. Must not target reinstatement works Dubai (I-6, commercial) or partition permission (I-1) | O-16 | Optional: real reinstatement examples. | 2026-12-05 |
+| I-12 | `/blog/apartment-renovation-approval-dubai` | apartment renovation approval Dubai | I-how | E | — (cross-cluster) | PLANNED (30-day plan, day 5) | P2 | partition permission (I-1) or service keywords. Not a renovation-contractor page (05 §6) | O-17, O-16, O-5 | None required. | 2026-12-05 |
+| I-13 | `/blog/villa-modification-permit-dubai` | villa modification permit Dubai | I-how | C | `wall-and-partition-demolition` | PLANNED (30-day plan, day 6) | P2 | wall demolition Dubai (service) | O-5, O-20, O-22, O-17; Gate: DM villa permit procedure PDF could not be read automatically; read it manually before stating DM procedure details. | None required. | 2026-12-05 |
+| I-14 | `/blog/decoration-works-permit-dubai` | decoration works permit Dubai | I-how | B | `interior-demolition-and-strip-out` | PLANNED (30-day plan, day 4) | **P1** | Informational only; must not target office strip out Dubai or strip out contractor Dubai (service page) | O-19, O-20, O-5, C-7 | None required. | 2026-12-05 |
+| I-15 | `/blog/building-quality-safety-certificate-dubai` | building quality and safety certificate Dubai | I-what | C | `partial-and-complete-building-demolition` | PLANNED (30-day plan, day 12) | P2 | Not legal advice | O-18, O-16; Gate: confirm Official Gazette publication/commencement date and any implementing resolutions before publishing. | None required. | 2026-12-05 |
+| I-16 | `/blog/demolition-method-statement-dubai` | demolition method statement Dubai | I-what / I-how | C | `partial-and-complete-building-demolition` | PLANNED (30-day plan, day 11) | P2 | demolition permit Dubai (I-2) | O-2, O-5, O-1, O-6; Gate: read O-6 before citing safety-code detail. | Optional: the business's own method-statement headings (no templates copied). | 2026-12-05 |
+| I-17 | `/blog/disconnect-utilities-before-demolition-dubai` | disconnect utilities before demolition Dubai | I-how | C | `partial-and-complete-building-demolition` | PLANNED (30-day plan, day 26) | P3 | DEWA demolition NOC (owned by I-2) | O-5, O-2, O-4; BLOCKED until the DEWA page (O-4) is read directly (HTTP 403 to automated fetch). | REQUIRED: who arranges disconnections on the business's jobs. | 2026-12-05 |
+| I-18 | `/blog/demolish-or-renovate-villa-dubai` | demolish or renovate villa Dubai | Commercial investigation / I-what | C | `partial-and-complete-building-demolition` | PLANNED (30-day plan, day 23) | P3 | villa demolition Dubai (service) or villa demolition process (I-3) | O-5, O-18 | REQUIRED: first-hand experience of villa jobs. | 2026-12-05 |
+| I-19 | `/blog/preparing-occupied-building-for-demolition-works` | preparing for demolition work in an occupied building | I-how | E | `interior-demolition-and-strip-out` | PLANNED (30-day plan, day 22) | P3 | Must not state working hours without an official or building source | O-17, O-5, O-1 | REQUIRED: the business's real protection and dust-control practice. | 2026-12-05 |
+| I-20 | `/blog/kitchen-and-joinery-removal-before-refit` | kitchen removal before renovation Dubai | I-how | B | `interior-demolition-and-strip-out` | PLANNED (30-day plan, day 21) | P3 | Do not publish if the owner does not offer this work. Must not target granite removal Dubai | — | REQUIRED: confirm kitchen/joinery dismantling is offered (light demolition and dismantling). | 2026-12-05 |
+| I-21 | `/blog/bathroom-strip-out-before-renovation` | bathroom strip-out before renovation | I-how | A | `floor-and-wall-tile-removal` | PLANNED (30-day plan, day 20) | P2 | bathroom tile removal (tile service secondary) | O-17, O-5 | REQUIRED: confirm scope the business does (fixtures, screed) and its order of work. | 2026-12-05 |
+
+## 2. Recommended order
+
+The day-by-day order is set in `30-DAY-SEO-CONTENT-PLAN.md` (2026-12-07 to 2027-01-05, one item a day):
+
+1. P1 with official sources and no owner input: **I-1, I-2, I-4, I-14**
+2. Approval and permit spokes: **I-12, I-13**, then **I-10, I-11, I-16, I-15**
+3. Updates of **E-1 to E-6** once their new siblings exist (E-3 absorbs I-8)
+4. **I-7**, then **I-3** (links to I-2)
+5. Owner-dependent: **I-6, I-21, I-20, I-19, I-18, I-5**
+6. Gated: **I-9** (after O-6 is read), **I-17** (after O-4 is read)
+
+If an owner-dependent item isn't ready on its day, swap in the next ready item; never publish without the input.
+
+## 3. Merge rule for I-8 and E-3
+
+**Applied 2026-12-05:** E-3 already has a "What is being replaced?" section, so I-8 was merged. E-3 gets a "Remove or polish: which is right?" section (plan day 15) and I-8 was removed from `08` §4. The original rule, kept for similar cases:
+
+Before briefing I-8, outline both pieces. If more than about half of I-8's sections would repeat E-3's "what to decide before removing marble" content, **do not publish I-8**. Add a "Remove or polish?" section to E-3 instead, change E-3's status note, and remove I-8 from `08` §4.
+
+## 4. Rejected or parked topics (do not re-propose without a new reason)
+
+| Topic | Decision | Reason |
+| --- | --- | --- |
+| Construction debris removal guide | **Rejected** | Owner rule: no new waste or debris pages |
+| Renovation waste disposal guide | **Rejected** | Owner rule |
+| What happens to demolition waste in Dubai | **Rejected as a new URL** | Owner rule. Its facts (O-1) go into the waste service page and E-4 |
+| Skip hire guide | **Rejected** | Not a service; waste rule |
+| "{Service} in {Area}" pages | **Rejected** | Doorway risk [O-10]; area pages cover this |
+| Asbestos removal guide | **Rejected** | Hazardous waste needs specific permits [O-1]; not a service. Safety FAQ only (`07` §1.3) |
+| Marble polishing, tile installation, false ceiling design | **Rejected** | Not offered; attracts the wrong intent |
+| Demolition prices list | **Parked** | Only with owner-published prices (see I-5) |
+| Arabic versions of articles | **Parked** | Owner decision and native translation needed |
+| Controlled demolition and explosives | **Rejected** | Not offered [U]; separate permit path [O-2] |
+| Tile removal depth (tiles only vs screed) | **Merged** into I-7 (2026-12-05) | Too close to I-7's decision intent |
+| Gypsum vs block vs glass partition removal | **Rejected as an article** | Service-page content (partition page) |
+| Pergola or shade structure removal | **Parked** | Transactional intent with no service page; owner hasn't confirmed the work; permit route unverified |
+| Raised floor, carpet and vinyl removal | **Rejected as articles** | Add as service-page secondaries or sections if offered |
+| Restaurant and retail strip-out | **Rejected as an article** | "restaurant strip out Dubai" is a strip-out service secondary (`08`) |
+| Which authority regulates my building | **Parked** | Authority coverage not verifiable from official pages; folded into I-2 |
+| Renovation working hours and noise rules | **Parked** | No official city-wide source found |
+| Summer midday break and demolition scheduling | **Parked until May 2027** | Verified (MoHRE, 15 Jun–15 Sep, 12:30–3:00 pm) but seasonal and low value |
+| Renovation without a permit: fines | **Merged** into I-1, I-12, I-13 | Same intent |
+| Neighbour damage liability | **Merged** into I-2, I-16 | Local Order 3/1999 Arts 12, 16, 19 |
+| Demolition permit cost | **Merged** into I-2 | Fees change; never quoted |
+| Shell and core vs Cat A | **Merged** into I-6 | Same audience and intent |
+| Pool, boundary wall, mezzanine, racking demolition | **Parked** | Services not confirmed; permit routes unverified |
+| Demolition site safety checklist | **Parked** | O-6 not yet read; partly covered by I-4 and I-16 |
+
+## 5. How to add a row
+
+1. Run the keyword decision path (`06` §5). If it resolves to an existing URL, **add a section there** instead of a new row.
+2. Confirm the primary keyword is not in `08` and not similar to any row's primary or "must not target" column.
+3. Add the row as `PLANNED` with ID `I-{next}`, a slug from the primary keyword, cluster, pillar, sources and owner inputs.
+4. Add the matching row to `08` §4.
+5. Update the "Last checked" date whenever the row is reviewed.
+
+## 6. Counts (2026-12-05)
+
+- Published articles: **6** (E-1 to E-6), all scheduled for updates in the 30-day plan
+- Planned: **20** (I-1 to I-7, I-9 to I-21): 4 at P1 (I-1, I-2, I-4, I-14), 11 at P2, 5 at P3
+- Merged: **1** (I-8 into E-3)
+- Rejected, parked or folded-in topics (§4): **24**

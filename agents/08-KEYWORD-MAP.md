@@ -1,0 +1,166 @@
+# 08 · Keyword map
+
+_Created 2026-12-05. The single source of truth for which URL targets which keyword. Rule: **one primary keyword ↔ one URL**. A keyword not in this file is not targeted. A planned URL must also have a `PLANNED` row in `14-ARTICLE-REGISTRY.md`._
+
+**Columns:**
+- **Intent** codes come from `06` §1.
+- **Priority** comes from `05` §2 (qualitative; no volumes measured).
+- **Status:** `LIVE` means the page exists. `LIVE*` means it exists but a title or H1 change is recommended (see §5).
+
+## 1. Core pages
+
+| URL | Primary keyword | Secondary keywords | Intent | Priority | Status |
+| --- | --- | --- | --- | --- | --- |
+| `/` | demolition company Dubai | demolition contractors Dubai · demolition and waste services Dubai · Dubai Demolition Waste (brand) | C + N | P1 | LIVE* |
+| `/services` | demolition services Dubai | demolition and removal services Dubai · removal services Dubai · which demolition service do I need | C | P1 | LIVE* |
+| `/areas` | demolition services across Dubai areas | areas we cover Dubai demolition | L (hub) | P3 | LIVE |
+| `/about` | about Dubai Demolition Waste | (brand) | N | P3 | LIVE* |
+| `/blog` | demolition and removal guides Dubai | demolition advice Dubai | I (hub) | P3 | LIVE* |
+| `/contact` | contact Dubai Demolition Waste | demolition quote Dubai · call demolition contractor Dubai | N + T | P2 | LIVE* |
+
+## 2. Service pages (commercial, one per service)
+
+| URL | Primary keyword | Secondary keywords | Intent | Priority | Status |
+| --- | --- | --- | --- | --- | --- |
+| `/services/floor-and-wall-tile-removal` | tile removal Dubai | floor tile removal Dubai · wall tile removal Dubai · tile removal service · bathroom tile removal · kitchen tile removal · remove old tiles apartment | T | P1 | LIVE |
+| `/services/marble-and-granite-removal` | marble removal Dubai | marble floor removal Dubai · granite removal Dubai · remove marble flooring villa · marble stairs removal · natural stone removal | T | P1 | LIVE |
+| `/services/ceiling-and-false-ceiling-removal` | false ceiling removal Dubai | ceiling removal Dubai · gypsum ceiling removal · suspended ceiling removal · grid ceiling removal office | T | P1 | LIVE |
+| `/services/wall-and-partition-demolition` | partition removal Dubai | partition wall removal Dubai · gypsum partition removal · wall demolition Dubai · knock down wall apartment · glass partition removal · drywall removal | T | P1 | LIVE |
+| `/services/interior-demolition-and-strip-out` | strip out contractor Dubai | interior demolition Dubai · office strip out Dubai · shop strip out · restaurant strip out Dubai · interior strip out services · soft strip | T | P1 | LIVE |
+| `/services/roof-demolition` | roof demolition Dubai | roof removal Dubai · roof slab demolition · villa roof demolition · partial roof demolition | T | P2 | LIVE |
+| `/services/partial-and-complete-building-demolition` | building demolition Dubai | villa demolition Dubai · partial demolition Dubai · house demolition Dubai · extension or annex demolition · warehouse demolition | T | P1 | LIVE* |
+| `/services/construction-waste-collection-transportation-disposal` | construction waste collection Dubai | construction waste disposal Dubai · demolition waste removal Dubai · C&D waste transport Dubai · debris removal after demolition | T | P1 | LIVE* |
+
+**Waste lock:** every waste or debris keyword maps to the waste service page above. The only exception is planning-intent questions, which map to `/blog/planning-for-construction-waste` (§3). No other URL may target waste keywords.
+
+## 3. Articles: existing (live)
+
+| URL | Primary keyword | Secondary / questions | Intent | Supports (pillar) | Status |
+| --- | --- | --- | --- | --- | --- |
+| `/blog/what-to-include-in-a-demolition-enquiry` | what to include in a demolition quote request | demolition quote details · what to send a demolition contractor | C / I-how | `/contact`, all services | LIVE |
+| `/blog/strip-out-or-demolition` | strip-out vs demolition | difference between strip-out and demolition · is a strip-out demolition | I-what | `/services/interior-demolition-and-strip-out` | LIVE |
+| `/blog/before-marble-and-granite-come-up` | planning marble and granite removal | what to decide before removing marble · replacing marble floors Dubai · marble removal or polishing · replace or restore a marble floor | I-how | `/services/marble-and-granite-removal` | LIVE |
+| `/blog/planning-for-construction-waste` | planning construction waste before demolition | who handles demolition waste · construction waste plan | I-how | `/services/construction-waste-collection-transportation-disposal` | LIVE (the only waste article) |
+| `/blog/partial-demolition` | partial demolition planning | demolishing part of a building · what stays in partial demolition | I-how | `/services/partial-and-complete-building-demolition` | LIVE |
+| `/blog/taking-down-a-false-ceiling` | taking down a false ceiling during a refit | removing a false ceiling: what to consider | I-how | `/services/ceiling-and-false-ceiling-removal` | LIVE |
+
+## 4. Articles: planned (not written)
+
+| ID | Planned URL | Primary keyword | Secondary / questions | Intent | Supports | Priority |
+| --- | --- | --- | --- | --- | --- | --- |
+| I-1 | `/blog/partition-wall-removal-permission-dubai` | partition wall removal permission Dubai | can a tenant remove a partition · landlord approval to remove a partition · removing an unapproved partition | I-how | `/services/wall-and-partition-demolition` | P1 |
+| I-2 | `/blog/demolition-permit-dubai` | demolition permit Dubai | who applies for a demolition permit · DDA demolition permit · DEWA demolition NOC · Dubai Municipality demolition permit | I-how | `/services/partial-and-complete-building-demolition`, `/services/roof-demolition` | P1 |
+| I-3 | `/blog/villa-demolition-process-dubai` | villa demolition process Dubai | steps to demolish a villa · villa demolition NOCs | I-how | `/services/partial-and-complete-building-demolition` | P2 |
+| I-4 | `/blog/how-to-choose-a-demolition-contractor-dubai` | how to choose a demolition contractor Dubai | what to check before hiring a demolition company · demolition contractor licence check | C | `/`, all services | P1 |
+| I-5 | `/blog/demolition-cost-factors-dubai` | demolition cost factors Dubai | what affects strip-out cost · what affects tile removal cost | C | `/services`, all services | P2 (owner input) |
+| I-6 | `/blog/office-strip-out-lease-end-dubai` | office strip out at lease end Dubai | shell and core handover · reinstatement works Dubai | I-how | `/services/interior-demolition-and-strip-out` | P2 (owner input) |
+| I-7 | `/blog/remove-tiles-or-tile-over` | remove tiles or tile over | can you tile over existing tiles | I-what | `/services/floor-and-wall-tile-removal` | P2 |
+| I-9 | `/blog/roof-removal-for-extension-dubai` | roof removal for an extension Dubai | partial roof demolition planning | I-how | `/services/roof-demolition` | P3 |
+| I-10 | `/blog/load-bearing-wall-dubai` | load-bearing wall Dubai | how to tell if a wall is load-bearing · structural wall in a Dubai apartment · engineer check before wall removal | I-what / I-how | `/services/wall-and-partition-demolition` | P2 |
+| I-11 | `/blog/restore-rented-apartment-original-condition-dubai` | restore rented apartment to original condition Dubai | tenant changes at end of tenancy Dubai · removing tenant improvements before move-out · security deposit and alterations | I-how | `/services/wall-and-partition-demolition` | P2 |
+| I-12 | `/blog/apartment-renovation-approval-dubai` | apartment renovation approval Dubai | building management NOC for renovation · developer approval for apartment works · what changes need approval in a Dubai apartment · renovation without approval Dubai | I-how | several services | P2 |
+| I-13 | `/blog/villa-modification-permit-dubai` | villa modification permit Dubai | permit to remove a wall in a villa · villa layout change approval · developer NOC for villa modification · DDA building modification permit | I-how | `/services/wall-and-partition-demolition` | P2 |
+| I-14 | `/blog/decoration-works-permit-dubai` | decoration works permit Dubai | self-decor permit Dubai · office fit-out permit Dubai · permit for office partition changes · DDA fit-out permit | I-how | `/services/interior-demolition-and-strip-out` | P1 |
+| I-15 | `/blog/building-quality-safety-certificate-dubai` | building quality and safety certificate Dubai | Law No. 3 of 2026 Dubai · 20-year-old building inspection Dubai · demolish instead of certificate · old building safety law Dubai | I-what | `/services/partial-and-complete-building-demolition` | P2 |
+| I-16 | `/blog/demolition-method-statement-dubai` | demolition method statement Dubai | demolition HSE plan · demolition risk assessment Dubai · neighbour impact study demolition · hoarding layout for demolition | I-what / I-how | `/services/partial-and-complete-building-demolition` | P2 |
+| I-17 | `/blog/disconnect-utilities-before-demolition-dubai` | disconnect utilities before demolition Dubai | isolating services before a strip-out · gas disconnection before demolition · telecom NOC for demolition | I-how | `/services/partial-and-complete-building-demolition` | P3 (owner input) |
+| I-18 | `/blog/demolish-or-renovate-villa-dubai` | demolish or renovate villa Dubai | villa rebuild vs renovation · knock down and rebuild Dubai · when to demolish an old villa | Commercial investigation / I-what | `/services/partial-and-complete-building-demolition` | P3 (owner input) |
+| I-19 | `/blog/preparing-occupied-building-for-demolition-works` | preparing for demolition work in an occupied building | protecting common areas during removal works · dust control during interior demolition · informing neighbours about works | I-how | `/services/interior-demolition-and-strip-out` | P3 (owner input) |
+| I-20 | `/blog/kitchen-and-joinery-removal-before-refit` | kitchen removal before renovation Dubai | kitchen cabinet removal · built-in wardrobe removal · dismantling built-in joinery | I-how | `/services/interior-demolition-and-strip-out` | P3 (owner input) |
+| I-21 | `/blog/bathroom-strip-out-before-renovation` | bathroom strip-out before renovation | removing bathroom fixtures before renovation · bathroom demolition in an apartment · waterproofing after tile removal | I-how | `/services/floor-and-wall-tile-removal` | P2 (owner input) |
+
+I-8 (`marble removal or polishing`) was merged into `/blog/before-marble-and-granite-come-up` on 2026-12-05 (rule in `14` §3); its keywords are now secondaries of that post (§3). I-10 to I-21 were added on 2026-12-05 with the 30-day plan (`30-DAY-SEO-CONTENT-PLAN.md`).
+
+## 5. Recommended title and H1 changes (not implemented)
+
+Titles follow `pageMetadata` (the brand is appended when the total is 60 characters or fewer). Lengths below are estimates before the brand suffix.
+
+| URL | Current title [V] | Recommended title [R] | Current H1 [V] | Recommended H1 [R] |
+| --- | --- | --- | --- | --- |
+| `/` | Demolition and Waste Services in Dubai | Demolition Company in Dubai: Removal, Demolition and Waste | Demolition and waste services in Dubai | Demolition company in Dubai for removal, demolition and waste |
+| `/services` | Demolition and Removal Services in Dubai | (keep) | Services in Dubai | Demolition and removal services in Dubai |
+| `/about` | About Us | About Dubai Demolition Waste | About | About Dubai Demolition Waste |
+| `/blog` | Demolition and Removal Advice for Dubai Projects | (keep) | Blog | Demolition and removal guides for Dubai projects |
+| `/contact` | Contact: Call or WhatsApp +971 55 765 1866 | (keep) | Discuss a project | Contact us about a demolition or removal job |
+| `/services/partial-and-complete-building-demolition` | Building Demolition in Dubai | (keep) | Partial and complete building demolition in Dubai | (keep: 51 characters, acceptable) |
+| `/services/construction-waste-collection-transportation-disposal` | Construction Waste Collection and Disposal in Dubai | (keep) | Post-demolition construction waste collection, transportation and disposal in Dubai (84 characters) | Construction waste collection and disposal in Dubai |
+| 8 area pages containing "Dubai" | e.g. Demolition and Removal in Downtown Dubai, Dubai | e.g. Demolition and Removal in Downtown Dubai | e.g. Demolition and removal in Downtown Dubai | (keep) |
+
+**Meta descriptions below 120 or above 160 characters (crawl 2026-12-05, `16`)** [R]: rewrite to 120–160 characters, answer-first, with the call or WhatsApp number where natural.
+
+| URL | Length now |
+| --- | --- |
+| `/` | 164 (trim) |
+| `/about` | 163 (trim) |
+| `/blog/partial-demolition` | 80 |
+| `/blog/taking-down-a-false-ceiling` | 88 |
+| `/blog/what-to-include-in-a-demolition-enquiry` | 101 |
+| `/blog/planning-for-construction-waste` | 102 |
+| `/blog/strip-out-or-demolition` | 114 |
+| `/blog/before-marble-and-granite-come-up` | 119 |
+| `/services/partial-and-complete-building-demolition` | 104 |
+| `/services/marble-and-granite-removal` | 115 |
+| `/services/interior-demolition-and-strip-out` | 117 |
+
+Post descriptions are best rewritten during each post's update slot in the 30-day plan.
+
+Test the home-page title change against Search Console data before and after (`09` §5). If "company" wording doesn't gain impressions within about 8 weeks, revert.
+
+## 6. Area pages (local intent, one keyword pattern each)
+
+Pattern: **primary keyword = "demolition and removal in {Area}"**; variant "{Area} demolition". All are LIVE. Tier (`07` §2.2) is provisional until Search Console data exists.
+
+| URL | Area | Group | Provisional tier |
+| --- | --- | --- | --- |
+| `/areas/deira` | Deira | Old Dubai and the Creek | 1 |
+| `/areas/bur-dubai` | Bur Dubai | Old Dubai and the Creek | 2 |
+| `/areas/al-karama` | Al Karama | Old Dubai and the Creek | 2 |
+| `/areas/oud-metha` | Oud Metha | Old Dubai and the Creek | 2 |
+| `/areas/al-garhoud` | Al Garhoud | Old Dubai and the Creek | 2 |
+| `/areas/al-qusais` | Al Qusais | Old Dubai and the Creek | 2 |
+| `/areas/mirdif` | Mirdif | Old Dubai and the Creek | 2 |
+| `/areas/downtown-dubai` | Downtown Dubai | City centre | 1 |
+| `/areas/business-bay` | Business Bay | City centre | 1 |
+| `/areas/difc` | DIFC | City centre | 2 |
+| `/areas/al-jaddaf` | Al Jaddaf | City centre | 2 |
+| `/areas/jumeirah` | Jumeirah | Marina and coast | 1 |
+| `/areas/umm-suqeim` | Umm Suqeim | Marina and coast | 2 |
+| `/areas/dubai-marina` | Dubai Marina | Marina and coast | 1 |
+| `/areas/jumeirah-beach-residence` | Jumeirah Beach Residence | Marina and coast | 2 |
+| `/areas/palm-jumeirah` | Palm Jumeirah | Marina and coast | 1 |
+| `/areas/jumeirah-lake-towers` | Jumeirah Lake Towers | Marina and coast | 2 |
+| `/areas/al-sufouh` | Al Sufouh | Marina and coast | 2 |
+| `/areas/al-barsha` | Al Barsha | Residential communities | 1 |
+| `/areas/dubai-hills-estate` | Dubai Hills Estate | Residential communities | 2 |
+| `/areas/arabian-ranches` | Arabian Ranches | Residential communities | 2 |
+| `/areas/jumeirah-village-circle` | Jumeirah Village Circle | Residential communities | 2 |
+| `/areas/motor-city` | Motor City | Residential communities | 2 |
+| `/areas/dubai-sports-city` | Dubai Sports City | Residential communities | 2 |
+| `/areas/the-springs` | The Springs | Residential communities | 2 |
+| `/areas/damac-hills` | DAMAC Hills | Residential communities | 2 |
+| `/areas/al-furjan` | Al Furjan | Residential communities | 2 |
+| `/areas/dubai-silicon-oasis` | Dubai Silicon Oasis | Residential communities | 2 |
+| `/areas/al-quoz` | Al Quoz | Industrial and logistics | 1 |
+| `/areas/jebel-ali` | Jebel Ali | Industrial and logistics | 2 |
+| `/areas/dubai-investments-park` | Dubai Investments Park | Industrial and logistics | 2 |
+| `/areas/ras-al-khor` | Ras Al Khor | Industrial and logistics | 2 |
+| `/areas/dubai-south` | Dubai South | Industrial and logistics | 2 |
+
+No area is Tier 3 yet: that tier needs Search Console evidence (`07` §2.2).
+
+## 7. Cannibalisation guard (pairs to watch)
+
+| Keyword | Owner URL | Must not target it | Check |
+| --- | --- | --- | --- |
+| villa demolition Dubai | building service page | I-3 (uses "villa demolition **process**") | Title of I-3 starts "How villa demolition works…" |
+| demolition permit Dubai | I-2 | I-3, the building service page | Service page links to I-2 with the anchor "demolition permits" |
+| strip-out | service page (contractor) / live post (vs) / I-6 (lease end) | — | Each title contains its distinct qualifier |
+| marble removal | service page | the live marble post, I-8 | I-8 may be merged into the live post |
+| false ceiling removal Dubai | ceiling service page | `/blog/taking-down-a-false-ceiling` | The post title has no "Dubai" or "service" |
+| construction waste … | waste service page | **every other URL** | Waste lock (§2) |
+| demolition company / contractors Dubai | `/` | `/services`, I-4 | I-4 uses "how to choose…" |
+
+## 8. Maintenance
+
+- Before writing anything: find the keyword here. If it's absent, run the decision path in `06` §5, add a row, then add a registry row in `14`.
+- After Search Console data arrives: add the columns "GSC clicks / impressions / position (date)" for each row. Never estimate them.
