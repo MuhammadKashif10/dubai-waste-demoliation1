@@ -9,7 +9,7 @@ export type Post = {
   answer: string;
   image: string;
   imageAlt: string;
-  /** OWNER TO PROVIDE: ISO date (YYYY-MM-DD). Posts without a date show no date and send none to search engines. */
+  /** ISO date (YYYY-MM-DD) the post was first added (from git history). Posts without a date show no date and send none to search engines. */
   publishedAt: string | null;
   updatedAt?: string | null;
   relatedServices: string[];
@@ -29,7 +29,8 @@ export const posts: Post[] = [
     answer: "A useful demolition enquiry covers five things: where the property is in Dubai and what type it is, what needs to come out and what stays, roughly how big the area is, whether the waste must be collected, and any date you are working to. Photos help, and drawings are optional.",
     image: '/media/blog-enquiry.jpg',
     imageAlt: 'Architectural floor plan and pencils on a concrete surface',
-    publishedAt: null,
+    publishedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     relatedServices: ['interior-demolition-and-strip-out', 'partial-and-complete-building-demolition', 'construction-waste-collection-transportation-disposal'],
     body: [
       { type: 'p', text: 'A clear enquiry makes the first conversation about a demolition or removal job quicker and more useful. You do not need drawings to start. A few plain details go a long way.' },
@@ -56,7 +57,8 @@ export const posts: Post[] = [
     answer: "A strip-out removes what is fitted inside a space, such as finishes, ceilings, partitions and fixtures, and the building stays. Demolition takes down structure, such as a roof, a wing or a whole building. Many projects need both. If you are unsure, describe the end result you need.",
     image: '/media/blog-stripout.jpg',
     imageAlt: 'View through a doorway from a stripped concrete interior to open sky',
-    publishedAt: null,
+    publishedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     relatedServices: ['interior-demolition-and-strip-out', 'wall-and-partition-demolition', 'partial-and-complete-building-demolition'],
     body: [
       { type: 'p', text: 'The two words are often used loosely, but they describe different jobs. Using the right one in an enquiry saves time on both sides.' },
@@ -78,7 +80,8 @@ export const posts: Post[] = [
     answer: "Before marble or granite is removed, settle four things: what will replace it, exactly where removal stops, which surfaces are involved (floors, walls, stairs, thresholds), and whether the removed stone should be collected and disposed of as part of the same job.",
     image: '/media/blog-marble.jpg',
     imageAlt: 'White marble tile meeting a strip of bare screed',
-    publishedAt: null,
+    publishedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     relatedServices: ['marble-and-granite-removal', 'floor-and-wall-tile-removal', 'construction-waste-collection-transportation-disposal'],
     body: [
       { type: 'p', text: 'Marble and granite are heavy, durable and usually well bonded. A few decisions made before work starts make the job simpler to plan.' },
@@ -100,7 +103,8 @@ export const posts: Post[] = [
     answer: "Plan demolition waste before work starts. Decide who collects it, check site access and building rules for loading, give a rough idea of the volume by describing what is being removed, and set the date the site must be clear by.",
     image: '/media/blog-waste.jpg',
     imageAlt: 'Small pile of broken concrete on a swept floor inside an empty building',
-    publishedAt: null,
+    publishedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     relatedServices: ['construction-waste-collection-transportation-disposal', 'interior-demolition-and-strip-out', 'partial-and-complete-building-demolition'],
     body: [
       { type: 'p', text: 'Every removal or demolition job leaves material behind. Deciding how it will be handled before work starts avoids delays once it does.' },
@@ -122,7 +126,8 @@ export const posts: Post[] = [
     answer: "For partial demolition, describe what stays as clearly as what goes. Say where the boundary sits (a wall, a floor level or a column line), whether the remaining part will be in use during the work, and whether the waste should be collected.",
     image: '/media/blog-partial.jpg',
     imageAlt: 'Concrete building with one wing removed beside an open, level plot',
-    publishedAt: null,
+    publishedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     relatedServices: ['partial-and-complete-building-demolition', 'roof-demolition', 'construction-waste-collection-transportation-disposal'],
     body: [
       { type: 'p', text: 'Partial demolition removes one part of a building while the rest remains. Because something is being kept, the description of the job matters more than usual.' },
@@ -144,7 +149,8 @@ export const posts: Post[] = [
     answer: "When a false ceiling comes down during a refit, say whether all of it or only some areas are being removed, what sits above it (lighting, ducts and other services) and whether any of that stays, and what other interior work follows, so everything can be planned together.",
     image: '/media/blog-ceiling.jpg',
     imageAlt: 'Exposed concrete ceiling slab with part of a suspended ceiling grid still in place',
-    publishedAt: null,
+    publishedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     relatedServices: ['ceiling-and-false-ceiling-removal', 'interior-demolition-and-strip-out', 'wall-and-partition-demolition'],
     body: [
       { type: 'p', text: 'False ceilings are often one of the first things to come down in a refit. A little planning makes the rest of the work easier.' },

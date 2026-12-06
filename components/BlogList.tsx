@@ -3,13 +3,11 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { useState } from 'react';
-import { PostRow } from './Blocks';
-import { categories, type Post } from '@/lib/posts';
+import { categories, formatDate, readingMinutes, type Post } from '@/lib/posts';
 
 export default function BlogList({ posts }: { posts: Post[] }) {
   const [cat, setCat] = useState<string>('All');
   const list = cat === 'All' ? posts : posts.filter((p) => p.category === cat);
-  const [featured, ...rest] = list;
 
   return (
     <>
@@ -20,26 +18,34 @@ export default function BlogList({ posts }: { posts: Post[] }) {
           </button>
         ))}
       </div>
-      {featured && (
-        <Link className="plain grid" href={`/blog/${featured.slug}`} style={{ padding: '48px 0 56px', borderTop: '1px solid var(--color-ink)', rowGap: 20 }}>
-          <span className="tf" style={{ gridColumn: '1 / span 7' }}>
-            <Image className="ph r-3-2" src={featured.image} alt={featured.imageAlt} width={1200} height={800} sizes="(max-width: 1023px) 100vw, 55vw" priority />
-          </span>
-          <span className="tf" style={{ gridColumn: '8 / span 5', alignSelf: 'center' }}>
-            <span className="small" style={{ display: 'block', marginBottom: 12 }}>
-              {featured.category}
-            </span>
-            <h2 className="t disp" style={{ margin: 0, fontSize: 'clamp(32px, 3.2vw, 48px)', lineHeight: 1.12 }}>
-              {featured.title}
-            </h2>
-            <span style={{ display: 'block', marginTop: 20, fontSize: 20, maxWidth: '32em' }}>{featured.excerpt}</span>
-            <span style={{ display: 'inline-block', marginTop: 24, fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: 4 }}>Read the article</span>
-          </span>
-        </Link>
-      )}
-      <ul className="list closed">
-        {rest.map((p) => (
-          <PostRow key={p.slug} post={p} headingLevel="h2" />
+      <p className="small" aria-live="polite" style={{ margin: '0 0 20px' }}>
+        {list.length} {list.length === 1 ? 'article' : 'articles'}
+      </p>
+      <ul className="blog-cards">
+        {list.map((p, i) => (
+          <li key={p.slug}>
+            <Link className="plain blog-card" href={`/blog/${p.slug}`}>
+              <Image
+                className="ph r-3-2"
+                src={p.image}
+                alt={p.imageAlt}
+                width={800}
+                height={533}
+                sizes="(max-width: 600px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                priority={i < 3}
+              />
+              <span className="blog-card-body">
+                <span className="blog-card-meta small">
+                  <span className="blog-card-cat">{p.category}</span>
+                  {p.publishedAt && <time dateTime={p.publishedAt}>{formatDate(p.publishedAt)}</time>}
+                  <span>{readingMinutes(p)} min read</span>
+                </span>
+                <h2 className="t disp blog-card-title">{p.title}</h2>
+                <span className="muted blog-card-excerpt">{p.excerpt}</span>
+                <span className="blog-card-more">Read the article</span>
+              </span>
+            </Link>
+          </li>
         ))}
       </ul>
     </>
