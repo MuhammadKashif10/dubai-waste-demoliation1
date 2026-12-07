@@ -26,7 +26,7 @@ const groupImages: Record<string, { src: string; alt: string }> = {
 };
 
 export default function HomePage() {
-  preload('/media/hero-poster.jpg', { as: 'image', fetchPriority: 'high' });
+  preload('/videos/hero/demolition-hero-poster.webp', { as: 'image', fetchPriority: 'high' });
 
   return (
     <main>
@@ -56,7 +56,7 @@ export default function HomePage() {
               </Link>
             </p>
           </div>
-          <HeroVideo src="/media/hero.mp4" poster="/media/hero-poster.jpg" />
+          <HeroVideo src="/videos/hero/demolition-hero-desktop.mp4" poster="/videos/hero/demolition-hero-poster.webp" />
         </div>
       </section>
 
