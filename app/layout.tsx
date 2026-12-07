@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Bodoni_Moda, Source_Sans_3 } from 'next/font/google';
+import localFont from 'next/font/local';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingContact from '@/components/FloatingContact';
@@ -8,17 +8,22 @@ import { site } from '@/lib/site';
 import { organizationLd, websiteLd } from '@/lib/seo';
 import './globals.css';
 
-const display = Bodoni_Moda({
-  subsets: ['latin'],
-  weight: ['500'], // display type only uses 500
+// Fonts are self-hosted (app/fonts, SIL Open Font License) so the build never depends on
+// reaching Google Fonts. Latin subset, same weights as before.
+const display = localFont({
+  src: [{ path: './fonts/bodoni-moda-latin-500-normal.woff2', weight: '500', style: 'normal' }],
   display: 'swap',
   variable: '--font-display',
+  fallback: ['Didot', 'Georgia', 'serif'],
 });
-const body = Source_Sans_3({
-  subsets: ['latin'],
-  weight: ['400', '600'],
+const body = localFont({
+  src: [
+    { path: './fonts/source-sans-3-latin-400-normal.woff2', weight: '400', style: 'normal' },
+    { path: './fonts/source-sans-3-latin-600-normal.woff2', weight: '600', style: 'normal' },
+  ],
   display: 'swap',
   variable: '--font-body',
+  fallback: ['Segoe UI', 'sans-serif'],
 });
 
 export const metadata: Metadata = {
