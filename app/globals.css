@@ -967,3 +967,22 @@ fieldset.field {
     transform: none;
   }
 }
+
+/* Looping section videos */
+.loop-video {
+  position: relative;
+}
+.loop-video video {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: inherit;
+}
+.loop-btn {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  min-height: 40px;
+  padding: 0 14px;
+  font-size: 14px;
+  background: var(--color-paper);
+}

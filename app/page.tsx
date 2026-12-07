@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { preload } from 'react-dom';
 import HeroVideo from '@/components/HeroVideo';
+import LoopVideo from '@/components/LoopVideo';
 import JsonLd from '@/components/JsonLd';
 import { ContactButtons, EnquiryBand, FaqList, PostRow, Process, ServiceItem } from '@/components/Blocks';
 import { generalFaqs, groups, servicesInGroup, services } from '@/lib/services';
@@ -19,10 +20,18 @@ export const metadata: Metadata = {
   title: { absolute: homeTitle },
 };
 
-const groupImages: Record<string, { src: string; alt: string }> = {
+const groupImages: Record<string, { src: string; alt: string; video?: { src: string; poster: string } }> = {
   removal: { src: '/media/home-removal.jpg', alt: 'Marble floor tiles partly lifted, showing the screed beneath' },
-  demolition: { src: '/media/home-demolition.jpg', alt: 'Open interior after a partition wall has been removed' },
-  waste: { src: '/media/home-waste.jpg', alt: 'Cleared, level construction site with the Dubai skyline in the distance' },
+  demolition: {
+    src: '/media/home-demolition.jpg',
+    alt: 'Open interior after a partition wall has been removed',
+    video: { src: '/videos/services/demolition-crew.mp4', poster: '/videos/services/demolition-crew-poster.webp' },
+  },
+  waste: {
+    src: '/media/home-waste.jpg',
+    alt: 'Cleared, level construction site with the Dubai skyline in the distance',
+    video: { src: '/videos/services/waste-excavator-loading.mp4', poster: '/videos/services/waste-excavator-loading-poster.webp' },
+  },
 };
 
 export default function HomePage() {
@@ -73,7 +82,11 @@ export default function HomePage() {
           {groups.map((g) => (
             <div key={g.key} className="grid" style={{ rowGap: 28, padding: '40px 0', borderTop: '1px solid var(--color-ink)' }}>
               <div className="tf" style={{ gridColumn: '1 / span 5' }}>
-                <Image className="ph r-3-2" src={groupImages[g.key].src} alt={groupImages[g.key].alt} width={1200} height={800} sizes="(max-width: 1023px) 100vw, 40vw" />
+                {groupImages[g.key].video ? (
+                  <LoopVideo className="r-3-2" src={groupImages[g.key].video!.src} poster={groupImages[g.key].video!.poster} />
+                ) : (
+                  <Image className="ph r-3-2" src={groupImages[g.key].src} alt={groupImages[g.key].alt} width={1200} height={800} sizes="(max-width: 1023px) 100vw, 40vw" />
+                )}
               </div>
               <div className="tf" style={{ gridColumn: '7 / span 6' }}>
                 <h3 className="disp h-s" style={{ marginBottom: 8 }}>
