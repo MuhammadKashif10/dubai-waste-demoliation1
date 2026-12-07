@@ -37,6 +37,542 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "how-to-choose-a-demolition-contractor-dubai",
+    "title": "How to choose a demolition contractor in Dubai: a checklist",
+    "category": "Planning",
+    "excerpt": "What to check before you hire a demolition contractor in Dubai: licences, permits, waste handling, the contract, safety and hazardous materials.",
+    "answer": "To choose a demolition contractor in Dubai, check five things: that the company is licensed for the work, that it can apply for or support the permit, how its waste will be carried and where it goes, what the written quote and contract include, and how it will protect the building and neighbours. Dubai law requires contractors to be licensed (Local Order No. 3 of 1999), and construction waste must travel in registered, covered vehicles to facilities designated by Dubai Municipality.",
+    "image": "/media/home-demolition.jpg",
+    "imageAlt": "Open interior after a partition wall has been removed",
+    "publishedAt": "2026-12-07",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "interior-demolition-and-strip-out",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This checklist is for owners, landlords, facility managers and project managers comparing quotes for demolition, strip-out or removal work in Dubai. It sets out what to ask each contractor and why, based on the official sources listed at the end. It applies whoever you hire, us included."
+      },
+      {
+        "type": "p",
+        "text": "For an overview of the work we do, see our [demolition and removal services](/services)."
+      },
+      {
+        "type": "h2",
+        "text": "Is the company licensed for the work?"
+      },
+      {
+        "type": "p",
+        "text": "Start here, because everything else depends on it. Ask for a copy of the trade licence and check that its listed activities cover the work you need."
+      },
+      {
+        "type": "h3",
+        "text": "Contractors must be licensed"
+      },
+      {
+        "type": "p",
+        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) treats demolition, modifications and maintenance as construction works and requires the contractors who carry them out to be licensed (Article 3). No construction works may start without a permit (Article 4)."
+      },
+      {
+        "type": "h3",
+        "text": "Can they apply for the permit?"
+      },
+      {
+        "type": "p",
+        "text": "For demolition, the contractor may be the one who applies. On the Dubai Development Authority’s [demolition permit page](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit), the requester is the contractor (checked December 2026). Ask each company which authority regulates your plot and whether it is registered to apply there. Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) explains the process."
+      },
+      {
+        "type": "h3",
+        "text": "Is the waste transport licensed?"
+      },
+      {
+        "type": "p",
+        "text": "Collecting and transporting construction and demolition waste is its own licensed activity. Dubai Municipality’s [technical guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) apply to companies licensed for activity 3811004, Construction and Demolition Waste Collection and Transportation Services. If the contractor does not hold it, ask who will carry the waste and check that company instead."
+      },
+      {
+        "type": "h2",
+        "text": "How will the waste be carried and disposed of?"
+      },
+      {
+        "type": "p",
+        "text": "Ask for a clear answer before you sign. Under Dubai Municipality’s guidelines, vehicles carrying construction and demolition waste must be registered in the company’s name, and unregistered open trucks and pick-ups are not allowed. Open loads must be covered."
+      },
+      {
+        "type": "p",
+        "text": "[Law No. (18) of 2024](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html), Dubai’s waste management law, also requires waste to be taken to disposal sites in authorised vehicles (Article 8) and carriers to cover containers and open vehicles (Article 13). Waste goes to facilities designated by Dubai Municipality, and each trip produces a weight receipt and a waste manifest. Ask to see them. More detail is on our [construction waste collection service](/services/construction-waste-collection-transportation-disposal) page."
+      },
+      {
+        "type": "h2",
+        "text": "What should the quote and contract include?"
+      },
+      {
+        "type": "p",
+        "text": "A good quote describes the job well enough that two contractors could price the same thing. Compare quotes line by line, not just on the total."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The scope: exactly what comes out, and what stays and must be protected",
+          "Exclusions: anything not included, such as making good, hazardous materials or permit fees",
+          "Access and working hours, especially in occupied buildings",
+          "The programme: start date and expected duration",
+          "Who applies for which permits and NOCs, and who pays the fees",
+          "Waste: who collects it, how often, and where it goes"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Local Order No. 3 of 1999 makes the contractor responsible for removing debris and construction waste when the works finish (Article 24), so the quote should say how this is handled. If waste collection is contracted separately, Dubai Municipality’s guidelines say the written contract must state at least the services, the schedule, the price basis, the container details, a 24-hour Dubai contact number, and the terms for renewal and termination."
+      },
+      {
+        "type": "h2",
+        "text": "How will they protect the building and neighbours?"
+      },
+      {
+        "type": "p",
+        "text": "Ask how the work will be done safely, not only how fast. Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property and with the joint liability of the contractor and the supervising engineer (Articles 16 and 19). For permitted demolition, the Dubai Development Authority asks for a method statement with a health, safety and environment plan, an emergency plan, risk assessments and a study of the impact on neighbouring buildings."
+      },
+      {
+        "type": "p",
+        "text": "A contractor who can explain these documents clearly, and say who prepares them, is more likely to manage the work well."
+      },
+      {
+        "type": "h2",
+        "text": "What if hazardous material is found?"
+      },
+      {
+        "type": "p",
+        "text": "Agree this in advance. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and it should not be disturbed until a specialist has surveyed it. A specialist then removes it. Ask each contractor what they would do, and whether they hold the permits themselves or would bring in a specialist."
+      },
+      {
+        "type": "h2",
+        "text": "Red flags when comparing contractors"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "They will not put the scope and price in writing",
+          "They cannot show a trade licence that covers the work",
+          "They suggest starting before approvals or permits are in place",
+          "They plan to carry waste in an unregistered open pick-up, or cannot say where it will go",
+          "They are vague about who prepares the method statement or applies for the permit",
+          "The quote is much lower than others with no explanation of what is left out"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Questions to ask before you sign"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Can I see your trade licence, and which activities does it list?",
+          "Which authority regulates my plot, and will you apply for the permit there?",
+          "Who prepares the method statement and safety documents?",
+          "Who carries the waste, in which vehicles, and to which facility? Will I get the weight receipts?",
+          "What exactly is included, and what is excluded?",
+          "What happens if you find asbestos or another hazardous material?",
+          "What are the working hours, and how will you protect the building and neighbours?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "You will get more useful answers if your own description of the job is clear. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) shows what to send. To ask us for a quote, call or WhatsApp, or use the [enquiry form](/contact). You can read more [about us](/about)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16, 19 and 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Demolition Permit",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (18) of 2024 Regulating Waste Management in Dubai, Articles 8 and 13 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "decoration-works-permit-dubai",
+    "title": "Decoration works permit in Dubai: offices and shops",
+    "category": "Planning",
+    "excerpt": "When office and shop works in Dubai need a decoration works permit, who applies, which units are exempt, and what DDA areas use.",
+    "answer": "In Dubai, decoration works in an office, shop or other commercial, professional or industrial unit larger than 100 square metres need a decoration works permit from Dubai Municipality (Administrative Resolution No. 85 of 2019). A contractor approved by Dubai Municipality applies through the Dubai Building Permit System, with the owner’s written consent. Units of 100 square metres or less, and units in a mall or trade centre, are exempt from the permit but not from the other rules. DDA areas have their own fit-out permit.",
+    "image": "/media/svc-ceiling.jpg",
+    "imageAlt": "Looking up at an office ceiling with part of the suspended ceiling removed, exposing services above",
+    "publishedAt": "2026-12-07",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition",
+      "ceiling-and-false-ceiling-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for office and shop tenants, facility managers and project managers planning interior works in Dubai, including clearing out a space before a new fit-out. It explains when Dubai Municipality’s decoration works permit applies, who applies for it, and what is different in Dubai Development Authority (DDA) areas."
+      },
+      {
+        "type": "p",
+        "text": "If the space needs clearing first, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "What does Administrative Resolution No. 85 of 2019 cover?"
+      },
+      {
+        "type": "p",
+        "text": "[Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html), issued by Dubai Municipality (DM), says decoration works may not be carried out in a unit larger than 100 square metres without a permit (Article 2). Contractors apply through a “self-service” on DM’s permit system, and Gulf News has called it the self-decor permit."
+      },
+      {
+        "type": "h3",
+        "text": "Which units it applies to"
+      },
+      {
+        "type": "p",
+        "text": "The resolution applies to units used for commercial, professional, industrial or office purposes, or for consultations or services, and licensed as an independent business unit (Article 1). Offices and shops are the most common examples."
+      },
+      {
+        "type": "h3",
+        "text": "Units that are exempt from the permit"
+      },
+      {
+        "type": "p",
+        "text": "Two kinds of unit do not need the permit or the completion certificate (Article 4(a)):"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A unit of any size inside a trade centre, which the resolution defines as a commercial complex, shopping mall or similar building",
+          "A unit of 100 square metres or less"
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Rules that still apply to exempt units"
+      },
+      {
+        "type": "p",
+        "text": "Exempt does not mean unregulated. Under Article 4(b), work in an exempt unit must still:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "be carried out by a contractor approved by Dubai Municipality",
+          "follow the technical specifications and the planning and construction laws, including Local Order No. 3 of 1999",
+          "stay within the unit’s boundaries as shown on the approved plans",
+          "meet Civil Defence requirements",
+          "have the written consent of the owner or the owner’s legal representative"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "DM also audits decoration works in exempt units and acts on violations (Article 5)."
+      },
+      {
+        "type": "h2",
+        "text": "Who applies for a decoration works permit, and how?"
+      },
+      {
+        "type": "p",
+        "text": "A contractor approved by Dubai Municipality applies, not the tenant. The application, with the decoration works plans, goes through the decoration works permit self-service on the Dubai Building Permit System (Article 2)."
+      },
+      {
+        "type": "p",
+        "text": "The other conditions in Article 2 are:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "follow the planning and construction laws, including Local Order No. 3 of 1999",
+          "keep the works within the unit’s boundaries on the approved plans, without adding, removing, combining or separating built-up area",
+          "meet Civil Defence requirements",
+          "obtain the written consent of the owner or legal representative",
+          "pay the permit fees"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the works are finished, the completion certificate is also obtained through the Dubai Building Permit System (Article 3)."
+      },
+      {
+        "type": "h2",
+        "text": "Does a strip-out or partition removal need this permit?"
+      },
+      {
+        "type": "p",
+        "text": "The resolution does not say. It does not mention partitions, ceilings, flooring or demolition. Its only reference to removal is the rule that works must not add or remove built-up area."
+      },
+      {
+        "type": "p",
+        "text": "Two other points matter. Local Order No. 3 of 1999 treats demolition, modifications and maintenance as construction works that need a permit (Articles 3 and 4). And [Gulf News reported](https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294) in 2023 that DM’s permit for units over 100 square metres covers suspended ceilings, flooring, shelves and internal partitions. So ask your contractor, or DM, before clearing a unit over 100 square metres. For who has to agree before a partition comes out, see [partition wall removal in Dubai](/blog/partition-wall-removal-permission-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What if the unit is in a DDA area?"
+      },
+      {
+        "type": "p",
+        "text": "Then DDA’s own permits apply. According to DDA’s [construction permits and NOCs](https://dda.gov.ae/en/planning-development/construction/permits-nocs) pages (checked December 2026), the fit-out permit is applied for by the contractor, takes an estimated 2 working days and is valid for 6 months. Structural additions need a building modification request instead, and the building modification permit is also applied for by the contractor."
+      },
+      {
+        "type": "h2",
+        "text": "Mall and retail units"
+      },
+      {
+        "type": "p",
+        "text": "A shop inside a mall or trade centre is exempt from the DM permit whatever its size, but the Article 4(b) rules still apply. The mall operator will also have its own fit-out and strip-out rules, such as working hours, access and waste removal. Ask for them before you plan the programme."
+      },
+      {
+        "type": "h2",
+        "text": "Checklist before work starts"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Check the unit’s size and use, and whether it is inside a mall or trade centre.",
+          "Check which authority regulates the building: DM, DDA or another.",
+          "Get the owner’s written consent.",
+          "Appoint a contractor approved by the relevant authority, and agree who applies for the permit.",
+          "Get the building’s or mall’s own rules for working hours, access and waste.",
+          "If walls or ceilings are coming out, confirm nothing structural is affected."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Clearing an office or shop before a new fit-out? See our services for [walls and partitions](/services/wall-and-partition-demolition) and [ceilings](/services/ceiling-and-false-ceiling-removal), and the guides [strip-out or demolition](/blog/strip-out-or-demolition) and [taking down a false ceiling](/blog/taking-down-a-false-ceiling)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works, Articles 1 to 5 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (fit-out and building modification permits)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3 and 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Gulf News, Dubai Municipality permit for units over 100 sqm (news context, 2023)",
+            "url": "https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "apartment-renovation-approval-dubai",
+    "title": "Renovating an apartment in Dubai: the approvals you need",
+    "category": "Planning",
+    "excerpt": "Which apartment renovation works in Dubai need approval, from whom, and what happens if you skip it. Based on Dubai’s jointly owned property and tenancy laws.",
+    "answer": "Most apartment renovation work in Dubai needs some approval. Under Law No. 6 of 2019, the inside of your unit, including non-load-bearing internal walls, is yours, but structural walls, facades and shared services are common parts. Substantial changes to the structure or external appearance need approval from the Master Developer, the Dubai Land Department and the competent authority. Building management sets the procedure for everything else, and tenants also need the landlord’s permission.",
+    "image": "/media/svc-tile.jpg",
+    "imageAlt": "Wall with a section of white ceramic tiles removed, showing the rendered surface beneath",
+    "publishedAt": "2026-12-07",
+    "relatedServices": [
+      "floor-and-wall-tile-removal",
+      "ceiling-and-false-ceiling-removal",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for apartment owners and landlords planning a renovation in Dubai, especially the removal work that comes first: tiles, ceilings, kitchens, bathrooms or internal walls. It explains which parts of the apartment you control, who else has to approve what, and what happens if approvals are skipped."
+      },
+      {
+        "type": "h2",
+        "text": "Which parts of the apartment are yours to change?"
+      },
+      {
+        "type": "p",
+        "text": "[Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), which governs jointly owned property in Dubai, draws the line between your unit and the building’s common parts."
+      },
+      {
+        "type": "h3",
+        "text": "Your unit"
+      },
+      {
+        "type": "p",
+        "text": "Under Article 9, the unit includes its internal area, its non-load-bearing internal walls and its surrounding walls, the fixtures and fittings installed by the occupant, and additions, modifications and improvements made over time. It does not include utility services inside it that serve the common parts or other units."
+      },
+      {
+        "type": "h3",
+        "text": "The common parts"
+      },
+      {
+        "type": "p",
+        "text": "Under Article 7, the common parts include the structural components (main supports, foundations, columns and structural walls), lifts, tanks and pipes, water mains and sewer pipes, and any part outside the units needed for the building’s safety or operation. These are not yours to change."
+      },
+      {
+        "type": "p",
+        "text": "So floor tiles, a false ceiling or a non-load-bearing partition inside the unit are part of it, while a structural wall or a shared pipe is not. Only a structural engineer can confirm which walls carry load."
+      },
+      {
+        "type": "h2",
+        "text": "When do the developer, DLD and authorities have to approve?"
+      },
+      {
+        "type": "p",
+        "text": "For substantial changes to the structure or the outside of the building. Article 39(a) says an occupant may make substantial alterations or modifications to the structure or external appearance of the unit, or to any part of the jointly owned property, only after approval from the Master Developer, the Dubai Land Department (DLD) and the competent authority. This applies on top of the construction laws, not instead of them."
+      },
+      {
+        "type": "p",
+        "text": "Examples of work that touches the structure or appearance include removing or opening a structural wall, or changing external windows or the facade."
+      },
+      {
+        "type": "h2",
+        "text": "What does building management usually need?"
+      },
+      {
+        "type": "p",
+        "text": "Ask your building management for its procedure. Under Article 6(b), occupants must comply with the Master Community Declaration, the building’s statute and the Building Management Regulation. These differ from building to building, so there is no single list. Typical things to ask about:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "whether you need a no-objection certificate (NOC), and what documents it requires",
+          "contractor registration and access passes",
+          "permitted working hours and noisy-work restrictions",
+          "protection of lifts and corridors, and use of service lifts",
+          "how and when debris can be taken out of the building"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Do removal-only jobs, like tiles or ceilings, need approval?"
+      },
+      {
+        "type": "p",
+        "text": "Usually you still need to tell building management, and often to get its approval. Local Order No. 3 of 1999 treats demolition, modifications and maintenance as construction works (Article 3), and building rules usually cover any work that brings noise, dust, contractors and debris into the building."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s decoration works permit, as set out in [Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html), applies to commercial, office and similar units, not apartments. Gulf News did report in 2023 that DM requires a permit for interior works in units over 100 square metres, so for a large apartment ask DM or your contractor whether a permit applies."
+      },
+      {
+        "type": "p",
+        "text": "For what removal involves, see our [tile removal](/services/floor-and-wall-tile-removal) and [ceiling removal](/services/ceiling-and-false-ceiling-removal) services."
+      },
+      {
+        "type": "h2",
+        "text": "What if you are a tenant?"
+      },
+      {
+        "type": "p",
+        "text": "Then the landlord comes first. Under [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), a tenant may not make changes or carry out restoration works without the landlord’s permission and the licences required by the competent authorities (Article 19). Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) covers the tenant’s position in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "What happens if approvals are skipped?"
+      },
+      {
+        "type": "p",
+        "text": "Under Law No. 6 of 2019, an occupant who makes substantial alterations without approval must put right any damage at their own expense, in the way the Master Developer or the Real Estate Regulatory Agency (RERA) decides. If they do not, RERA or the Master Developer can appoint someone else to do it and recover the cost from the occupant (Article 39(b) and (c)). The law also provides for fines for violations (Article 44)."
+      },
+      {
+        "type": "p",
+        "text": "Separately, Local Order No. 3 of 1999 sets fines for construction works carried out in breach of its rules, doubled for repeat breaches, and allows utility services to be disconnected (Article 28). Building management can also act under the building’s own rules."
+      },
+      {
+        "type": "h2",
+        "text": "Approval checklist"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "If you rent: get the landlord’s written permission first.",
+          "List the work and mark anything that touches structure, facades, windows or shared services.",
+          "For those items: get structural advice and the Master Developer, DLD and authority approvals.",
+          "Ask building management for its renovation procedure and NOC requirements.",
+          "Check whether an authority permit applies to the unit.",
+          "Agree working hours, access and how debris will leave the building."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When you are ready, send us the details of the removal work. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) shows what helps. For internal walls, see [wall and partition demolition](/services/wall-and-partition-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 6, 7, 9, 39 and 44 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Article 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3 and 28 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works, Article 1 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Gulf News, Dubai Municipality permit for units over 100 sqm (news context, 2023)",
+            "url": "https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "partition-wall-removal-permission-dubai",
     "title": "Partition wall removal in Dubai: whose permission you need",
     "category": "Planning",
@@ -89,7 +625,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Ask the building management or owners association what it needs from you before work starts, for example a no-objection certificate (NOC) or a contractor access permit, and which hours work is allowed."
+        "text": "For the wider picture, see [renovating an apartment in Dubai: the approvals you need](/blog/apartment-renovation-approval-dubai). Ask the building management or owners association what it needs from you before work starts, for example a no-objection certificate (NOC) or a contractor access permit, and which hours work is allowed."
       },
       {
         "type": "h3",
@@ -101,7 +637,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The resolution does not mention partitions by name. [Gulf News reported](https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294) that Dubai Municipality’s permit for units over 100 square metres covers internal partitions, suspended ceilings and flooring. Ask your contractor or the authority whether your job falls under it."
+        "text": "The resolution does not mention partitions by name. [Gulf News reported](https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294) that Dubai Municipality’s permit for units over 100 square metres covers internal partitions, suspended ceilings and flooring. Ask your contractor or the authority whether your job falls under it. Our guide to the [decoration works permit](/blog/decoration-works-permit-dubai) explains who applies and which units are exempt."
       },
       {
         "type": "p",
