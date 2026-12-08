@@ -37,6 +37,496 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "restore-rented-apartment-original-condition-dubai",
+    "title": "Moving out of a rental in Dubai: undoing your changes",
+    "category": "Planning",
+    "excerpt": "Do you have to restore a rented apartment in Dubai to its original condition before moving out? What the tenancy law says about changes and the deposit.",
+    "answer": "When you move out of a rented apartment in Dubai, the law expects you to return it in the condition you received it, apart from ordinary wear and tear (Law No. 26 of 2007, Article 21). But you may not remove improvements you made unless this is agreed with the landlord (Article 23). So whether your changes stay or go is a question to settle with the landlord in writing, before any removal starts.",
+    "image": "/media/home-removal.jpg",
+    "imageAlt": "Polished white marble floor tiles ending at a strip of bare, scored screed",
+    "publishedAt": "2026-12-08",
+    "relatedServices": [
+      "wall-and-partition-demolition",
+      "interior-demolition-and-strip-out",
+      "floor-and-wall-tile-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for residential tenants in Dubai who are about to move out and made changes to their apartment or villa, and for landlords checking a property that has been handed back. It explains what the tenancy law says about the condition of the property, removing what you added, and the security deposit."
+      },
+      {
+        "type": "p",
+        "text": "If you agree that partitions or other additions should come out, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "What condition must the property be returned in?"
+      },
+      {
+        "type": "p",
+        "text": "[Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), which governs rental relationships in Dubai, says the tenant must hand the property back to the landlord in the condition in which it was received, except for ordinary wear and tear (Article 21)."
+      },
+      {
+        "type": "p",
+        "text": "That is why the condition at the start of the lease matters. If you have move-in photos, a condition report or the original floor plan, find them now. They are the clearest evidence of what “original condition” means for your property."
+      },
+      {
+        "type": "h2",
+        "text": "Can you take out what you added?"
+      },
+      {
+        "type": "p",
+        "text": "Not automatically. Under Article 23, a tenant may not remove leasehold improvements they have made unless this has been agreed with the landlord. The law’s starting point is that an improvement, such as a fitted wardrobe or a new floor, stays."
+      },
+      {
+        "type": "p",
+        "text": "In practice, landlords often want some changes kept and others removed. Agree in writing, item by item, what stays, what comes out, and what the finished surfaces should look like. Check the tenancy contract first: it may already say what happens to alterations at the end of the lease."
+      },
+      {
+        "type": "h3",
+        "text": "Removal is still building work"
+      },
+      {
+        "type": "p",
+        "text": "Taking things out brings noise, dust, contractors and debris into the building. In a jointly owned building, occupiers must follow the building’s rules ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 6), so ask building management about working hours, access and how debris can leave the building before you book anyone."
+      },
+      {
+        "type": "h2",
+        "text": "What if changes were made without approval?"
+      },
+      {
+        "type": "p",
+        "text": "A tenant may not make changes or carry out restoration works in the property without the landlord’s permission and the licences required by the competent authorities (Article 19). If you made changes without permission, raise them with the landlord before you move out rather than leaving them to be found at inspection."
+      },
+      {
+        "type": "p",
+        "text": "Changes that put the property’s safety at risk are treated seriously: the law allows a landlord to seek eviction before the lease ends if the tenant makes changes that make the property unsafe in a way that means it cannot be restored to its original state (Article 25). Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) explains who has to agree before one comes out."
+      },
+      {
+        "type": "h2",
+        "text": "How does this affect the security deposit?"
+      },
+      {
+        "type": "p",
+        "text": "Article 20 allows a landlord to take a security deposit to guarantee the maintenance of the property, and to refund it, or what is left of it, when the lease ends. If the property is not returned in the agreed condition, the cost of putting it right may be taken from the deposit."
+      },
+      {
+        "type": "p",
+        "text": "To avoid a dispute, agree the reinstatement scope with the landlord, keep it in writing, and take photos when the work is finished and when you hand over the keys."
+      },
+      {
+        "type": "h2",
+        "text": "What does reinstatement usually involve?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on what was changed. Common items in apartments and villas include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Partitions added to create an extra room or divide a space",
+          "Built-in shelving, wardrobes or joinery fixed to walls",
+          "Flooring laid over or in place of the original tiles",
+          "False ceiling features, wall cladding or feature walls",
+          "Fixings, brackets and holes left behind by wall-mounted items"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Removal is only half the job. The surfaces behind usually need making good, such as filling, plastering or repainting walls, or repairing the floor where a partition stood. Agree who does this, and to what standard, before work starts."
+      },
+      {
+        "type": "p",
+        "text": "For the removal itself, see [interior demolition and strip-out](/services/interior-demolition-and-strip-out) and [floor and wall tile removal](/services/floor-and-wall-tile-removal). If the debris needs to go, we can arrange [construction waste collection](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "If you and the landlord disagree"
+      },
+      {
+        "type": "p",
+        "text": "Go back to the documents: the tenancy contract, any written permission you were given, and your move-in records. If you still cannot agree, take advice on Dubai’s rental dispute process before the deposit is settled or the keys are handed over."
+      },
+      {
+        "type": "h2",
+        "text": "Move-out checklist"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Find your tenancy contract, move-in photos and any written permissions.",
+          "List every change you made to the property.",
+          "Agree with the landlord, in writing, which changes stay and which come out.",
+          "Ask building management about working hours, access and debris removal.",
+          "Book the removal and making-good work early enough to finish before handover.",
+          "Photograph the finished property at handover."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To ask us about removal work, call or WhatsApp with the location, a list of what needs to come out and photos. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) shows what helps."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Articles 19, 20, 21, 23 and 25 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 6 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "load-bearing-wall-dubai",
+    "title": "Is that wall load-bearing? What Dubai owners should know",
+    "category": "Planning",
+    "excerpt": "How to find out whether a wall is load-bearing before removal work in Dubai, who can confirm it, and who owns structural walls in a shared building.",
+    "answer": "You cannot reliably tell whether a wall is load-bearing by looking at it or knocking on it. Clues such as thickness, position and material are only hints. In Dubai, a structural engineer confirms it from the building’s drawings and a site check. In an apartment building, structural walls are common parts of the building under Law No. 6 of 2019, so a single owner or tenant cannot decide to remove one.",
+    "image": "/media/svc-stripout.jpg",
+    "imageAlt": "Empty concrete floor with columns and beams carrying the slab above, and a large window at the far end",
+    "publishedAt": "2026-12-08",
+    "relatedServices": [
+      "wall-and-partition-demolition",
+      "partial-and-complete-building-demolition",
+      "interior-demolition-and-strip-out"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for apartment and villa owners in Dubai planning a layout change. It explains what a load-bearing wall does, why the usual clues are not enough, who can confirm whether a wall is structural, and what that means for your plans."
+      },
+      {
+        "type": "p",
+        "text": "Once a wall has been confirmed as a partition, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "What does a load-bearing wall do?"
+      },
+      {
+        "type": "p",
+        "text": "A load-bearing wall carries weight from above, such as a floor slab, a roof or the walls on the floors above, and passes it down to the foundations. Some walls also keep the building stable against sideways forces. Removing or cutting into one without a replacement support can cause cracking, sagging or worse."
+      },
+      {
+        "type": "p",
+        "text": "A partition, by contrast, only divides space. It carries its own weight and little else, which is why partitions can usually be taken out once the right approvals are in place."
+      },
+      {
+        "type": "h2",
+        "text": "Which clues suggest a wall may be structural?"
+      },
+      {
+        "type": "p",
+        "text": "Some features make it more likely that a wall carries load. Use them to decide which walls to ask an engineer about, not to decide which walls can come out."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "It is an external wall, or it sits directly above or below a wall on the next floor.",
+          "It is noticeably thicker than the other internal walls.",
+          "It is made of solid concrete or blockwork rather than gypsum board on a frame.",
+          "Beams, slabs or roof members rest on it or end at it.",
+          "It surrounds a lift, a stair or a shaft for services."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Clues are hints, never a decision"
+      },
+      {
+        "type": "p",
+        "text": "None of these clues is proof. A thin wall can carry load, and a thick one may not. A wall that sounds hollow may still contain structure, pipes, cables or ducts. Knocking on a wall, or a contractor’s opinion on quote day, is not a structural assessment."
+      },
+      {
+        "type": "h2",
+        "text": "Who can confirm whether a wall is load-bearing in Dubai?"
+      },
+      {
+        "type": "p",
+        "text": "A qualified structural engineer, usually working for a licensed engineering consultant. The engineer checks the building’s structural or as-built drawings and the wall itself, and confirms in writing whether it carries load."
+      },
+      {
+        "type": "p",
+        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) treats modifications and demolition as construction works that need a permit, requires the contractors who carry them out to be licensed (Articles 3 and 4), and makes the contractor and the supervising engineer jointly liable for the work (Article 19). Structural changes are therefore a job for licensed professionals, not a decision for the owner or the person doing the removal."
+      },
+      {
+        "type": "h3",
+        "text": "Where to find the drawings"
+      },
+      {
+        "type": "p",
+        "text": "Ask the building management, the developer or, if you rent, your landlord for the approved drawings of the unit. For a villa, the original consultant or the master developer may have them. Without drawings, the engineer may need to open up part of the wall to check."
+      },
+      {
+        "type": "h2",
+        "text": "Who owns the structural walls in an apartment building?"
+      },
+      {
+        "type": "p",
+        "text": "Not the individual owner. Under [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), which governs jointly owned property in Dubai, the structural components of a building, including main supports, columns and structural walls, are common parts (Article 7). Your unit includes its non-load-bearing internal walls, but not the structure (Article 9)."
+      },
+      {
+        "type": "p",
+        "text": "Substantial alterations to the structure need approval from the Master Developer, the Dubai Land Department and the competent authority (Article 39). Our guide to [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai) explains who approves what."
+      },
+      {
+        "type": "p",
+        "text": "If you rent, the landlord’s permission and any licences the authorities require come first ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 19), whether the wall is structural or not."
+      },
+      {
+        "type": "h2",
+        "text": "Can a load-bearing wall ever be removed?"
+      },
+      {
+        "type": "p",
+        "text": "Sometimes, but only as an engineered change. An engineer designs a replacement support, such as a beam with columns or posts, and the change goes through the permit and approval process before anyone touches the wall. In a shared building, the approvals in Law No. 6 of 2019 apply as well."
+      },
+      {
+        "type": "p",
+        "text": "It is never a do-it-yourself job, and it should not be priced or started on the strength of a site visit alone. For villas, our guide to the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai) covers the permit route. Where larger parts of a structure are coming down, see [partial demolition: when part of a building stays](/blog/partial-demolition) and our [partial and complete building demolition](/services/partial-and-complete-building-demolition) service."
+      },
+      {
+        "type": "h2",
+        "text": "What about partitions?"
+      },
+      {
+        "type": "p",
+        "text": "Once an engineer has confirmed that a wall is a partition, removing it is usually simpler, but it still needs the right permissions: from the landlord if you rent, from the building management in a shared building, and sometimes a permit. Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) sets these out."
+      },
+      {
+        "type": "h2",
+        "text": "Before you plan to remove a wall"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Mark every wall you want to remove or open up on a plan or photo.",
+          "Get the approved drawings for the unit or villa.",
+          "Have a structural engineer confirm, in writing, which walls are structural.",
+          "Get the approvals that apply: landlord, building management, master developer, authority.",
+          "Only then ask for removal quotes, and share the engineer’s findings."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When you contact us about removing a wall, tell us whether it has been checked by an engineer and send the drawings or photos you have. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) covers the rest."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 7, 9 and 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4 and 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Article 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "villa-modification-permit-dubai",
+    "title": "Villa modification permit in Dubai: removing walls and more",
+    "category": "Planning",
+    "excerpt": "When changes to a villa in Dubai need a permit, who applies, when the master developer must agree, and what to check before a wall comes out.",
+    "answer": "Usually, yes. Under Local Order No. 3 of 1999, additions and modifications to an existing building are construction works, and construction works need a permit (Articles 3 and 4). The permit comes from the authority that regulates your plot. In Dubai Development Authority (DDA) areas, the contractor requests a building modification permit once the building has its completion certificate. Your master developer or community may need to approve the change too.",
+    "image": "/media/svc-roof.jpg",
+    "imageAlt": "Concrete roof slab with a section cut away to expose the reinforcement, with the Dubai skyline in the distance",
+    "publishedAt": "2026-12-08",
+    "relatedServices": [
+      "wall-and-partition-demolition",
+      "partial-and-complete-building-demolition",
+      "roof-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa owners in Dubai planning to change a layout, open up rooms, remove part of a structure or add to the building. It explains when a permit is needed, who applies, and who else may have to agree, based on the official sources listed at the end."
+      },
+      {
+        "type": "p",
+        "text": "If the approvals are already in place and you need walls taken out, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Do villa modifications count as construction works?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), which regulates construction works in Dubai, defines construction works to include building, demolition, maintenance, additions and modifications (Article 3). It says no construction works may be carried out without a permit (Article 4). Owning the villa outright does not change this: the order applies to the work, not to who owns the property."
+      },
+      {
+        "type": "p",
+        "text": "In practice, this covers changes such as removing or moving internal walls, enlarging openings, taking down part of a structure, or building an extension. Whether a small job needs a full permit depends on the authority, so ask before work starts rather than after."
+      },
+      {
+        "type": "h2",
+        "text": "Who applies for a villa modification permit?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on the authority that regulates your plot. Dubai has more than one planning and building authority, and your consultant or master developer can confirm which applies."
+      },
+      {
+        "type": "h3",
+        "text": "The owner, through licensed professionals"
+      },
+      {
+        "type": "p",
+        "text": "Local Order No. 3 of 1999 describes the applicant for a permit as the owner or the owner’s legal representative, and requires the contractors who carry out construction works to be licensed (Article 3). In practice, an engineering consultant usually prepares the drawings and a licensed contractor carries out the work."
+      },
+      {
+        "type": "h3",
+        "text": "DDA areas: the building modification permit"
+      },
+      {
+        "type": "p",
+        "text": "For plots it regulates, the Dubai Development Authority lists a Building Modification Permit among its [construction permits and NOCs](https://dda.gov.ae/en/planning-development/construction/permits-nocs). The contractor requests it online, and it applies to buildings that already have a building completion certificate (checked December 2026). DDA’s fit-out permit is a separate service, and structural additions need a building modification request rather than a fit-out permit."
+      },
+      {
+        "type": "h3",
+        "text": "Dubai Municipality areas"
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality (DM) regulates many villa areas and runs its own permit services for additions and modifications. Its procedure and document list are set out on the DM portal. Read the current service page, or ask your consultant, before you apply."
+      },
+      {
+        "type": "h2",
+        "text": "Does your community need to approve it too?"
+      },
+      {
+        "type": "p",
+        "text": "Often, yes. Many villa communities are part of a master-planned development with its own rules on what owners can change, especially anything visible from outside."
+      },
+      {
+        "type": "p",
+        "text": "Where a villa is part of a jointly owned property or master community governed by [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), owners and occupiers must comply with the Master Community Declaration and the community’s management rules (Article 6). Substantial alterations to the structure or the external appearance need approval from the Master Developer, the Dubai Land Department and the competent authority (Article 39)."
+      },
+      {
+        "type": "p",
+        "text": "Many master developers and community managers run their own approval process for home modifications, usually ending in a no-objection certificate (NOC). Ask yours what it needs, who may apply, and whether contractor access depends on the NOC. Get the NOC before you apply to the authority if the authority asks for it."
+      },
+      {
+        "type": "h2",
+        "text": "What if the wall is load-bearing?"
+      },
+      {
+        "type": "p",
+        "text": "Then it is a structural change, and it needs an engineer’s design before anything else. In a villa, the owner usually controls the whole structure, so there may be no co-owners to ask, but the structural question is the same as in an apartment: you cannot tell by looking whether a wall carries the floor or roof above."
+      },
+      {
+        "type": "p",
+        "text": "Have a structural engineer check the wall against the villa’s drawings before it is included in any permit application or quote. Our guide [is that wall load-bearing?](/blog/load-bearing-wall-dubai) explains what an engineer looks at and why clues alone are not enough."
+      },
+      {
+        "type": "h2",
+        "text": "Is it a modification or a demolition?"
+      },
+      {
+        "type": "p",
+        "text": "The line matters because the permit route can differ. Opening up a few rooms is a modification. Taking down a whole wing, a roof or the entire villa is demolition, and demolition has its own permit, method statement and utility NOCs."
+      },
+      {
+        "type": "p",
+        "text": "If part of the villa is coming down, read our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) and [partial demolition: when part of a building stays](/blog/partial-demolition). For roofs, see [roof demolition](/services/roof-demolition), and for larger works, [partial and complete building demolition](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "What happens if you modify a villa without a permit?"
+      },
+      {
+        "type": "p",
+        "text": "Local Order No. 3 of 1999 sets fines for construction works carried out in breach of its rules, doubled for a repeat breach, and allows utility services to be disconnected (Article 28). Where Law No. 6 of 2019 applies, an owner who makes substantial alterations without approval can be required to put things right at their own expense (Article 39)."
+      },
+      {
+        "type": "p",
+        "text": "Unapproved changes can also cause problems later, for example when the villa is sold, extended again or inspected. It is simpler to get the approvals first."
+      },
+      {
+        "type": "h2",
+        "text": "Villa modification checklist"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Describe the change: which walls, openings or parts of the structure are affected.",
+          "Have a structural engineer check any wall or element that might carry load.",
+          "Confirm which authority regulates your plot.",
+          "Ask your master developer or community manager whether an NOC is needed, and get it.",
+          "Appoint a licensed contractor, and confirm who applies for the permit.",
+          "Keep the permit and approvals on site, and agree how the debris will be removed."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the approvals are in place, call or WhatsApp us with the community, what needs to come out and photos of the area. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) shows what helps."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4 and 28 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Building Modification Permit, Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 6 and 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "how-to-choose-a-demolition-contractor-dubai",
     "title": "How to choose a demolition contractor in Dubai: a checklist",
     "category": "Planning",
@@ -445,7 +935,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "So floor tiles, a false ceiling or a non-load-bearing partition inside the unit are part of it, while a structural wall or a shared pipe is not. Only a structural engineer can confirm which walls carry load."
+        "text": "So floor tiles, a false ceiling or a non-load-bearing partition inside the unit are part of it, while a structural wall or a shared pipe is not. Only a structural engineer can confirm which walls carry load: see [is that wall load-bearing?](/blog/load-bearing-wall-dubai)"
       },
       {
         "type": "h2",
@@ -499,7 +989,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Then the landlord comes first. Under [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), a tenant may not make changes or carry out restoration works without the landlord’s permission and the licences required by the competent authorities (Article 19). Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) covers the tenant’s position in more detail."
+        "text": "Then the landlord comes first. Under [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), a tenant may not make changes or carry out restoration works without the landlord’s permission and the licences required by the competent authorities (Article 19). Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) covers the tenant’s position in more detail, and [moving out of a rental](/blog/restore-rented-apartment-original-condition-dubai) covers undoing changes at the end of a lease."
       },
       {
         "type": "h2",
@@ -613,7 +1103,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The same law says the landlord provides the approvals a tenant needs for decoration works that do not affect the structure (Article 18). It asks the tenant to hand the property back in the condition it was received, apart from normal wear and tear (Article 21), and says a tenant may not remove improvements they have made unless this has been agreed with the landlord (Article 23). Together, these mean that whether a partition you added should stay or go is something to agree with the landlord, not to decide alone."
+        "text": "The same law says the landlord provides the approvals a tenant needs for decoration works that do not affect the structure (Article 18). It asks the tenant to hand the property back in the condition it was received, apart from normal wear and tear (Article 21), and says a tenant may not remove improvements they have made unless this has been agreed with the landlord (Article 23). Together, these mean that whether a partition you added should stay or go is something to agree with the landlord, not to decide alone. If you are moving out, see [undoing your changes when you leave a rental](/blog/restore-rented-apartment-original-condition-dubai)."
       },
       {
         "type": "h3",
@@ -677,7 +1167,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Only a qualified structural engineer can confirm this. A wall that looks like a light partition may carry load, or hide pipes, cables or ducts. Under Law No. 6 of 2019, structural walls are common parts of the building, so removing one is never a decision for a single owner or tenant. Do not start removal until the wall has been checked."
+        "text": "Only a qualified structural engineer can confirm this. A wall that looks like a light partition may carry load, or hide pipes, cables or ducts. Under Law No. 6 of 2019, structural walls are common parts of the building, so removing one is never a decision for a single owner or tenant. Do not start removal until the wall has been checked. Our guide [is that wall load-bearing?](/blog/load-bearing-wall-dubai) explains what an engineer looks at."
       },
       {
         "type": "h2",
@@ -815,7 +1305,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "This covers partial demolition too. Dubai Municipality (DM) lists a “Permit to Carry Out Demolition Works” among [its services](https://www.dm.gov.ae/dubai-municipality-services/), described as covering full or partial demolition. Read the current service card on the DM portal before applying. If only part of a building is coming down, see [partial demolition: when part of a building stays](/blog/partial-demolition)."
+        "text": "This covers partial demolition too. Dubai Municipality (DM) lists a “Permit to Carry Out Demolition Works” among [its services](https://www.dm.gov.ae/dubai-municipality-services/), described as covering full or partial demolition. Read the current service card on the DM portal before applying. If only part of a building is coming down, see [partial demolition: when part of a building stays](/blog/partial-demolition). For layout changes and extensions to a villa, which are modifications rather than demolition, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
       },
       {
         "type": "h2",
