@@ -288,7 +288,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If you rent, the landlord’s permission and any licences the authorities require come first ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 19), whether the wall is structural or not."
+        "text": "If you rent, the landlord’s permission and any licences the authorities require come first ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 19), whether the wall is structural or not. If you are moving out, see [undoing your changes when you leave a rental](/blog/restore-rented-apartment-original-condition-dubai)."
       },
       {
         "type": "h2",
@@ -363,7 +363,7 @@ export const posts: Post[] = [
     "title": "Villa modification permit in Dubai: removing walls and more",
     "category": "Planning",
     "excerpt": "When changes to a villa in Dubai need a permit, who applies, when the master developer must agree, and what to check before a wall comes out.",
-    "answer": "Usually, yes. Under Local Order No. 3 of 1999, additions and modifications to an existing building are construction works, and construction works need a permit (Articles 3 and 4). The permit comes from the authority that regulates your plot. In Dubai Development Authority (DDA) areas, the contractor requests a building modification permit once the building has its completion certificate. Your master developer or community may need to approve the change too.",
+    "answer": "Usually, yes: under Local Order No. 3 of 1999, additions and modifications to an existing building are construction works, and construction works need a permit (Articles 3 and 4). The permit comes from the authority that regulates your plot. In Dubai Development Authority (DDA) areas, the contractor requests a building modification permit once the building has its completion certificate. Your master developer or community may need to approve the change too.",
     "image": "/media/svc-roof.jpg",
     "imageAlt": "Concrete roof slab with a section cut away to expose the reinforcement, with the Dubai skyline in the distance",
     "publishedAt": "2026-12-08",
@@ -423,7 +423,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Dubai Municipality (DM) regulates many villa areas and runs its own permit services for additions and modifications. Its procedure and document list are set out on the DM portal. Read the current service page, or ask your consultant, before you apply."
+        "text": "If Dubai Municipality (DM) regulates your plot, check the current permit service and document list in [DM’s services](https://www.dm.gov.ae/dubai-municipality-services/), or ask your consultant, before you apply. We have not summarised DM’s villa procedure here, because it should be read from DM’s own current page."
       },
       {
         "type": "h2",
@@ -475,7 +475,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Unapproved changes can also cause problems later, for example when the villa is sold, extended again or inspected. It is simpler to get the approvals first."
+        "text": "It is simpler, and cheaper, to get the approvals before work starts than to put things right afterwards."
       },
       {
         "type": "h2",
@@ -520,6 +520,11 @@ export const posts: Post[] = [
           {
             "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 6 and 39 (Dubai Legislation Portal)",
             "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, services list",
+            "url": "https://www.dm.gov.ae/dubai-municipality-services/",
             "checked": "December 2026"
           }
         ]
@@ -907,7 +912,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for apartment owners and landlords planning a renovation in Dubai, especially the removal work that comes first: tiles, ceilings, kitchens, bathrooms or internal walls. It explains which parts of the apartment you control, who else has to approve what, and what happens if approvals are skipped."
+        "text": "This guide is for apartment owners and landlords planning a renovation in Dubai, especially the removal work that comes first: tiles, ceilings, kitchens, bathrooms or internal walls. It explains which parts of the apartment you control, who else has to approve what, and what happens if approvals are skipped. For villas, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
       },
       {
         "type": "h2",
@@ -1167,7 +1172,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Only a qualified structural engineer can confirm this. A wall that looks like a light partition may carry load, or hide pipes, cables or ducts. Under Law No. 6 of 2019, structural walls are common parts of the building, so removing one is never a decision for a single owner or tenant. Do not start removal until the wall has been checked. Our guide [is that wall load-bearing?](/blog/load-bearing-wall-dubai) explains what an engineer looks at."
+        "text": "Only a qualified structural engineer can confirm this. A wall that looks like a light partition may carry load, or hide pipes, cables or ducts. Under Law No. 6 of 2019, structural walls are common parts of the building, so removing one is never a decision for a single owner or tenant. Do not start removal until the wall has been checked: our guide [is that wall load-bearing?](/blog/load-bearing-wall-dubai) explains what an engineer looks at."
       },
       {
         "type": "h2",
@@ -1305,7 +1310,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "This covers partial demolition too. Dubai Municipality (DM) lists a “Permit to Carry Out Demolition Works” among [its services](https://www.dm.gov.ae/dubai-municipality-services/), described as covering full or partial demolition. Read the current service card on the DM portal before applying. If only part of a building is coming down, see [partial demolition: when part of a building stays](/blog/partial-demolition). For layout changes and extensions to a villa, which are modifications rather than demolition, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+        "text": "This covers partial demolition too. Dubai Municipality (DM) lists a “Permit to Carry Out Demolition Works” among [its services](https://www.dm.gov.ae/dubai-municipality-services/), described as covering full or partial demolition. Read the current service card on the DM portal before applying. If only part of a building is coming down, see [partial demolition: when part of a building stays](/blog/partial-demolition); for villa layout changes and extensions, which are modifications rather than demolition, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
       },
       {
         "type": "h2",

@@ -36,6 +36,7 @@ This folder is the operating manual for growing the site's search visibility (Go
 | [`14-ARTICLE-REGISTRY.md`](14-ARTICLE-REGISTRY.md) | Every existing (E-1 to E-6) and planned (I-1 to I-21) article with its unique keyword and status; rejected topics | **Gate** before briefing any article | 08, 10 |
 | [`15-SEO-SKILLS.md`](15-SEO-SKILLS.md) | Installed SEO skills, what each does and how to run its scripts here | Running audits, QA checks, drift monitoring | 13 |
 | [`16-SKILL-AUDIT-2026-12-05.md`](16-SKILL-AUDIT-2026-12-05.md) | Fresh skill-based audit (2026-12-05), gap analysis and the doc changes it caused | Seeing what is open and why | All |
+| [`17-QA-LOG.md`](17-QA-LOG.md) | Release-by-release QA record: pre-publish checklist, scorecard and open post-publish actions | After every publish or material update | 11, 13, 14 |
 | [`30-DAY-SEO-CONTENT-PLAN.md`](30-DAY-SEO-CONTENT-PLAN.md) (and `.pdf`) | Day-by-day publishing plan 2026-12-07 to 2027-01-05: 20 new articles and 6 updates, with outlines, questions, links and sources; documents the shortfall against 60 slots | Scheduling and briefing articles | 03, 05–14 |
 
 ## 3. How to use the system
