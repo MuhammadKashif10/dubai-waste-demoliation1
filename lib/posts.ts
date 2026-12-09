@@ -37,6 +37,194 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "demolition-method-statement-dubai",
+    "title": "Demolition method statement in Dubai: what it covers",
+    "category": "Demolition",
+    "excerpt": "What a demolition method statement in Dubai covers, when an authority asks for one, who prepares it, and what an owner should check before work starts.",
+    "answer": "A demolition method statement explains how a demolition will be carried out safely: the order of work, the health, safety and environment (HSE) plan, the emergency plan, the risk assessments and how neighbouring buildings will be protected. In Dubai Development Authority (DDA) areas, it is one of the documents the contractor submits with the demolition permit application. Other authorities set their own document lists, so check the one for your plot.",
+    "image": "/media/home-waste.jpg",
+    "imageAlt": "Cleared, level site enclosed by temporary hoarding, with the Dubai skyline in haze behind",
+    "publishedAt": "2026-12-09",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "interior-demolition-and-strip-out",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners, consultants, project managers and facility managers who are asked to review a contractor’s submission for a demolition in Dubai. It explains what a method statement covers, when one is requested, who prepares it and what to check. It does not reproduce a template: each statement should be written for the building in question."
+      },
+      {
+        "type": "p",
+        "text": "For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "When is a demolition method statement requested?"
+      },
+      {
+        "type": "p",
+        "text": "Most often, as part of a demolition permit application. On the Dubai Development Authority’s [demolition permit page](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit), the documents listed include a method statement with an HSE plan, an emergency plan and risk assessments. The same list asks for a site setting-out plan, a fence or hoarding layout, a study of the impact on neighbouring buildings, site photographs and utility no-objection certificates (NOCs) (checked December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "Other authorities, including Dubai Municipality, publish their own requirements, and the list can differ. Check the current list for the authority that regulates your plot rather than assuming another authority’s list applies. Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) covers the whole application."
+      },
+      {
+        "type": "h2",
+        "text": "What goes into a demolition method statement?"
+      },
+      {
+        "type": "p",
+        "text": "The detail depends on the building and the authority. Based on what DDA asks for and the duties set by Dubai law, expect the following parts."
+      },
+      {
+        "type": "h3",
+        "text": "The sequence of work"
+      },
+      {
+        "type": "p",
+        "text": "This is the core of the statement: the order in which the building comes down. It should say what is stripped out first, which parts are removed next, how the structure is taken down, and what equipment and access will be used. For a partial demolition, it should also show where the cut line is and how the part that stays will be supported."
+      },
+      {
+        "type": "h3",
+        "text": "HSE plan, emergency plan and risk assessments"
+      },
+      {
+        "type": "p",
+        "text": "DDA asks for these as part of the method statement. The risk assessments identify the hazards of each activity and how they will be controlled. The emergency plan sets out what happens if something goes wrong, and who is responsible on site."
+      },
+      {
+        "type": "h3",
+        "text": "Protecting neighbours and the public"
+      },
+      {
+        "type": "p",
+        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), which regulates construction works in Dubai, deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). DDA asks for a study of the impact on neighbouring buildings. The method statement should explain how adjoining buildings, boundary walls, roads and footpaths will be protected while the work is under way."
+      },
+      {
+        "type": "h3",
+        "text": "Hoarding and site set-up"
+      },
+      {
+        "type": "p",
+        "text": "DDA asks for a fence or hoarding layout. Separately, Dubai’s waste management law requires temporary fences around construction and demolition sites so that waste does not scatter beyond them ([Law No. (18) of 2024](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html), Article 7). The set-up section usually also covers site access, vehicle movements and where materials and waste are held."
+      },
+      {
+        "type": "h3",
+        "text": "Isolating utilities"
+      },
+      {
+        "type": "p",
+        "text": "Services must be disconnected before the structure is touched. For mechanical demolition, DDA lists NOCs from the Dubai Electricity and Water Authority (DEWA) and the telecom provider. The method statement should confirm that services will be isolated, and by whom, before demolition starts."
+      },
+      {
+        "type": "h3",
+        "text": "Waste handling"
+      },
+      {
+        "type": "p",
+        "text": "When the works finish, the contractor must remove the debris and construction waste (Local Order No. 3 of 1999, Article 24). Dubai Municipality’s [guidelines for construction and demolition waste](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) require it to be carried in registered, covered vehicles to facilities designated by Dubai Municipality. The statement should say how waste leaves the site and who carries it. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal) and [planning for construction waste](/blog/planning-for-construction-waste)."
+      },
+      {
+        "type": "h3",
+        "text": "Hazardous materials"
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it. The method statement should say what happens if suspect material is found."
+      },
+      {
+        "type": "h2",
+        "text": "Who prepares the method statement?"
+      },
+      {
+        "type": "p",
+        "text": "Usually the demolition contractor, sometimes with input from the consultant or supervising engineer. In DDA areas the contractor is the requester for the demolition permit, so the contractor submits the documents. Practice varies between authorities and contracts, so do not assume."
+      },
+      {
+        "type": "p",
+        "text": "Agree in writing who prepares the statement, who reviews it on the owner’s side, and who signs it off before it is submitted."
+      },
+      {
+        "type": "h2",
+        "text": "What should an owner check in a method statement?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "It is written for your building, not copied from another job.",
+          "The sequence matches the agreed scope, including exactly what stays.",
+          "It names who is responsible on site and gives emergency contacts.",
+          "It explains how neighbouring buildings, roads and the public are protected.",
+          "The hoarding layout matches the real site and its access.",
+          "It confirms utilities will be isolated, and by whom, before demolition.",
+          "It says who carries the waste and where it goes.",
+          "It sets out what happens if asbestos or another hazardous material is found.",
+          "It matches the quote: no work in the statement that the price leaves out."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A contractor who can explain its method statement clearly is easier to work with. Our checklist for [choosing a demolition contractor in Dubai](/blog/how-to-choose-a-demolition-contractor-dubai) lists other questions to ask."
+      },
+      {
+        "type": "h2",
+        "text": "Do interior strip-outs need a method statement?"
+      },
+      {
+        "type": "p",
+        "text": "Not usually as part of a demolition permit, because a strip-out leaves the structure in place. But building management may ask the contractor for a method statement or risk assessment before interior works start, and the rules vary from building to building. Ask what it needs before you book the work."
+      },
+      {
+        "type": "p",
+        "text": "Offices and shops may also need a permit for interior works: see our guide to the [decoration works permit](/blog/decoration-works-permit-dubai). For the work itself, see [interior demolition and strip-out](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "Planning a demolition?"
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the type of building and whether it is a full or partial demolition. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) lists what helps. For part of a building, see [partial demolition: when part of a building stays](/blog/partial-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Dubai Development Authority, Demolition Permit",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 16, 19 and 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (18) of 2024 Regulating Waste Management in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "restore-rented-apartment-original-condition-dubai",
     "title": "Moving out of a rental in Dubai: undoing your changes",
     "category": "Planning",
@@ -459,7 +647,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The line matters because the permit route can differ. Opening up a few rooms is a modification. Taking down a whole wing, a roof or the entire villa is demolition, and demolition has its own permit, method statement and utility NOCs."
+        "text": "The line matters because the permit route can differ. Opening up a few rooms is a modification. Taking down a whole wing, a roof or the entire villa is demolition, and demolition has its own permit, [method statement](/blog/demolition-method-statement-dubai) and utility NOCs."
       },
       {
         "type": "p",
@@ -627,7 +815,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Ask how the work will be done safely, not only how fast. Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property and with the joint liability of the contractor and the supervising engineer (Articles 16 and 19). For permitted demolition, the Dubai Development Authority asks for a method statement with a health, safety and environment plan, an emergency plan, risk assessments and a study of the impact on neighbouring buildings."
+        "text": "Ask how the work will be done safely, not only how fast. Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property and with the joint liability of the contractor and the supervising engineer (Articles 16 and 19). For permitted demolition, the Dubai Development Authority asks for a [method statement](/blog/demolition-method-statement-dubai) with a health, safety and environment plan, an emergency plan, risk assessments and a study of the impact on neighbouring buildings."
       },
       {
         "type": "p",
@@ -1353,7 +1541,7 @@ export const posts: Post[] = [
         "items": [
           "A site setting-out plan showing the area to be demolished",
           "A fence or hoarding layout",
-          "A method statement, with a health, safety and environment (HSE) plan, an emergency plan and risk assessments",
+          "A [method statement](/blog/demolition-method-statement-dubai), with a health, safety and environment (HSE) plan, an emergency plan and risk assessments",
           "A study of the impact on neighbouring buildings",
           "Photographs of the site",
           "No-objection certificates (NOCs): for mechanical demolition, from the Dubai Electricity and Water Authority (DEWA) and the telecom provider"
@@ -1537,50 +1725,305 @@ export const posts: Post[] = [
     ],
   },
   {
-    slug: 'planning-for-construction-waste',
-    title: 'Planning for construction waste before work starts',
-    category: 'Construction waste',
-    excerpt: 'Why it helps to decide early who collects, transports and disposes of the waste a demolition produces.',
-    answer: "Plan demolition waste before work starts. Decide who collects it, check site access and building rules for loading, give a rough idea of the volume by describing what is being removed, and set the date the site must be clear by.",
-    image: '/media/blog-waste.jpg',
-    imageAlt: 'Small pile of broken concrete on a swept floor inside an empty building',
-    publishedAt: '2026-11-28',
-    updatedAt: '2026-12-02',
-    relatedServices: ['construction-waste-collection-transportation-disposal', 'interior-demolition-and-strip-out', 'partial-and-complete-building-demolition'],
-    body: [
-      { type: 'p', text: 'Every removal or demolition job leaves material behind. Deciding how it will be handled before work starts avoids delays once it does.' },
-      { type: 'h2', text: 'Decide who is responsible' },
-      { type: 'p', text: 'The waste can be collected by the same team that carries out the demolition, or by someone else. Either way, agree it up front.' },
-      { type: 'h2', text: 'Think about the site' },
-      { type: 'p', text: 'Access, space for loading and building rules all affect how waste leaves a site. Mention anything you know about these in your enquiry.' },
-      { type: 'h2', text: 'Give a rough idea of volume' },
-      { type: 'p', text: 'A description of what is being removed, such as “three bathrooms of wall and floor tiles” or “a two-storey rear extension”, is enough to start the conversation.' },
-      { type: 'h2', text: 'Set a date' },
-      { type: 'p', text: 'If the site needs to be clear by a particular date, include it.' },
+    "slug": "planning-for-construction-waste",
+    "title": "Planning for construction waste before work starts",
+    "category": "Construction waste",
+    "excerpt": "How to plan construction waste before demolition in Dubai: who removes it, what a licensed carrier should give you, and which waste needs special care.",
+    "answer": "Plan construction waste before demolition starts. Under Dubai’s Local Order No. 3 of 1999, the contractor must remove debris and construction waste when the works finish. Agree who collects it, check that the carrier uses registered, covered vehicles and takes the waste to a facility designated by Dubai Municipality, and ask for the weight receipts. Hazardous material such as asbestos needs a specialist.",
+    "image": "/media/blog-waste.jpg",
+    "imageAlt": "Small pile of broken concrete on a swept floor inside an empty building",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-12-09",
+    "relatedServices": [
+      "construction-waste-collection-transportation-disposal",
+      "interior-demolition-and-strip-out",
+      "partial-and-complete-building-demolition"
     ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Every removal or demolition job leaves material behind. Deciding how it will be handled before work starts avoids delays once it does. This guide is for owners and managers planning any removal or demolition job in Dubai, and explains who is responsible for the waste, what to expect from a licensed carrier and which waste needs special handling."
+      },
+      {
+        "type": "p",
+        "text": "To have the waste collected, see our [construction waste collection, transportation and disposal service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Decide who is responsible"
+      },
+      {
+        "type": "p",
+        "text": "The waste can be collected by the same team that carries out the demolition, or by someone else. Either way, agree it up front and write it into the quote: who collects it, how often, and where it goes."
+      },
+      {
+        "type": "h2",
+        "text": "Who must remove the debris when the work finishes?"
+      },
+      {
+        "type": "p",
+        "text": "The contractor. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), which regulates construction works in Dubai, says the contractor must remove the debris and construction waste when the works are completed (Article 24). If it is left behind, the order allows the cost of removing it to be recovered from the contractor, with 20% added (Article 26)."
+      },
+      {
+        "type": "p",
+        "text": "So debris should not be left on site, in a building’s corridors or on the street once the job is done. Check that your quote says how it will be cleared."
+      },
+      {
+        "type": "h2",
+        "text": "What should a licensed waste carrier give you?"
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s [technical guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) apply to companies licensed for activity 3811004, Construction and Demolition Waste Collection and Transportation Services. Whoever carries your waste, this is what the guidelines lead you to expect:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Vehicles registered in the company’s name. Unregistered open trucks and pick-ups are not allowed to carry construction and demolition waste.",
+          "Open loads covered, and vehicles marked with the company name, a 24-hour phone number and a vehicle ID.",
+          "Containers labelled with the company name, its Dubai Municipality permit number and contact details.",
+          "Waste taken only to facilities designated by Dubai Municipality.",
+          "A weight receipt for each trip, and each transfer recorded in a waste manifest."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If waste collection is contracted on its own, the guidelines say the written contract must state at least the services, the schedule, the price basis, the container details, a 24-hour Dubai contact number, and the terms for renewal and termination. Ask to see the weight receipts."
+      },
+      {
+        "type": "h2",
+        "text": "What does Dubai’s 2024 waste law add for a building job?"
+      },
+      {
+        "type": "p",
+        "text": "[Law No. (18) of 2024](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html), Dubai’s waste management law, sets duties that apply on construction and demolition jobs:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Temporary fences around construction and demolition sites, so waste does not scatter beyond them (Article 7)",
+          "Waste taken to disposal sites in authorised vehicles (Article 8)",
+          "Carriers using vehicles authorised for the type of waste, with containers and open vehicles covered (Article 13)",
+          "Disposal only at permitted sites or sites designated by Dubai Municipality (Article 14)",
+          "Dubai Municipality may require waste to be segregated, sorted or recycled (Article 16)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which waste needs special handling?"
+      },
+      {
+        "type": "p",
+        "text": "Hazardous waste. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "p",
+        "text": "Agree in advance what the contractor will do if suspect material is found, and whether they hold the permits themselves or will bring in a specialist."
+      },
+      {
+        "type": "h2",
+        "text": "Think about the site"
+      },
+      {
+        "type": "p",
+        "text": "Access, space for loading and building rules all affect how waste leaves a site. Towers usually require a booked service lift and loading bay, and communities may have rules on vehicle access and where waste can be stored. Mention anything you know about these in your enquiry."
+      },
+      {
+        "type": "p",
+        "text": "On the day, the guidelines expect the client to have the waste ready at the collection point and to give the carrier access to the site."
+      },
+      {
+        "type": "h2",
+        "text": "Give a rough idea of volume"
+      },
+      {
+        "type": "p",
+        "text": "A description of what is being removed, such as “three bathrooms of wall and floor tiles” or “a two-storey rear extension”, is enough to start the conversation. Photos are the quickest way to show it."
+      },
+      {
+        "type": "h2",
+        "text": "Set a date"
+      },
+      {
+        "type": "p",
+        "text": "If the site needs to be clear by a particular date, include it, so collections can be planned around the work."
+      },
+      {
+        "type": "h2",
+        "text": "Waste planning checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Who collects the waste, written into the quote",
+          "The carrier’s vehicles: registered and covered",
+          "Where the waste goes, and the weight receipts",
+          "What happens if hazardous material is found",
+          "Access, loading and building rules",
+          "The date the site must be clear"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "To compare contractors on how they handle waste, see [how to choose a demolition contractor in Dubai](/blog/how-to-choose-a-demolition-contractor-dubai). When you are ready, call or WhatsApp us, or see [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry). For clearing interiors, see [interior demolition and strip-out](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 24 and 26 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (18) of 2024 Regulating Waste Management in Dubai, Articles 7, 8, 13, 14 and 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
   },
   {
-    slug: 'partial-demolition',
-    title: 'Partial demolition: when part of a building stays',
-    category: 'Demolition',
-    excerpt: 'How to describe a job where some of a structure is kept and the rest comes down.',
-    answer: "For partial demolition, describe what stays as clearly as what goes. Say where the boundary sits (a wall, a floor level or a column line), whether the remaining part will be in use during the work, and whether the waste should be collected.",
-    image: '/media/blog-partial.jpg',
-    imageAlt: 'Concrete building with one wing removed beside an open, level plot',
-    publishedAt: '2026-11-28',
-    updatedAt: '2026-12-02',
-    relatedServices: ['partial-and-complete-building-demolition', 'roof-demolition', 'construction-waste-collection-transportation-disposal'],
-    body: [
-      { type: 'p', text: 'Partial demolition removes one part of a building while the rest remains. Because something is being kept, the description of the job matters more than usual.' },
-      { type: 'h2', text: 'Name what stays' },
-      { type: 'p', text: 'Describe the part of the building that must remain, not just the part that is coming down.' },
-      { type: 'h2', text: 'Describe the boundary' },
-      { type: 'p', text: 'Where does the removed part meet the part that stays? A wall, a floor level or a column line? Drawings help if you have them.' },
-      { type: 'h2', text: 'Say how the building is used' },
-      { type: 'p', text: 'Tell us whether the remaining part will be occupied or in use while work is under way.' },
-      { type: 'h2', text: 'Include the waste' },
-      { type: 'p', text: 'Say whether construction waste collection, transportation and disposal should be part of the job.' },
+    "slug": "partial-demolition",
+    "title": "Partial demolition: when part of a building stays",
+    "category": "Demolition",
+    "excerpt": "How to plan a partial demolition in Dubai: what stays, where the boundary sits, the permit, protecting the remaining structure and the waste.",
+    "answer": "For partial demolition, describe what stays as clearly as what goes: where the boundary sits, how the remaining part will be supported and protected, and whether it stays in use during the work. Partial demolition is construction work, so in Dubai it needs a permit, just like a full demolition. Plan the waste from the start.",
+    "image": "/media/blog-partial.jpg",
+    "imageAlt": "Concrete building with one wing removed beside an open, level plot",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-12-09",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "roof-demolition",
+      "construction-waste-collection-transportation-disposal"
     ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Partial demolition removes one part of a building while the rest remains: an extension, a wing, an upper floor, a roof or a section of structure. Because something is being kept, the planning matters more than usual. This guide is for owners and managers of buildings where part of the structure will stay, and often stay in use."
+      },
+      {
+        "type": "p",
+        "text": "For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition), or [roof demolition](/services/roof-demolition) if only the roof is coming off."
+      },
+      {
+        "type": "h2",
+        "text": "Name what stays"
+      },
+      {
+        "type": "p",
+        "text": "Describe the part of the building that must remain, not just the part that is coming down. “Remove the first-floor extension, keep the ground-floor slab and the boundary walls” is far more useful than “demolish the extension”."
+      },
+      {
+        "type": "p",
+        "text": "List anything else that must survive the work: finishes in the retained part, services that pass through the area, or neighbouring structures close to the cut."
+      },
+      {
+        "type": "h2",
+        "text": "Describe the boundary"
+      },
+      {
+        "type": "p",
+        "text": "Where does the removed part meet the part that stays? A wall, a floor level or a column line? Drawings help if you have them. The boundary is where most of the planning goes, because the part that stays has to be left stable and closed off once its neighbour has gone."
+      },
+      {
+        "type": "h2",
+        "text": "Say how the building is used"
+      },
+      {
+        "type": "p",
+        "text": "Tell us whether the remaining part will be occupied or in use while work is under way. That affects working hours, access routes, protection against dust and noise, and the order in which the work is done."
+      },
+      {
+        "type": "h2",
+        "text": "Does partial demolition need a permit in Dubai?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) treats demolition as construction works and says no construction works may be carried out without a permit (Articles 3 and 4). It makes no exception for demolishing only part of a building. Dubai Municipality lists a “Permit to Carry Out Demolition Works” among [its services](https://www.dm.gov.ae/dubai-municipality-services/), described as covering full or partial demolition."
+      },
+      {
+        "type": "p",
+        "text": "The permit comes from the authority that regulates your plot. Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) explains who applies and what is usually asked for."
+      },
+      {
+        "type": "h2",
+        "text": "How is the part that stays protected?"
+      },
+      {
+        "type": "p",
+        "text": "Through planning before anything comes down. A structural engineer should assess how the remaining structure will stay stable once the adjoining part is removed, and whether temporary supports are needed during the work. The cut line, the sequence and the protection measures then go into the method statement."
+      },
+      {
+        "type": "p",
+        "text": "Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable for the work (Articles 16 and 19). Our guide to the [demolition method statement](/blog/demolition-method-statement-dubai) explains what that document covers."
+      },
+      {
+        "type": "h2",
+        "text": "Include the waste"
+      },
+      {
+        "type": "p",
+        "text": "Say whether construction waste collection, transportation and disposal should be part of the job. When the works finish, the contractor must remove the debris and construction waste (Local Order No. 3 of 1999, Article 24). See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal) and [planning for construction waste](/blog/planning-for-construction-waste)."
+      },
+      {
+        "type": "h2",
+        "text": "Partial demolition checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "What comes down, and what stays",
+          "Where the boundary sits: a wall, a floor level or a column line",
+          "Whether the remaining part will be in use during the work",
+          "An engineer’s assessment of how the remaining structure stays stable",
+          "The permit, from the authority that regulates the plot",
+          "Who collects the waste, and when the site must be clear"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, photos and a description of what stays and what goes. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) covers the rest."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16, 19 and 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, services list (demolition works permit)",
+            "url": "https://www.dm.gov.ae/dubai-municipality-services/",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
   },
   {
     slug: 'taking-down-a-false-ceiling',

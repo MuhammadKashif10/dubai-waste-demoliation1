@@ -4,6 +4,75 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-09 · I-16 (new), E-5 and E-4 (rewritten)
+
+| ID | URL | Image |
+| --- | --- | --- |
+| I-16 | `/blog/demolition-method-statement-dubai` | `/media/home-waste.jpg` (existing file reused) |
+| E-5 | `/blog/partial-demolition` | unchanged (`/media/blog-partial.jpg`) |
+| E-4 | `/blog/planning-for-construction-waste` | unchanged (`/media/blog-waste.jpg`) |
+
+E-5 and E-4 keep their slugs, titles (the plan's H1) and `publishedAt` 2026-11-28; `updatedAt` is 2026-12-09.
+
+### Why these three (swap rule, `14` §2)
+
+The next new items in the calendar could not be published today:
+
+| Item | Reason held |
+| --- | --- |
+| I-15 building safety law | Gate: the Official Gazette date was not confirmed. A web search on 2026-12-09 found only conflicting secondary dates (one law firm says 26 Aug 2026), so the gate stays closed |
+| I-7 tiles or tile over | Owner review REQUIRED (experience-based, no official source) |
+| I-3 villa demolition process | Owner input REQUIRED (real job steps and timing ranges) |
+| I-6, I-21, I-20, I-19, I-18, I-5 | Owner input REQUIRED |
+| I-9, I-17 | Gated on reading O-6 and O-4 |
+
+I-16 (day 11) and the outstanding updates E-5 (day 7) and E-4 (day 10) were the ready items.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-16 | E-5 | E-4 | Note |
+| --- | --- | --- | --- | --- |
+| Unique primary keyword, matches `08` and `14` | ✓ | ✓ | ✓ | E-5 and E-4 answer the permit question in short and link to I-2 |
+| Regulatory statements link a level A source | ✓ | ✓ | ✓ | From `03`/plan sources read 2026-12-05; DM services list (O-3, B) used only for the existence of the partial-demolition permit, as in I-2 |
+| Gates honoured | ✓ | ✓ | ✓ | I-16: no Code of Safety (O-6) detail; no fee or timing quoted. E-4: no claim that the business holds waste permits ("what to expect from a licensed carrier"); AR 34/2026 not cited |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | Scripted check and smoke test |
+| Waste rule | ✓ | ✓ | ✓ | Waste detail only in E-4 (an allowed URL); I-16 and E-5 link to it |
+| Asbestos wording (`11` §7) | ✓ | — | ✓ | Stop, do not disturb, specialist survey and removal |
+| "In short" answer of 2–4 sentences | 3 | 3 | 4 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 52 / 151 | 49 / 141 | 50 / 151 | |
+| At least 3 contextual inbound links | 4 | 4 | 3 | I-16 from I-2, I-4, I-13, E-5 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 73 static pages |
+| Smoke test (all 62 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+| `dateModified` in Article JSON-LD | — | ✓ | ✓ | The page shows only the publish date; the updated date is in the schema and sitemap |
+| Plugin scripts | — | — | — | Not available in the build environment; run on the owner's machine |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-16 | E-5 | E-4 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 1 | 1 | 1 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **13** | **13** | **13** |
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/demolition-method-statement-dubai https://dubaidemolitionwaste.com/blog/partial-demolition https://dubaidemolitionwaste.com/blog/planning-for-construction-waste`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] `drift_compare.py` for `/blog/partial-demolition` (baseline 2026-12-05): the new description, body and `dateModified` are intended; title, canonical and H1 should be unchanged
+- [ ] Owner input to unblock I-7, I-3 and the other owner-dependent items (see table above)
+- [ ] Optional: the business's own method-statement headings for I-16; a real partial-demolition photo for E-5
+- [ ] Re-check by 2027-03-09 (3-month cycle for regulatory articles)
+
+---
+
 ## 2026-12-08 · I-13, I-10, I-11
 
 | ID | URL | Image (existing file reused) |
