@@ -175,7 +175,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Not usually as part of a demolition permit, because a strip-out leaves the structure in place. But building management may ask the contractor for a method statement or risk assessment before interior works start, and the rules vary from building to building. Ask what it needs before you book the work."
+        "text": "Not usually as part of a demolition permit, because a [strip-out leaves the structure in place](/blog/strip-out-or-demolition). But building management may ask the contractor for a method statement or risk assessment before interior works start, and the rules vary from building to building. Ask what it needs before you book the work."
       },
       {
         "type": "p",
@@ -1174,7 +1174,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "For what removal involves, see our [tile removal](/services/floor-and-wall-tile-removal) and [ceiling removal](/services/ceiling-and-false-ceiling-removal) services."
+        "text": "For what removal involves, see our [tile removal](/services/floor-and-wall-tile-removal) and [ceiling removal](/services/ceiling-and-false-ceiling-removal) services, and [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling)."
       },
       {
         "type": "h2",
@@ -1651,55 +1651,293 @@ export const posts: Post[] = [
     ]
   },
   {
-    slug: 'what-to-include-in-a-demolition-enquiry',
-    title: 'What to include in a demolition enquiry',
-    category: 'Planning',
-    excerpt: 'The plain details that make a first conversation about demolition or removal quicker and more useful.',
-    answer: "A useful demolition enquiry covers five things: where the property is in Dubai and what type it is, what needs to come out and what stays, roughly how big the area is, whether the waste must be collected, and any date you are working to. Photos help, and drawings are optional.",
-    image: '/media/blog-enquiry.jpg',
-    imageAlt: 'Architectural floor plan and pencils on a concrete surface',
-    publishedAt: '2026-11-28',
-    updatedAt: '2026-12-02',
-    relatedServices: ['interior-demolition-and-strip-out', 'partial-and-complete-building-demolition', 'construction-waste-collection-transportation-disposal'],
-    body: [
-      { type: 'p', text: 'A clear enquiry makes the first conversation about a demolition or removal job quicker and more useful. You do not need drawings to start. A few plain details go a long way.' },
-      { type: 'h2', text: 'Where the work is' },
-      { type: 'p', text: 'Give the area or community in Dubai and the type of property: an apartment, a villa, an office, a shop or a whole building. Mention anything about access, such as work on an upper floor, in an occupied building, or on a site with little space for vehicles.' },
-      { type: 'h2', text: 'What needs to come out' },
-      { type: 'p', text: 'Describe what should be removed and, just as importantly, what should stay. “Remove the floor tiles in the kitchen and both bathrooms, keep the wall tiles” is far more useful than “tile removal”.' },
-      { type: 'p', text: 'If you are not sure whether a wall is a partition or part of the structure, say so rather than guessing.' },
-      { type: 'h2', text: 'How big the job is' },
-      { type: 'p', text: 'Rough room sizes, floor areas or the number of rooms all help. If you have photos, mention it in your enquiry.' },
-      { type: 'h2', text: 'What happens to the waste' },
-      { type: 'p', text: 'Removal and demolition produce construction waste. Say whether you need it collected, transported and disposed of as well, or whether someone else is handling it.' },
-      { type: 'h2', text: 'Timing' },
-      { type: 'p', text: 'If you are working towards a handover, a fit-out start or a lease date, include it.' },
-      { type: 'h2', text: 'A short checklist' },
-      { type: 'ul', items: ['Location in Dubai and type of property', 'What comes out, and what stays', 'Approximate size of the area', 'Whether waste collection is needed', 'Any date you are working to'] },
+    "slug": "what-to-include-in-a-demolition-enquiry",
+    "title": "What to include in a demolition enquiry",
+    "category": "Planning",
+    "excerpt": "What to send when you ask for a demolition or removal quote in Dubai: location, scope, size, approvals, building rules, waste, timing and photos.",
+    "answer": "A useful demolition enquiry covers where the property is in Dubai and what type it is, what needs to come out and what stays, roughly how big the area is, which approvals you already have, any building rules on access and working hours, whether the waste must be collected, and any date you are working to. Photos help most, and drawings are optional.",
+    "image": "/media/blog-enquiry.jpg",
+    "imageAlt": "Architectural floor plan and pencils on a concrete surface",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-12-10",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "partial-and-complete-building-demolition",
+      "construction-waste-collection-transportation-disposal"
     ],
+    "body": [
+      {
+        "type": "p",
+        "text": "A clear enquiry makes the first conversation about a demolition or removal job quicker and more useful. You do not need drawings to start. A few plain details go a long way, and the same details help whichever contractor you ask."
+      },
+      {
+        "type": "p",
+        "text": "For an overview of the work we do, see our [demolition and removal services](/services)."
+      },
+      {
+        "type": "h2",
+        "text": "Where the work is"
+      },
+      {
+        "type": "p",
+        "text": "Give the area or community in Dubai and the type of property: an apartment, a villa, an office, a shop or a whole building. Mention anything about access, such as work on an upper floor, in an occupied building, or on a site with little space for vehicles."
+      },
+      {
+        "type": "h2",
+        "text": "What needs to come out"
+      },
+      {
+        "type": "p",
+        "text": "Describe what should be removed and, just as importantly, what should stay. “Remove the floor tiles in the kitchen and both bathrooms, keep the wall tiles” is far more useful than “tile removal”. If you are not sure which kind of job it is, see [strip-out or demolition](/blog/strip-out-or-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "If you are not sure whether a wall is a partition or part of the structure, say so rather than guessing. Our guide [is that wall load-bearing?](/blog/load-bearing-wall-dubai) explains why an engineer should check."
+      },
+      {
+        "type": "h2",
+        "text": "How big the job is"
+      },
+      {
+        "type": "p",
+        "text": "Rough room sizes, floor areas or the number of rooms all help. For a building, give the number of floors and the approximate footprint."
+      },
+      {
+        "type": "h2",
+        "text": "Which approvals do you already have?"
+      },
+      {
+        "type": "p",
+        "text": "Say what is already in place and what is still pending. Approvals often decide when work can start, so it helps to know early. Depending on the job, that might be:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The landlord’s written permission, if you rent: see [partition wall removal permission](/blog/partition-wall-removal-permission-dubai)",
+          "Building management or developer approval for an apartment: see [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai)",
+          "A villa modification approval or community NOC: see [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)",
+          "A decoration works or fit-out permit for an office or shop: see [decoration works permit in Dubai](/blog/decoration-works-permit-dubai)",
+          "A demolition permit, for structural work: see [demolition permit in Dubai](/blog/demolition-permit-dubai)"
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Should you get approvals before asking for a quote?"
+      },
+      {
+        "type": "p",
+        "text": "Not necessarily. A quote can help you plan, and for some permits the contractor applies. But say what is still pending, so the quote can reflect who does what and the start date can be realistic."
+      },
+      {
+        "type": "h2",
+        "text": "Building rules and access"
+      },
+      {
+        "type": "p",
+        "text": "Many buildings and communities have rules that affect how work is done. Mention anything you know about:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Service lift and loading bay bookings",
+          "Permitted working hours and noisy-work restrictions",
+          "Contractor registration and access passes",
+          "Protection of lifts, corridors and common areas",
+          "Where vehicles can park and where waste can be held"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What happens to the waste"
+      },
+      {
+        "type": "p",
+        "text": "Removal and demolition produce construction waste. Say whether you need it collected, transported and disposed of as well, or whether someone else is handling it. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Timing"
+      },
+      {
+        "type": "p",
+        "text": "If you are working towards a handover, a fit-out start or a lease date, include it, along with any days or times when work cannot happen."
+      },
+      {
+        "type": "h2",
+        "text": "Photos to send"
+      },
+      {
+        "type": "p",
+        "text": "Photos are the quickest way to show a job. Send them by WhatsApp with your enquiry:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A wide shot of each room or area involved",
+          "Close-ups of what comes out, such as the tiles, ceiling or wall",
+          "The entrance, lift or access route, and where a vehicle could load",
+          "Anything that must be protected or must stay"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A short checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Location in Dubai and type of property",
+          "What comes out, and what stays",
+          "Approximate size of the area",
+          "Approvals already in place, and any still pending",
+          "Building rules on access and working hours",
+          "Whether waste collection is needed",
+          "Any date you are working to",
+          "Photos"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When you are ready, call or WhatsApp us, or use the [enquiry form](/contact). To compare contractors, see [how to choose a demolition contractor in Dubai](/blog/how-to-choose-a-demolition-contractor-dubai)."
+      }
+    ]
   },
   {
-    slug: 'strip-out-or-demolition',
-    title: 'Strip-out or demolition: which does your project need?',
-    category: 'Planning',
-    excerpt: 'The difference between clearing an interior and taking down structure, and why it matters when you describe a job.',
-    answer: "A strip-out removes what is fitted inside a space, such as finishes, ceilings, partitions and fixtures, and the building stays. Demolition takes down structure, such as a roof, a wing or a whole building. Many projects need both. If you are unsure, describe the end result you need.",
-    image: '/media/blog-stripout.jpg',
-    imageAlt: 'View through a doorway from a stripped concrete interior to open sky',
-    publishedAt: '2026-11-28',
-    updatedAt: '2026-12-02',
-    relatedServices: ['interior-demolition-and-strip-out', 'wall-and-partition-demolition', 'partial-and-complete-building-demolition'],
-    body: [
-      { type: 'p', text: 'The two words are often used loosely, but they describe different jobs. Using the right one in an enquiry saves time on both sides.' },
-      { type: 'h2', text: 'A strip-out clears the inside' },
-      { type: 'p', text: 'A strip-out removes what has been fitted inside a space: finishes, ceilings, partitions and fittings. The building itself stays. It is usually the first step before a refit or before a space is handed back.' },
-      { type: 'h2', text: 'Demolition takes down structure' },
-      { type: 'p', text: 'Demolition removes part of a building, such as a roof or a wing, or the whole structure. It changes the building rather than just emptying it.' },
-      { type: 'h2', text: 'When a job is both' },
-      { type: 'p', text: 'Many projects combine the two: an interior is stripped out, then selected walls or a roof come down. If that is your situation, describe each part separately.' },
-      { type: 'h2', text: 'If you are not sure' },
-      { type: 'p', text: 'Describe the end result you need, for example “an empty shell ready for a new fit-out” or “the rear extension removed”, and choose “Not sure yet” on the enquiry form.' },
+    "slug": "strip-out-or-demolition",
+    "title": "Strip-out or demolition: which does your project need?",
+    "category": "Planning",
+    "excerpt": "The difference between a strip-out and demolition, which approvals each usually needs in Dubai, and how to describe a job that is a bit of both.",
+    "answer": "A strip-out removes what is fitted inside a space, such as finishes, ceilings, partitions and fixtures, and the building stays. Demolition takes down structure, such as a roof, a wing or a whole building, and in Dubai needs a demolition permit. Many projects need both. If you are unsure, describe the end result you need.",
+    "image": "/media/blog-stripout.jpg",
+    "imageAlt": "View through a doorway from a stripped concrete interior to open sky",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-12-10",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition",
+      "partial-and-complete-building-demolition"
     ],
+    "body": [
+      {
+        "type": "p",
+        "text": "The two words are often used loosely, but they describe different jobs, with different approvals and different amounts of waste. Using the right one in an enquiry saves time on both sides. This guide is for owners and tenants who are not sure which job they need."
+      },
+      {
+        "type": "h2",
+        "text": "A strip-out clears the inside"
+      },
+      {
+        "type": "p",
+        "text": "A strip-out removes what has been fitted inside a space: floor and wall finishes, [false ceilings](/blog/taking-down-a-false-ceiling), partitions, joinery and fittings. The building itself stays, including its columns, beams, slabs and structural walls. It is usually the first step before a refit, or before a space is handed back. See our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "Demolition takes down structure"
+      },
+      {
+        "type": "p",
+        "text": "Demolition removes part of a building, such as a roof or a wing, or the whole structure. It changes the building rather than just emptying it, so it needs more planning: a permit, a method statement, utility isolation and protection for what stays nearby. See our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Strip-out vs demolition at a glance"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "What comes out: a strip-out removes fitted finishes, ceilings, partitions and fixtures; demolition removes structure, from one roof or wing to the whole building.",
+          "Structure: a strip-out leaves it in place; demolition takes part or all of it down.",
+          "Typical approvals: a strip-out goes through interior-works approvals, such as building management, the landlord and, for larger offices and shops, a decoration works or fit-out permit; demolition needs a demolition permit from the authority that regulates the plot.",
+          "Planning documents: a strip-out may need a method statement or risk assessment for building management; demolition needs a method statement with safety and emergency plans, and utility NOCs.",
+          "Waste: a strip-out produces lighter, mixed fit-out waste; demolition produces heavy structural debris such as concrete and blockwork."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Do the two need different approvals?"
+      },
+      {
+        "type": "p",
+        "text": "Usually, yes. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) treats demolition, modifications and maintenance as construction works that need a permit (Articles 3 and 4), but which permit applies depends on what the work touches."
+      },
+      {
+        "type": "h3",
+        "text": "Strip-outs and interior works"
+      },
+      {
+        "type": "p",
+        "text": "For offices, shops and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)), applied for by an approved contractor. In Dubai Development Authority (DDA) areas, interior works go through DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs). Our guide to the [decoration works permit](/blog/decoration-works-permit-dubai) explains who applies and which units are exempt. Landlords and building management usually have their own approval too."
+      },
+      {
+        "type": "h3",
+        "text": "Structural demolition"
+      },
+      {
+        "type": "p",
+        "text": "Taking down structure needs a demolition permit. Dubai Municipality lists a “Permit to Carry Out Demolition Works” among [its services](https://www.dm.gov.ae/dubai-municipality-services/), described as covering full or partial demolition. Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) covers who applies and what is usually asked for."
+      },
+      {
+        "type": "h3",
+        "text": "Does a strip-out need a demolition permit?"
+      },
+      {
+        "type": "p",
+        "text": "A strip-out that leaves the structure untouched is normally handled through interior-works approvals rather than a demolition permit. If the job also removes or cuts into structure, it is no longer just a strip-out: check with the authority before work starts, and have an engineer confirm which walls carry load. See [is that wall load-bearing?](/blog/load-bearing-wall-dubai)"
+      },
+      {
+        "type": "h2",
+        "text": "When a job is both"
+      },
+      {
+        "type": "p",
+        "text": "Many projects combine the two: an interior is stripped out, then selected walls or a roof come down. If that is your situation, describe each part separately, because each may need its own approval and the structural part needs more planning."
+      },
+      {
+        "type": "p",
+        "text": "For walls, see [wall and partition demolition](/services/wall-and-partition-demolition). For work where part of the building stays, see [partial demolition: when part of a building stays](/blog/partial-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "If you are not sure"
+      },
+      {
+        "type": "p",
+        "text": "Describe the end result you need, for example “an empty shell ready for a new fit-out” or “the rear extension removed”, and choose “Not sure yet” on the enquiry form. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) shows what else helps."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3 and 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works, Articles 1 and 2 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, services list (demolition works permit)",
+            "url": "https://www.dm.gov.ae/dubai-municipality-services/",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
   },
   {
     slug: 'before-marble-and-granite-come-up',
@@ -2026,25 +2264,137 @@ export const posts: Post[] = [
     ]
   },
   {
-    slug: 'taking-down-a-false-ceiling',
-    title: 'Taking down a false ceiling during a refit',
-    category: 'Removal',
-    excerpt: 'What to think about when a false ceiling is removed as part of a wider interior project.',
-    answer: "When a false ceiling comes down during a refit, say whether all of it or only some areas are being removed, what sits above it (lighting, ducts and other services) and whether any of that stays, and what other interior work follows, so everything can be planned together.",
-    image: '/media/blog-ceiling.jpg',
-    imageAlt: 'Exposed concrete ceiling slab with part of a suspended ceiling grid still in place',
-    publishedAt: '2026-11-28',
-    updatedAt: '2026-12-02',
-    relatedServices: ['ceiling-and-false-ceiling-removal', 'interior-demolition-and-strip-out', 'wall-and-partition-demolition'],
-    body: [
-      { type: 'p', text: 'False ceilings are often one of the first things to come down in a refit. A little planning makes the rest of the work easier.' },
-      { type: 'h2', text: 'All of it, or part of it?' },
-      { type: 'p', text: 'Say whether the whole ceiling is being removed or only certain areas, and mark where removal stops.' },
-      { type: 'h2', text: 'What is above it?' },
-      { type: 'p', text: 'Mention anything you know about what sits above the ceiling, such as lighting, ducts or other services, and whether any of it should stay.' },
-      { type: 'h2', text: 'What comes next?' },
-      { type: 'p', text: 'If partitions, floors or other finishes are also being removed, describe the whole job so it can be planned together.' },
+    "slug": "taking-down-a-false-ceiling",
+    "title": "Taking down a false ceiling during a refit",
+    "category": "Removal",
+    "excerpt": "What to plan when a false ceiling comes down during a refit: how much is removed, what sits above it, the ceiling type and whether approval is needed.",
+    "answer": "When a false ceiling comes down during a refit, say whether all of it or only some areas are being removed, what sits above it, such as lighting, ducts, sprinklers and detectors, and whether any of that stays, and what other interior work follows. In larger offices and shops in Dubai, ceiling works may fall under a decoration works or fit-out permit, so check before work starts.",
+    "image": "/media/blog-ceiling.jpg",
+    "imageAlt": "Exposed concrete ceiling slab with part of a suspended ceiling grid still in place",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-12-10",
+    "relatedServices": [
+      "ceiling-and-false-ceiling-removal",
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition"
     ],
+    "body": [
+      {
+        "type": "p",
+        "text": "False ceilings are often one of the first things to come down in a refit. A little planning makes the rest of the work easier. This guide is for office tenants, facility managers and homeowners replacing or removing a ceiling."
+      },
+      {
+        "type": "p",
+        "text": "For the work itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "All of it, or part of it?"
+      },
+      {
+        "type": "p",
+        "text": "Say whether the whole ceiling is being removed or only certain areas, and mark where removal stops. A plan or a photo with the area marked is the clearest way to show it."
+      },
+      {
+        "type": "p",
+        "text": "If part of the ceiling stays, say what condition its edge should be left in, so the new ceiling can meet it."
+      },
+      {
+        "type": "h2",
+        "text": "What is above it?"
+      },
+      {
+        "type": "p",
+        "text": "Mention anything you know about what sits above or in the ceiling: lighting, air-conditioning ducts and diffusers, cabling, and fire-safety equipment such as sprinklers and smoke detectors. Say whether any of it should stay in place."
+      },
+      {
+        "type": "h3",
+        "text": "Can a ceiling come down without touching the services above?"
+      },
+      {
+        "type": "p",
+        "text": "Often, but only if they are identified first. Items fixed to or through the ceiling, such as lights, diffusers, sprinkler heads and detectors, have to be disconnected, supported or removed by the right trade before the ceiling around them comes down. Tell building management before any fire-safety equipment is affected."
+      },
+      {
+        "type": "h2",
+        "text": "Do gypsum and grid ceilings come down differently?"
+      },
+      {
+        "type": "p",
+        "text": "They are built differently, so say which you have. A grid ceiling has lay-in tiles sitting in a suspended metal grid. A gypsum ceiling, also called plasterboard or drywall, is made of boards fixed to a hidden frame and finished to a smooth surface. Many spaces have both, for example a grid in open areas and gypsum around the edges or in feature areas."
+      },
+      {
+        "type": "p",
+        "text": "A photo of the ceiling, ideally with one tile lifted or an access panel open, is the quickest way to show what is there."
+      },
+      {
+        "type": "h2",
+        "text": "Does an office ceiling change need a permit?"
+      },
+      {
+        "type": "p",
+        "text": "It can. For offices, shops and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit for decoration works ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)), applied for by an approved contractor. The resolution does not list ceilings by name, but [Gulf News reported](https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294) in 2023 that the permit covers suspended ceilings. In Dubai Development Authority (DDA) areas, interior works go through DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs)."
+      },
+      {
+        "type": "p",
+        "text": "Our guide to the [decoration works permit](/blog/decoration-works-permit-dubai) explains who applies and which units are exempt. In apartments, building management sets the procedure: see [renovating an apartment in Dubai: the approvals you need](/blog/apartment-renovation-approval-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What comes next?"
+      },
+      {
+        "type": "p",
+        "text": "If partitions, floors or other finishes are also being removed, describe the whole job so it can be planned together. See [interior demolition and strip-out](/services/interior-demolition-and-strip-out) and [wall and partition demolition](/services/wall-and-partition-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "False ceiling checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Which areas come down, and where removal stops",
+          "What sits above or in the ceiling, and what stays",
+          "Whether the ceiling is a grid, gypsum or both",
+          "Any permit or building management approval needed",
+          "What other interior work follows",
+          "Whether the waste should be collected"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the approximate area and photos of the ceiling. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) covers the rest."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works, Articles 1 and 2 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Gulf News, Dubai Municipality permit for units over 100 sqm (news context, 2023)",
+            "url": "https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
   },
 ];
 

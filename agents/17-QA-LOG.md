@@ -4,6 +4,61 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-10 · E-2, E-6 and E-1 (rewritten)
+
+| ID | URL | Image |
+| --- | --- | --- |
+| E-2 | `/blog/strip-out-or-demolition` | unchanged (`/media/blog-stripout.jpg`) |
+| E-6 | `/blog/taking-down-a-false-ceiling` | unchanged (`/media/blog-ceiling.jpg`) |
+| E-1 | `/blog/what-to-include-in-a-demolition-enquiry` | unchanged (`/media/blog-enquiry.jpg`) |
+
+All three keep their slugs, titles (the plan's H1) and `publishedAt` 2026-11-28; `updatedAt` is 2026-12-10.
+
+### Why these three (swap rule, `14` §2)
+
+Every remaining new article is still held (see the 2026-12-09 entry: owner input REQUIRED or an official source unread). Of the updates, E-3 (day 15) is held because the owner's criteria for replacing rather than restoring marble are REQUIRED. E-2 (day 13), E-6 (day 16) and E-1 (day 17) were ready.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | E-2 | E-6 | E-1 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unchanged, matches `08` and `14` | ✓ | ✓ | ✓ | E-2 does not target lease-end strip-out (I-6); E-1 does not target cost factors (I-5) |
+| Regulatory statements link a level A source | ✓ | ✓ | — | E-1 is experience-based and makes no regulatory claim; it links to the permit articles instead |
+| Gates honoured | ✓ | ✓ | ✓ | E-6: no "Dubai" or "service" in the title; the gypsum vs grid section describes the ceiling types only, not the team's method (owner to confirm) |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule | ✓ | ✓ | ✓ | Waste mentioned only with a link to the waste service |
+| "In short" answer of 2–4 sentences | 4 | 2 | 2 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 54 / 144 | 42 / 150 | 39 / 145 | |
+| At least 3 contextual inbound links | 3 | 3 | 12 | New links: I-16 and E-1 → E-2; E-2 and I-12 → E-6 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 73 static pages |
+| Smoke test (all 62 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+| `dateModified` 2026-12-10 in Article JSON-LD | ✓ | ✓ | ✓ | |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | E-2 | E-6 | E-1 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 1 | 1 | 1 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **13** | **13** | **13** |
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/strip-out-or-demolition https://dubaidemolitionwaste.com/blog/taking-down-a-false-ceiling https://dubaidemolitionwaste.com/blog/what-to-include-in-a-demolition-enquiry`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Owner input: 1–2 real strip-out or demolition examples for E-2; how gypsum and grid ceilings are handled for E-6
+- [ ] Owner input still blocking: E-3 (replace vs restore criteria), I-7, I-3 and the other owner-dependent items
+
+---
+
 ## 2026-12-09 · I-16 (new), E-5 and E-4 (rewritten)
 
 | ID | URL | Image |
