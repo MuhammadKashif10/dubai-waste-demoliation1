@@ -4,6 +4,67 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-11 · I-7, I-3 and I-15 (new, general guidance)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-7 | `/blog/remove-tiles-or-tile-over` | `/media/svc-granite.jpg` |
+| I-3 | `/blog/villa-demolition-process-dubai` | `/media/about-wide.jpg` |
+| I-15 | `/blog/building-quality-safety-certificate-dubai` | `/media/hero-poster.jpg` |
+
+### Rule waived by the owner
+
+Every remaining item was blocked by required owner input or an unconfirmed source. On 2026-12-11 the owner chose to publish I-7, I-3 and I-15 as **general guidance**, waiving `14` §2 ("never publish without the input") for these three only. The conditions applied:
+
+- No claims about the team's own methods, criteria, job steps, timings or prices.
+- **I-7:** no official source applies; the article defers to the tile and adhesive makers' instructions and the installer's check of the surface.
+- **I-3:** links to I-2 for permit detail instead of repeating it; the only duration quoted is DDA's published 5-working-day permit estimate (O-2).
+- **I-15:** the Gazette publication date is still unconfirmed (searches on 2026-12-09 and 2026-12-11 found only secondary sources: one says "March 2026", another 26 Aug 2026 in force). The article states the 60-day rule (Art. 25) and the one-year compliance period (Art. 22) without naming a date, and says so. Grace-period, deposit and validity figures (Arts 13, 14) are not quoted.
+
+**Follow-up:** when the owner supplies the inputs (tile criteria; real villa job steps and timing ranges) or the Gazette date is confirmed, update these articles and raise scorecard row 5.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-7 | I-3 | I-15 | Note |
+| --- | --- | --- | --- | --- |
+| Unique primary keyword, matches `08` and `14` | ✓ | ✓ | ✓ | I-3 does not target "villa demolition Dubai" or "demolition permit Dubai" |
+| Regulatory statements link a level A source | — | ✓ | ✓ | I-7 makes no regulatory claim |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | One "best" removed from I-7 in QA |
+| Waste rule; asbestos wording | ✓ | ✓ | ✓ | Waste only with a link to the waste service; I-3 uses the standard asbestos wording |
+| "In short" answer of 2–4 sentences | 3 | 2 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 49 / 138 | 49 / 154 | 58 / 147 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-7 from I-11, I-12, E-1; I-3 from I-2, I-13, I-16; I-15 from I-2, I-3, E-5 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 76 static pages |
+| Smoke test (all 65 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-7 | I-3 | I-15 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 1 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 1 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **12** | **13** |
+
+I-7 scores 11, below the pass mark of 12: it is general know-how with no official source and no owner experience. It was published on the owner's instruction; adding the team's real criteria would bring it to 13.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/remove-tiles-or-tile-over https://dubaidemolitionwaste.com/blog/villa-demolition-process-dubai https://dubaidemolitionwaste.com/blog/building-quality-safety-certificate-dubai`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Supply the tile criteria (I-7) and villa job steps and timing ranges (I-3)
+- [ ] Confirm the Gazette date for Law No. 3 of 2026, then add the start date to I-15
+- [ ] Re-check I-15 and I-3 by 2027-03-11 (3-month cycle for regulatory articles)
+
+---
+
 ## 2026-12-10 · E-2, E-6 and E-1 (rewritten)
 
 | ID | URL | Image |

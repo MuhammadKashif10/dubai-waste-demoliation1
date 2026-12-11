@@ -37,6 +37,480 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "building-quality-safety-certificate-dubai",
+    "title": "Building quality and safety certificate in Dubai explained",
+    "category": "Planning",
+    "excerpt": "What Dubai’s 2026 building quality and safety law means for owners of older buildings: which buildings it covers, demolishing instead, and tenants.",
+    "answer": "Law No. 3 of 2026 requires the owner of an existing building in Dubai to obtain a building quality and safety certificate once 20 years have passed since the building’s completion certificate. The law brings in an engineering assessment of the building and any works needed to make it safe, and allows the owner to choose demolition instead. It comes into force 60 days after it is published in the Official Gazette, with one year to comply after that.",
+    "image": "/media/hero-poster.jpg",
+    "imageAlt": "Empty concrete building floor with columns, beams and window openings, lit by low sun",
+    "publishedAt": "2026-12-11",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "interior-demolition-and-strip-out",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners of older buildings in Dubai, Management Entities of jointly owned buildings, and landlords. It summarises what [Law No. (3) of 2026 Concerning the Quality and Safety of Buildings](https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Law%20No.%20%283%29%20of%202026%20Concerning%20the%20Quality%20and%20Safety%20of%20Buildings.html) says about older buildings, the certificate, and the option to demolish. The law is new, and the detailed procedures may be set out in further decisions, so confirm the current position with the authority before you act."
+      },
+      {
+        "type": "p",
+        "text": "If you decide to demolish, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Which buildings does the law cover?"
+      },
+      {
+        "type": "p",
+        "text": "Existing buildings that have reached 20 years since their completion certificate was issued. Once that point is reached, the owner must obtain a building quality and safety certificate (Articles 2, 8 and 9)."
+      },
+      {
+        "type": "p",
+        "text": "Start by finding the date on your building’s completion certificate. It tells you when the requirement applies to your building."
+      },
+      {
+        "type": "h2",
+        "text": "Who is involved, and who inspects the building?"
+      },
+      {
+        "type": "p",
+        "text": "The law involves the owner, or the Management Entity in a jointly owned building, an engineering firm that assesses the building, and a contractor registered with Dubai Municipality for any works needed (Articles 7, 8 and 10). Check with Dubai Municipality how the assessment is arranged for your building and which firms may carry it out."
+      },
+      {
+        "type": "h2",
+        "text": "How long is the certificate valid?"
+      },
+      {
+        "type": "p",
+        "text": "The certificate is valid for a set period and must then be renewed (Article 13). Check the current validity and renewal requirements with the authority when you apply, rather than relying on a figure from an article."
+      },
+      {
+        "type": "h2",
+        "text": "Can an owner demolish the building instead?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. The law allows the owner to choose demolition instead of obtaining the certificate, with a grace period and a refundable deposit (Article 14). The length of the grace period and the amount of the deposit are set by the law and the authority, so confirm them before you decide."
+      },
+      {
+        "type": "p",
+        "text": "The 2026 law does not replace the demolition permit. Demolition is still construction work that needs a permit under [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), Articles 3 and 4. Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) explains who applies and what is usually needed."
+      },
+      {
+        "type": "h2",
+        "text": "What happens to tenants?"
+      },
+      {
+        "type": "p",
+        "text": "If a building is to be demolished, tenants’ eviction follows the rules of [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Dubai’s landlord and tenant law, and tenants are given priority to return to the new building (Article 15). Landlords should take advice on the notice and procedure the tenancy law requires before telling tenants a building is coming down."
+      },
+      {
+        "type": "h2",
+        "text": "When does the law start to apply?"
+      },
+      {
+        "type": "p",
+        "text": "The law comes into force 60 days after the date it is published in the Official Gazette (Article 25). Owners, contractors and engineering firms then have one year from that date to comply, and the Chairman of the Executive Council can extend that period (Article 22)."
+      },
+      {
+        "type": "p",
+        "text": "We have not stated a start date here, because we could not confirm the Gazette publication date from an official source. Check it on the [Dubai Legislation Portal](https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Law%20No.%20%283%29%20of%202026%20Concerning%20the%20Quality%20and%20Safety%20of%20Buildings.html) or with Dubai Municipality."
+      },
+      {
+        "type": "h2",
+        "text": "What this means if you are weighing demolition"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Find the date of the building’s completion certificate.",
+          "Get advice on what the engineering assessment is likely to require.",
+          "Compare the cost and disruption of the required works with demolition and rebuilding.",
+          "If you rent units out, take advice on the tenancy law before giving notice.",
+          "If you choose demolition, plan the permit, the method statement and the waste early."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the demolition itself, see [demolition method statement in Dubai](/blog/demolition-method-statement-dubai), [partial demolition](/blog/partial-demolition) and [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry). To ask us about a demolition, call or WhatsApp, or see our [building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (3) of 2026 Concerning the Quality and Safety of Buildings in Dubai, Articles 2, 7, 8, 9, 10, 13, 14, 15, 22 and 25 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Law%20No.%20%283%29%20of%202026%20Concerning%20the%20Quality%20and%20Safety%20of%20Buildings.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3 and 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "villa-demolition-process-dubai",
+    "title": "How villa demolition works in Dubai, step by step",
+    "category": "Demolition",
+    "excerpt": "The usual steps of a villa demolition in Dubai, from confirming the authority and the permit to isolating utilities, removing waste and clearing the plot.",
+    "answer": "Villa demolition in Dubai usually follows eight steps: confirm the scope and the authority that regulates the plot, survey the villa for hazardous materials, get the demolition permit and NOCs, isolate the utilities, fence the site, strip out the inside before taking down the structure, remove the waste to designated facilities, and clear the plot. The permit comes before any demolition: under Local Order No. 3 of 1999, demolition is construction work and needs a permit.",
+    "image": "/media/about-wide.jpg",
+    "imageAlt": "Wide, level cleared plot with the Dubai skyline in haze behind",
+    "publishedAt": "2026-12-11",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "roof-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa owners and developers planning to demolish a villa in Dubai, usually to rebuild. It walks through the usual order of work. Every project is different, so use it to plan and to ask the right questions, not as a fixed programme."
+      },
+      {
+        "type": "p",
+        "text": "For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Step 1: confirm the scope and the authority"
+      },
+      {
+        "type": "p",
+        "text": "Decide exactly what is coming down. Is it the whole villa, or only part of it, such as an extension, an annex or the roof? List anything that must stay, such as boundary walls, trees or a neighbour’s shared wall. If part of the villa stays, see [partial demolition: when part of a building stays](/blog/partial-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "If the villa is more than 20 years old, check whether the [building quality and safety certificate](/blog/building-quality-safety-certificate-dubai) applies. Then confirm which authority regulates the plot, because the permit route depends on it. Your consultant or master developer can confirm this. Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) explains the options."
+      },
+      {
+        "type": "h2",
+        "text": "Step 2: survey the villa and check for hazardous materials"
+      },
+      {
+        "type": "p",
+        "text": "Before any work, the villa should be surveyed: its structure, its services and anything that could be hazardous. Drawings help if you have them."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Step 3: get the permit and NOCs"
+      },
+      {
+        "type": "p",
+        "text": "No demolition may start without a permit ([Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), Articles 3 and 4). In Dubai Development Authority (DDA) areas, the contractor applies, and DDA’s [demolition permit page](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit) lists documents such as a site setting-out plan, a hoarding layout, a method statement, a study of the impact on neighbouring buildings and NOCs from the Dubai Electricity and Water Authority (DEWA) and the telecom provider (checked December 2026)."
+      },
+      {
+        "type": "p",
+        "text": "In a master-planned community, ask the master developer or community manager whether it needs to approve the demolition and what it asks for before contractors can enter. For the method statement, see [demolition method statement in Dubai](/blog/demolition-method-statement-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Step 4: isolate the utilities"
+      },
+      {
+        "type": "p",
+        "text": "Electricity, water, gas, telecom and any other services must be disconnected before the structure is touched. The DEWA NOC is part of the permit process for mechanical demolition. Agree in writing who arranges each disconnection and when, so nothing is still live when work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Step 5: fence the site and set it up"
+      },
+      {
+        "type": "p",
+        "text": "Dubai’s waste management law requires temporary fences around construction and demolition sites so that waste does not scatter beyond them ([Law No. (18) of 2024](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html), Article 7). The permit application usually includes a fence or hoarding layout. Set-up also covers site access, where vehicles load, and where materials and waste are held."
+      },
+      {
+        "type": "h2",
+        "text": "Step 6: strip out the inside, then take down the structure"
+      },
+      {
+        "type": "p",
+        "text": "Fittings, finishes, doors, windows and other non-structural items normally come out first. This makes the structure easier to take down and lets materials be separated. The structure is then demolished in the sequence set in the method statement, with neighbouring property and the public protected throughout."
+      },
+      {
+        "type": "p",
+        "text": "Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). For roofs only, see [roof demolition](/services/roof-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Step 7: remove the waste and keep the receipts"
+      },
+      {
+        "type": "p",
+        "text": "Villa demolition produces a large amount of heavy waste. Dubai Municipality’s [guidelines for construction and demolition waste](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) require it to be carried in vehicles registered to the carrier and covered, and taken to facilities designated by Dubai Municipality. Each trip produces a weight receipt, and each transfer is recorded in a waste manifest. Dubai Municipality may also require waste to be sorted or recycled (Law No. 18 of 2024, Article 16)."
+      },
+      {
+        "type": "p",
+        "text": "See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal) and [planning for construction waste](/blog/planning-for-construction-waste)."
+      },
+      {
+        "type": "h2",
+        "text": "Step 8: clear the plot and hand it over"
+      },
+      {
+        "type": "p",
+        "text": "When the works finish, the contractor must remove the debris and construction waste (Local Order No. 3 of 1999, Article 24). Agree in advance what “cleared” means for your plot: whether foundations and ground slabs are removed, what level the ground is left at, and whether the boundary walls and hoarding stay for the next contractor."
+      },
+      {
+        "type": "h2",
+        "text": "How long does villa demolition take?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on the size and structure of the villa, access to the plot, the amount of waste and how long approvals take. DDA estimates 5 working days for its demolition permit (checked December 2026), but NOCs, community approvals and utility disconnections can take longer. Ask each contractor for a programme with the main steps and their expected duration as part of the quote."
+      },
+      {
+        "type": "h2",
+        "text": "Villa demolition checklist"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Confirm what comes down, what stays, and which authority regulates the plot.",
+          "Survey the villa, including for hazardous materials.",
+          "Get the demolition permit, the NOCs and any community approval.",
+          "Isolate all utilities, and agree who arranges each disconnection.",
+          "Fence the site and plan access and loading.",
+          "Strip out the inside, then demolish in the order set in the method statement.",
+          "Remove the waste to designated facilities and keep the receipts.",
+          "Clear the plot to the agreed level and hand it over."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Planning a villa demolition? Call or WhatsApp us with the community, the size of the villa and whether it is a full or partial demolition. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) lists what helps, and [how to choose a demolition contractor in Dubai](/blog/how-to-choose-a-demolition-contractor-dubai) lists what to ask."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16, 19 and 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Demolition Permit",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (18) of 2024 Regulating Waste Management in Dubai, Articles 7 and 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "remove-tiles-or-tile-over",
+    "title": "Remove old tiles or tile over them? How to decide",
+    "category": "Removal",
+    "excerpt": "When tiling over old tiles can work, when the old tiles should come out, what an extra layer changes, and how deep tile removal should go.",
+    "answer": "Tiling over old tiles can work only when the existing tiles are firmly bonded, flat, undamaged and dry, and when the makers of the new tiles and adhesive say their products suit a tiled surface. Remove the old tiles if any are loose, hollow-sounding, cracked or uneven, if the area is wet or the waterproofing is in doubt, or if the extra height will cause problems at doors and thresholds. If they come out, decide how deep removal goes: tiles only, tiles and adhesive, or down to the screed.",
+    "image": "/media/svc-granite.jpg",
+    "imageAlt": "Dark polished stone floor tiles ending at an exposed strip of bare screed",
+    "publishedAt": "2026-12-11",
+    "relatedServices": [
+      "floor-and-wall-tile-removal",
+      "marble-and-granite-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners and landlords planning a flooring or bathroom refit who are not sure whether the old tiles need to come out. It sets out the usual questions to ask. The final answer for your floor depends on the condition of the surface and on the instructions of the tile and adhesive makers, so have your installer check it."
+      },
+      {
+        "type": "p",
+        "text": "If the tiles are coming out, see our [floor and wall tile removal service](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "When can tiling over old tiles work?"
+      },
+      {
+        "type": "p",
+        "text": "Only when the existing surface is a sound base for the new one. As a general rule, the old tiles should be:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Firmly bonded, with no loose or hollow-sounding tiles when tapped",
+          "Flat and level enough for the new tiles",
+          "Free of cracks or signs of movement",
+          "Clean, and in a dry area or over waterproofing you know is sound"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The new tile and adhesive must also be suitable for laying over an existing tiled surface. Check the makers’ instructions: they usually say what preparation a glazed surface needs, and some products are not meant for it at all."
+      },
+      {
+        "type": "h2",
+        "text": "When is removing the old tiles the better choice?"
+      },
+      {
+        "type": "p",
+        "text": "When the base is not sound, or when an extra layer would cause more problems than it solves. Removal is usually the safer choice if:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Some tiles are loose, hollow-sounding, cracked or broken",
+          "The floor is uneven or out of level",
+          "The area is a shower, bathroom or other wet area with leaks, damp or waterproofing of unknown age",
+          "You want to see and repair what is underneath, such as the screed or pipes",
+          "The extra height would cause problems at doors, thresholds or fitted units"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Tiling over a failing surface hides the problem rather than fixing it, and the new tiles can fail with the old ones."
+      },
+      {
+        "type": "h2",
+        "text": "What does an extra layer change?"
+      },
+      {
+        "type": "p",
+        "text": "Height. A new layer of adhesive and tiles raises the floor, which affects everything that meets it:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Doors may need trimming to open over the new floor",
+          "Thresholds and the joins with neighbouring floors may become steps",
+          "Skirting may need to be removed and refitted",
+          "Kitchen units, appliances and worktops may no longer line up",
+          "In bathrooms, the falls to drains and shower trays may need adjusting"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Measure these points before deciding. On walls, an extra layer also brings tiles further forward around sockets, switches, windows and fixtures."
+      },
+      {
+        "type": "h2",
+        "text": "If the tiles come out, how deep should removal go?"
+      },
+      {
+        "type": "p",
+        "text": "Decide this before work starts, because it changes the time, the noise, the waste and the surface you are left with."
+      },
+      {
+        "type": "h3",
+        "text": "Tiles only"
+      },
+      {
+        "type": "p",
+        "text": "The tiles are lifted and most of the old adhesive stays on the surface. This is the lightest option, but the surface may need grinding or levelling before new tiles go down."
+      },
+      {
+        "type": "h3",
+        "text": "Tiles and adhesive"
+      },
+      {
+        "type": "p",
+        "text": "The tiles and the adhesive bed are removed, leaving the screed or wall surface underneath. This usually gives the new floor a sound, flat base when the screed itself is in good condition."
+      },
+      {
+        "type": "h3",
+        "text": "Down to the screed or slab"
+      },
+      {
+        "type": "p",
+        "text": "The screed is broken out as well, back to the structural slab. This is needed when the screed is cracked, hollow or at the wrong level, or when pipes beneath it need work. It is the noisiest option and produces the most waste."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment building, building management may restrict breaking-out work and its hours, and the structural slab is not yours to cut into. See [renovating an apartment in Dubai: the approvals you need](/blog/apartment-renovation-approval-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What about bathrooms and waterproofing?"
+      },
+      {
+        "type": "p",
+        "text": "In wet areas, the waterproofing under the tiles matters more than the tiles themselves. Tiling over leaves the old waterproofing in place and hides it. If there are signs of leaks, or you do not know how old the waterproofing is, removing the tiles lets the new waterproofing be done properly."
+      },
+      {
+        "type": "p",
+        "text": "Tell building management about bathroom work in an apartment, because a leak can affect the unit below."
+      },
+      {
+        "type": "h2",
+        "text": "Quick guide: remove or tile over?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tiles sound, flat, dry and the height works: tiling over may be possible, if the new products allow it.",
+          "Any loose, hollow or cracked tiles: remove them.",
+          "Wet area with leaks or unknown waterproofing: remove the tiles.",
+          "Height problems at doors, thresholds or units: remove the tiles.",
+          "Screed cracked, hollow or at the wrong level: remove down to the screed or slab."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Marble and natural stone"
+      },
+      {
+        "type": "p",
+        "text": "Marble and granite raise their own questions, such as whether to restore the stone instead of replacing it. See [before marble and granite come up](/blog/before-marble-and-granite-come-up) and our [marble and granite removal service](/services/marble-and-granite-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Planning tile removal?"
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, which rooms and surfaces are involved, the approximate area, how deep removal should go, and photos. Old tiles become construction waste, so say whether you need [waste collection](/services/construction-waste-collection-transportation-disposal) as well. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) covers the rest."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general guidance. The tile and adhesive makers’ instructions, and your installer’s check of the surface, should decide what is right for your floor."
+      }
+    ]
+  },
+  {
     "slug": "demolition-method-statement-dubai",
     "title": "Demolition method statement in Dubai: what it covers",
     "category": "Demolition",
@@ -85,7 +559,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "This is the core of the statement: the order in which the building comes down. It should say what is stripped out first, which parts are removed next, how the structure is taken down, and what equipment and access will be used. For a partial demolition, it should also show where the cut line is and how the part that stays will be supported."
+        "text": "This is the core of the statement: the order in which the building comes down. It should say what is stripped out first, which parts are removed next, how the structure is taken down, and what equipment and access will be used. For a partial demolition, it should also show where the cut line is and how the part that stays will be supported. For where it fits in a whole job, see [how villa demolition works, step by step](/blog/villa-demolition-process-dubai)."
       },
       {
         "type": "h3",
@@ -316,7 +790,7 @@ export const posts: Post[] = [
         "items": [
           "Partitions added to create an extra room or divide a space",
           "Built-in shelving, wardrobes or joinery fixed to walls",
-          "Flooring laid over or in place of the original tiles",
+          "Flooring laid over or in place of the original tiles (see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over))",
           "False ceiling features, wall cladding or feature walls",
           "Fixings, brackets and holes left behind by wall-mounted items"
         ]
@@ -647,7 +1121,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The line matters because the permit route can differ. Opening up a few rooms is a modification. Taking down a whole wing, a roof or the entire villa is demolition, and demolition has its own permit, [method statement](/blog/demolition-method-statement-dubai) and utility NOCs."
+        "text": "The line matters because the permit route can differ. Opening up a few rooms is a modification. Taking down a whole wing, a roof or the [entire villa](/blog/villa-demolition-process-dubai) is demolition, and demolition has its own permit, [method statement](/blog/demolition-method-statement-dubai) and utility NOCs."
       },
       {
         "type": "p",
@@ -1174,7 +1648,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "For what removal involves, see our [tile removal](/services/floor-and-wall-tile-removal) and [ceiling removal](/services/ceiling-and-false-ceiling-removal) services, and [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling)."
+        "text": "Not sure whether old tiles need to come out at all? See [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) For what removal involves, see our [tile removal](/services/floor-and-wall-tile-removal) and [ceiling removal](/services/ceiling-and-false-ceiling-removal) services, and [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling)."
       },
       {
         "type": "h2",
@@ -1482,7 +1956,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for villa and building owners, developers, consultants and project managers planning a full or partial demolition in Dubai. It explains who issues a demolition permit, who applies and what is usually asked for, using the official sources listed at the end. Fees and processing times change, so check them on the authority’s website when you apply."
+        "text": "This guide is for villa and building owners, developers, consultants and project managers planning a full or partial demolition in Dubai. For the whole sequence of a villa job, see [how villa demolition works, step by step](/blog/villa-demolition-process-dubai). It explains who issues a demolition permit, who applies and what is usually asked for, using the official sources listed at the end. Fees and processing times change, so check them on the authority’s website when you apply."
       },
       {
         "type": "p",
@@ -1577,7 +2051,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Local Order No. 3 of 1999 places clear duties on the people doing the work. Articles 12, 16 and 19 deal with a security deposit, the safety of workers, passers-by and neighbouring property, and the joint liability of the contractor and the supervising engineer. This is one reason authorities ask for a study of the impact on neighbouring buildings before demolition starts."
+        "text": "Local Order No. 3 of 1999 places clear duties on the people doing the work. Articles 12, 16 and 19 deal with a security deposit, the safety of workers, passers-by and neighbouring property, and the joint liability of the contractor and the supervising engineer. This is one reason authorities ask for a study of the impact on neighbouring buildings before demolition starts. Owners of older buildings should also read about the [building quality and safety certificate](/blog/building-quality-safety-certificate-dubai), which can lead to a decision to demolish."
       },
       {
         "type": "h2",
@@ -1688,7 +2162,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Describe what should be removed and, just as importantly, what should stay. “Remove the floor tiles in the kitchen and both bathrooms, keep the wall tiles” is far more useful than “tile removal”. If you are not sure which kind of job it is, see [strip-out or demolition](/blog/strip-out-or-demolition)."
+        "text": "Describe what should be removed and, just as importantly, what should stay. “Remove the floor tiles in the kitchen and both bathrooms, keep the wall tiles” is far more useful than “tile removal”, and it helps to say [whether the tiles must come out at all](/blog/remove-tiles-or-tile-over). If you are not sure which kind of job it is, see [strip-out or demolition](/blog/strip-out-or-demolition)."
       },
       {
         "type": "p",
@@ -2153,7 +2627,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "Partial demolition removes one part of a building while the rest remains: an extension, a wing, an upper floor, a roof or a section of structure. Because something is being kept, the planning matters more than usual. This guide is for owners and managers of buildings where part of the structure will stay, and often stay in use."
+        "text": "Partial demolition removes one part of a building while the rest remains: an extension, a wing, an upper floor, a roof or a section of structure. (For whole older buildings, see the [building quality and safety certificate](/blog/building-quality-safety-certificate-dubai).) Because something is being kept, the planning matters more than usual. This guide is for owners and managers of buildings where part of the structure will stay, and often stay in use."
       },
       {
         "type": "p",
