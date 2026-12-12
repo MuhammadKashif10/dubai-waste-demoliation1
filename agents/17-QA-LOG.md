@@ -4,6 +4,64 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-12 · E-3 (rewritten), I-6 and I-21 (new), general guidance
+
+| ID | URL | Image |
+| --- | --- | --- |
+| E-3 | `/blog/before-marble-and-granite-come-up` | unchanged (`/media/blog-marble.jpg`) |
+| I-6 | `/blog/office-strip-out-lease-end-dubai` | `/media/services-header.jpg` (existing file reused) |
+| I-21 | `/blog/bathroom-strip-out-before-renovation` | `/media/svc-tile.jpg` (existing file reused; also I-12's image) |
+
+### Rule waived, and an item skipped
+
+The owner again asked for the next three after being told that all remaining items need owner input, and after the 2026-12-11 note offering more general-guidance articles. These were written on the same terms as 2026-12-11: no claims about the team's own methods, scope, timings or prices.
+
+- **E-3:** "Remove or polish" is general; it says restoration is specialist stone work and does not suggest the business offers polishing (marble polishing is a rejected topic, `14` §4: not offered).
+- **I-6:** "shell and core", "Cat A" and "Cat B" are described as industry terms, not legal definitions; the lease decides.
+- **I-21:** scope and order of work described generally; shared pipes as common parts (Law 6/2019 Art. 7).
+- **I-20 skipped:** the plan says not to publish it unless the owner confirms kitchen and joinery dismantling is offered.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | E-3 | I-6 | I-21 | Note |
+| --- | --- | --- | --- | --- |
+| Unique primary keyword, matches `08` and `14` | ✓ | ✓ | ✓ | I-6 commercial only (I-11 residential); I-21 does not target "bathroom tile removal" |
+| Regulatory statements link a level A source | — | ✓ | ✓ | E-3 makes no regulatory claim |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | "Most office leases" softened to "often" |
+| Waste rule | ✓ | ✓ | ✓ | Waste only with a link to the waste service |
+| "In short" answer of 2–4 sentences | 2 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | Also fixed one pre-existing 5-sentence paragraph in I-14 |
+| Title ≤ 60; description 120–160 | 33 / 151 | 56 / 154 | 58 / 141 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | E-3 from I-7, I-12, I-21; I-6 from I-11, I-14, E-2; I-21 from I-7, I-12, E-1 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 78 static pages |
+| Smoke test (all 67 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | E-3 | I-6 | I-21 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 1 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **12** | **12** |
+
+E-3 scores 11, below the pass mark: the restore-or-replace advice is general know-how with no source and no owner experience. Published on the owner's instruction; the owner's criteria would raise it to 13.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/before-marble-and-granite-come-up https://dubaidemolitionwaste.com/blog/office-strip-out-lease-end-dubai https://dubaidemolitionwaste.com/blog/bathroom-strip-out-before-renovation`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Owner input: when the team advises replacing marble (E-3); real handback jobs and typical scope (I-6); the bathroom scope and order of work the team uses (I-21)
+- [ ] Confirm whether kitchen and joinery dismantling is offered (unblocks or retires I-20)
+
+---
+
 ## 2026-12-11 · I-7, I-3 and I-15 (new, general guidance)
 
 | ID | URL | Image (existing file reused) |

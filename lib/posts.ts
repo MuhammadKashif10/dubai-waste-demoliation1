@@ -37,6 +37,319 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "bathroom-strip-out-before-renovation",
+    "title": "Bathroom strip-out before renovation: what comes out first",
+    "category": "Removal",
+    "excerpt": "What comes out in a bathroom strip-out before renovation, in what order, who disconnects the plumbing, and what happens to the waterproofing.",
+    "answer": "A bathroom strip-out usually removes the sanitaryware, vanity and accessories, then the wall and floor tiles, and sometimes the screed and ceiling, leaving the room ready for new waterproofing and finishes. Water and drainage should be isolated and disconnected first by a plumber. In an apartment, shared pipes belong to the building, so tell building management before work starts and agree how debris will leave.",
+    "image": "/media/svc-tile.jpg",
+    "imageAlt": "Wall with a section of white ceramic tiles stripped off, exposing the rendered surface underneath",
+    "publishedAt": "2026-12-12",
+    "relatedServices": [
+      "floor-and-wall-tile-removal",
+      "ceiling-and-false-ceiling-removal",
+      "interior-demolition-and-strip-out"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners and landlords about to refit a bathroom in Dubai. It explains what usually comes out, the order of work, who disconnects the plumbing, what happens to the waterproofing and the building rules that often apply. Every bathroom is different, so agree the exact scope before work starts."
+      },
+      {
+        "type": "p",
+        "text": "For the tiles, see our [floor and wall tile removal service](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "What is usually removed in a bathroom strip-out?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on how far the renovation goes. A full strip-out typically includes:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sanitaryware: toilet, basin, bath or shower tray, and taps",
+          "Vanity units, mirrors, cabinets and accessories",
+          "Shower screens and enclosures",
+          "Wall and floor tiles, and often their adhesive (for marble or granite, see [before marble and granite come up](/blog/before-marble-and-granite-come-up))",
+          "Sometimes the floor screed, when levels or drainage are changing",
+          "Sometimes the false ceiling, to reach pipes, extract fans or lighting above"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A lighter refresh might keep the sanitaryware or the wall tiles. Say exactly what stays. For whether tiles need to come out at all, see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over)"
+      },
+      {
+        "type": "h2",
+        "text": "Who disconnects the water and drainage?"
+      },
+      {
+        "type": "p",
+        "text": "A plumber, before any removal starts. The water supply to the bathroom should be isolated, the fixtures disconnected and the pipes and drains capped so nothing leaks and no debris falls into the drains."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment building, take extra care. Under [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), tanks, pipes, water mains and sewer pipes that serve the building are common parts, not part of your unit (Article 7). Ask building management before any shared pipe or riser is touched, and whether water to other units will be affected."
+      },
+      {
+        "type": "h2",
+        "text": "What happens to the waterproofing?"
+      },
+      {
+        "type": "p",
+        "text": "In most bathrooms, a waterproofing layer sits under the floor tiles and up the walls in wet areas. Removing tiles usually damages it, so after a full strip-out the new waterproofing is normally done again as part of the renovation, then tested before the new tiles go down."
+      },
+      {
+        "type": "p",
+        "text": "Agree with your renovation contractor who does the new waterproofing and when, so the room is not left exposed. If you are keeping the floor tiles, the existing waterproofing stays in place and is not seen."
+      },
+      {
+        "type": "h2",
+        "text": "Apartment rules: noise, lifts and debris"
+      },
+      {
+        "type": "p",
+        "text": "Bathroom strip-outs are noisy and produce heavy debris, so building rules usually apply. Occupiers of jointly owned buildings must follow the building’s rules (Law No. 6 of 2019, Article 6). Ask building management about:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Whether you need a no-objection certificate (NOC) for the work",
+          "Permitted working hours for noisy work",
+          "Service lift booking and protection of lifts and corridors",
+          "How and when debris can be taken out of the building"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai) explains who approves what, and tenants also need the landlord’s permission first."
+      },
+      {
+        "type": "h2",
+        "text": "In what order does a bathroom strip-out happen?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Agree the scope and get the approvals: landlord, building management, any permit.",
+          "Protect the route from the bathroom to the exit, and any finishes nearby that stay.",
+          "Isolate and disconnect water and drainage; cap the pipes and drains.",
+          "Remove accessories, mirrors, cabinets, screens and the vanity.",
+          "Remove the sanitaryware.",
+          "Take down the false ceiling, if it is part of the job.",
+          "Remove the wall tiles, then the floor tiles, and the screed if agreed.",
+          "Clear the debris and leave the room clean and ready for the next trade."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) makes the contractor responsible for removing debris and construction waste when the works finish (Article 24), so the quote should say how this is handled. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "What to send for a quote"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The location and type of property, and which floor the bathroom is on",
+          "What comes out and what stays",
+          "Whether the screed or ceiling is included",
+          "Building rules on working hours, lifts and debris",
+          "Photos of the bathroom, including the floor, the walls and the ceiling"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with these details. For ceilings, see [ceiling and false ceiling removal](/services/ceiling-and-false-ceiling-removal); for a whole interior, see [interior demolition and strip-out](/services/interior-demolition-and-strip-out). Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) covers the rest."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 6 and 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "office-strip-out-lease-end-dubai",
+    "title": "Office strip-out at lease end in Dubai: a handback guide",
+    "category": "Planning",
+    "excerpt": "How to plan an office strip-out at the end of a lease in Dubai: what the lease asks for, shell and core vs Cat A, permits, waste records and the handover.",
+    "answer": "At the end of an office lease in Dubai, start with the lease: it usually says what condition the unit must be handed back in, such as shell and core or Cat A. Dubai’s tenancy law asks tenants to return the property in the condition received, apart from ordinary wear and tear, and not to remove improvements unless agreed with the landlord. Agree the handback scope in writing, check which permits apply, keep the waste receipts, and book a joint inspection before the lease ends.",
+    "image": "/media/services-header.jpg",
+    "imageAlt": "Open-plan office floor stripped back to bare concrete, with columns and overhead cable trays",
+    "publishedAt": "2026-12-12",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "ceiling-and-false-ceiling-removal",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for office tenants and facility managers handing a unit back at the end of a lease in Dubai. It covers what the lease and the law ask for, the usual handback standards, permits, waste records and the final inspection. For homes, see [moving out of a rental in Dubai](/blog/restore-rented-apartment-original-condition-dubai) instead."
+      },
+      {
+        "type": "p",
+        "text": "For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "What does your lease say you must hand back?"
+      },
+      {
+        "type": "p",
+        "text": "The lease comes first. Office leases often describe the condition the unit must be returned in, and some include a handback specification or reinstatement clause. Read it, and any fit-out approval you received when you moved in, before planning anything."
+      },
+      {
+        "type": "p",
+        "text": "[Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), which governs leases in Dubai, says the tenant must hand the property back in the condition it was received, except for ordinary wear and tear (Article 21), and may not remove improvements they made unless this has been agreed with the landlord (Article 23). The two can pull in different directions, which is why the handback scope should be agreed in writing, item by item."
+      },
+      {
+        "type": "h2",
+        "text": "Shell and core vs Cat A: what is the difference?"
+      },
+      {
+        "type": "p",
+        "text": "These are common industry terms for how finished an office is. They are not defined in Dubai law, so the lease or the landlord’s handback specification decides what they mean for your unit."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Shell and core: the building structure, facade, cores and shared services, with the office space itself unfinished. Handing back to shell and core usually means removing the whole fit-out.",
+          "Cat A: a basic, ready-to-fit-out space, typically with ceilings, lighting, air-conditioning distribution and fire services in place. Handing back to Cat A usually means removing the tenant’s own fit-out and leaving the base installation working.",
+          "Cat B: the tenant’s own fit-out, such as partitions, meeting rooms, kitchens, special lighting, joinery and branding. This is what usually comes out."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If the lease is unclear, ask the landlord to confirm in writing which standard applies and what must stay, such as ceilings, floor boxes or fire-safety equipment."
+      },
+      {
+        "type": "h2",
+        "text": "Which permits apply?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on the authority and the work. For offices and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit for decoration works ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)), applied for by an approved contractor. In Dubai Development Authority (DDA) areas, interior works go through DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs), which the contractor applies for. Ask the authority or your contractor whether your strip-out falls under these."
+      },
+      {
+        "type": "p",
+        "text": "Our guide to the [decoration works permit](/blog/decoration-works-permit-dubai) explains who applies and which units are exempt. Building management will also have its own procedure for contractor access, working hours and use of the service lift."
+      },
+      {
+        "type": "h2",
+        "text": "What a typical handback scope includes"
+      },
+      {
+        "type": "p",
+        "text": "Every unit is different, so the agreed scope should list each item. Common items are:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Partitions, glass walls and doors added by the tenant: see [wall and partition demolition](/services/wall-and-partition-demolition)",
+          "Ceilings or ceiling features added for the fit-out: see [ceiling and false ceiling removal](/services/ceiling-and-false-ceiling-removal)",
+          "Carpets, vinyl and other floor finishes",
+          "Kitchens, joinery, built-in furniture and signage",
+          "Making good: filling, repairing and repainting surfaces"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Electrical, air-conditioning and fire-safety changes need the right licensed trades, and the landlord or building management may need to approve them. If you are not sure whether your job is a strip-out or something more, see [strip-out or demolition](/blog/strip-out-or-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Planning the timeline"
+      },
+      {
+        "type": "p",
+        "text": "Work back from the lease end date. Allow time for agreeing the scope with the landlord, getting permits and building management approval, the strip-out itself, making good, and the joint inspection, with a margin for snags. Ask each contractor for a programme as part of the quote."
+      },
+      {
+        "type": "h2",
+        "text": "Waste records for the handover"
+      },
+      {
+        "type": "p",
+        "text": "A strip-out produces a lot of mixed waste. Dubai Municipality’s [guidelines for construction and demolition waste](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) require it to be carried in registered, covered vehicles to facilities designated by Dubai Municipality, with a weight receipt for each trip and a waste manifest for each transfer. Keep copies: the landlord or building management may ask for them. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Final inspection and handover"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Book a joint inspection with the landlord before the lease end date.",
+          "Walk the unit against the agreed handback scope and note any snags in writing.",
+          "Fix the snags and confirm they are closed.",
+          "Photograph the unit at handover.",
+          "Return keys and access cards, and keep a signed record of the handover."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Planning a handback? Call or WhatsApp us with the location, the unit size, the handback standard and photos. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) covers the rest."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Articles 21 and 23 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works, Articles 1 and 2 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "building-quality-safety-certificate-dubai",
     "title": "Building quality and safety certificate in Dubai explained",
     "category": "Planning",
@@ -472,7 +785,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Tell building management about bathroom work in an apartment, because a leak can affect the unit below."
+        "text": "Tell building management about bathroom work in an apartment, because a leak can affect the unit below. For the full order of work, see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation)."
       },
       {
         "type": "h2",
@@ -715,7 +1028,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for residential tenants in Dubai who are about to move out and made changes to their apartment or villa, and for landlords checking a property that has been handed back. It explains what the tenancy law says about the condition of the property, removing what you added, and the security deposit."
+        "text": "This guide is for residential tenants in Dubai who are about to move out and made changes to their apartment or villa, and for landlords checking a property that has been handed back. For offices, see the [office strip-out handback guide](/blog/office-strip-out-lease-end-dubai). It explains what the tenancy law says about the condition of the property, removing what you added, and the security deposit."
       },
       {
         "type": "p",
@@ -1394,7 +1707,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If the space needs clearing first, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+        "text": "If the space needs clearing first, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out). Handing a unit back at the end of a lease? See our [office strip-out handback guide](/blog/office-strip-out-lease-end-dubai)."
       },
       {
         "type": "h2",
@@ -1485,7 +1798,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Two other points matter. Local Order No. 3 of 1999 treats demolition, modifications and maintenance as construction works that need a permit (Articles 3 and 4). And [Gulf News reported](https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294) in 2023 that DM’s permit for units over 100 square metres covers suspended ceilings, flooring, shelves and internal partitions. So ask your contractor, or DM, before clearing a unit over 100 square metres. For who has to agree before a partition comes out, see [partition wall removal in Dubai](/blog/partition-wall-removal-permission-dubai)."
+        "text": "Two other points matter. Local Order No. 3 of 1999 treats demolition, modifications and maintenance as construction works that need a permit (Articles 3 and 4). And [Gulf News reported](https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294) in 2023 that DM’s permit for units over 100 square metres covers suspended ceilings, flooring, shelves and internal partitions. So ask your contractor, or DM, before clearing a unit over 100 square metres; for who has to agree before a partition comes out, see [partition wall removal in Dubai](/blog/partition-wall-removal-permission-dubai)."
       },
       {
         "type": "h2",
@@ -1574,7 +1887,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for apartment owners and landlords planning a renovation in Dubai, especially the removal work that comes first: tiles, ceilings, kitchens, bathrooms or internal walls. It explains which parts of the apartment you control, who else has to approve what, and what happens if approvals are skipped. For villas, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+        "text": "This guide is for apartment owners and landlords planning a renovation in Dubai, especially the removal work that comes first: tiles, ceilings, kitchens, [bathrooms](/blog/bathroom-strip-out-before-renovation) or internal walls. It explains which parts of the apartment you control, who else has to approve what, and what happens if approvals are skipped. For villas, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
       },
       {
         "type": "h2",
@@ -1648,7 +1961,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Not sure whether old tiles need to come out at all? See [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) For what removal involves, see our [tile removal](/services/floor-and-wall-tile-removal) and [ceiling removal](/services/ceiling-and-false-ceiling-removal) services, and [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling)."
+        "text": "Not sure whether old tiles need to come out at all? See [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) For what removal involves, see our [tile removal](/services/floor-and-wall-tile-removal) and [ceiling removal](/services/ceiling-and-false-ceiling-removal) services, and [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling). For marble or granite, see [before marble and granite come up](/blog/before-marble-and-granite-come-up)."
       },
       {
         "type": "h2",
@@ -2162,7 +2475,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Describe what should be removed and, just as importantly, what should stay. “Remove the floor tiles in the kitchen and both bathrooms, keep the wall tiles” is far more useful than “tile removal”, and it helps to say [whether the tiles must come out at all](/blog/remove-tiles-or-tile-over). If you are not sure which kind of job it is, see [strip-out or demolition](/blog/strip-out-or-demolition)."
+        "text": "Describe what should be removed and, just as importantly, what should stay. “Remove the floor tiles in the kitchen and both bathrooms, keep the wall tiles” is far more useful than “tile removal”, and it helps to say [whether the tiles must come out at all](/blog/remove-tiles-or-tile-over). For bathrooms, see [what comes out first](/blog/bathroom-strip-out-before-renovation). If you are not sure which kind of job it is, see [strip-out or demolition](/blog/strip-out-or-demolition)."
       },
       {
         "type": "p",
@@ -2302,7 +2615,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A strip-out removes what has been fitted inside a space: floor and wall finishes, [false ceilings](/blog/taking-down-a-false-ceiling), partitions, joinery and fittings. The building itself stays, including its columns, beams, slabs and structural walls. It is usually the first step before a refit, or before a space is handed back. See our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+        "text": "A strip-out removes what has been fitted inside a space: floor and wall finishes, [false ceilings](/blog/taking-down-a-false-ceiling), partitions, joinery and fittings. The building itself stays, including its columns, beams, slabs and structural walls. It is usually the first step before a refit, or before a space is [handed back at the end of a lease](/blog/office-strip-out-lease-end-dubai). See our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
       },
       {
         "type": "h2",
@@ -2414,27 +2727,132 @@ export const posts: Post[] = [
     ]
   },
   {
-    slug: 'before-marble-and-granite-come-up',
-    title: 'Before marble and granite come up',
-    category: 'Removal',
-    excerpt: 'Questions worth settling before natural stone is removed: what is being replaced, what stays, and where the stone goes.',
-    answer: "Before marble or granite is removed, settle four things: what will replace it, exactly where removal stops, which surfaces are involved (floors, walls, stairs, thresholds), and whether the removed stone should be collected and disposed of as part of the same job.",
-    image: '/media/blog-marble.jpg',
-    imageAlt: 'White marble tile meeting a strip of bare screed',
-    publishedAt: '2026-11-28',
-    updatedAt: '2026-12-02',
-    relatedServices: ['marble-and-granite-removal', 'floor-and-wall-tile-removal', 'construction-waste-collection-transportation-disposal'],
-    body: [
-      { type: 'p', text: 'Marble and granite are heavy, durable and usually well bonded. A few decisions made before work starts make the job simpler to plan.' },
-      { type: 'h2', text: 'What is being replaced?' },
-      { type: 'p', text: 'Knowing what will go down afterwards helps define how far the removal needs to go and what condition the surface should be left in.' },
-      { type: 'h2', text: 'What stays?' },
-      { type: 'p', text: 'Stone often continues from one area into another, for example from a hallway into a living room. Mark clearly where removal stops.' },
-      { type: 'h2', text: 'Floors, walls or both?' },
-      { type: 'p', text: 'Stone on walls, stairs and thresholds is handled differently from floor slabs. List every surface involved.' },
-      { type: 'h2', text: 'Where does the stone go?' },
-      { type: 'p', text: 'Removed stone becomes construction waste. Decide early whether it should be collected and disposed of as part of the same job.' },
+    "slug": "before-marble-and-granite-come-up",
+    "title": "Before marble and granite come up",
+    "category": "Removal",
+    "excerpt": "What to decide before marble or granite is removed: whether to restore or replace it, what stays, which surfaces are involved and where the stone goes.",
+    "answer": "Before marble or granite is removed, decide whether it needs replacing at all: sound stone with worn, dull or scratched surfaces can often be restored by a stone specialist, while cracked, loose or hollow stone, or a change of layout or level, usually means replacement. If it is coming up, settle what will replace it, exactly where removal stops, which surfaces are involved, and whether the removed stone should be collected and disposed of as part of the same job.",
+    "image": "/media/blog-marble.jpg",
+    "imageAlt": "White marble tile meeting a strip of bare screed",
+    "publishedAt": "2026-11-28",
+    "updatedAt": "2026-12-12",
+    "relatedServices": [
+      "marble-and-granite-removal",
+      "floor-and-wall-tile-removal",
+      "construction-waste-collection-transportation-disposal"
     ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Marble and granite are heavy, durable and usually well bonded. A few decisions made before work starts make the job simpler to plan, and the first is whether the stone needs to come up at all. This guide is for villa and apartment owners with stone floors, stairs or walls."
+      },
+      {
+        "type": "p",
+        "text": "If the stone is coming out, see our [marble and granite removal service](/services/marble-and-granite-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Remove or polish: which is right?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on whether the problem is the surface of the stone or the stone itself. Restoration, such as grinding, honing and polishing, is specialist stone work and a different job from removal. Get an opinion from a stone specialist before deciding, and compare the two on the same area."
+      },
+      {
+        "type": "h3",
+        "text": "When restoring usually makes sense"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The stone is firmly bonded, with no hollow-sounding or loose pieces",
+          "The problems are on the surface: dullness, light scratches, wear paths or etching",
+          "You like the stone and want to keep the same look and layout",
+          "The floor is at the right level for doors, thresholds and neighbouring floors"
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "When replacement is usually the better choice"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Pieces are cracked, broken, loose or hollow-sounding",
+          "Deep stains or damage that restoration would not remove",
+          "You are changing the layout, the floor level or the services beneath",
+          "You want a different material or look",
+          "Problems with the screed or bed underneath the stone"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What is being replaced?"
+      },
+      {
+        "type": "p",
+        "text": "Knowing what will go down afterwards helps define how far the removal needs to go and what condition the surface should be left in. A new stone floor, porcelain tiles and timber flooring each need a different base."
+      },
+      {
+        "type": "h2",
+        "text": "What stays?"
+      },
+      {
+        "type": "p",
+        "text": "Stone often continues from one area into another, for example from a hallway into a living room, or from a floor onto a step. Mark clearly where removal stops, and say how the edge of the stone that stays should be left."
+      },
+      {
+        "type": "h2",
+        "text": "Floors, walls or both?"
+      },
+      {
+        "type": "p",
+        "text": "Stone on walls, stairs, skirting, window sills and thresholds is handled differently from floor slabs. List every surface involved, because each one changes the time and the amount of waste."
+      },
+      {
+        "type": "h2",
+        "text": "Can marble come up without damaging the screed?"
+      },
+      {
+        "type": "p",
+        "text": "Sometimes, but not always. Stone is often laid on a thick mortar bed, and lifting it can break up the surface underneath. Decide in advance whether removal stops at the stone, includes its bed, or goes down to the screed or slab, and what condition the new installer needs. Our guide [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) explains the removal depths, which apply to stone too."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment building, building management may restrict breaking-out work and its hours. See [renovating an apartment in Dubai: the approvals you need](/blog/apartment-renovation-approval-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Where does the stone go?"
+      },
+      {
+        "type": "p",
+        "text": "Removed stone becomes heavy construction waste. Decide early whether it should be collected and disposed of as part of the same job: see our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Before the stone comes up: checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Restore or replace: get a specialist opinion if the stone is sound",
+          "What will replace it, and what base the new floor needs",
+          "Where removal stops, and how the remaining edge is left",
+          "Every surface involved: floors, walls, stairs, sills, thresholds",
+          "How deep removal goes: stone only, its bed, or down to the screed",
+          "Who collects the waste"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the surfaces involved, the approximate area and photos. For tiles rather than stone, see [floor and wall tile removal](/services/floor-and-wall-tile-removal). Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) covers the rest."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general guidance. A stone specialist’s inspection should decide whether your stone can be restored."
+      }
+    ]
   },
   {
     "slug": "planning-for-construction-waste",
