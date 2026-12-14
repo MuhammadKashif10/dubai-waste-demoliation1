@@ -37,6 +37,473 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "demolition-cost-factors-dubai",
+    "title": "What affects the cost of demolition work in Dubai",
+    "category": "Planning",
+    "excerpt": "What drives the cost of demolition and removal work in Dubai: scope, access, building rules, permits, waste, hazardous materials and timing. No price list.",
+    "answer": "The cost of demolition and removal work in Dubai depends mainly on the scope and materials, access and floor level, the building’s rules on hours and lifts, permits and approvals, how much waste there is, whether hazardous material is found, and how quickly the work must be done. Because every job differs on these points, prices are worked out from a description of the job rather than a standard rate. Quotes are only comparable when they price the same scope.",
+    "image": "/media/svc-waste.jpg",
+    "imageAlt": "Sorted piles of broken concrete, blocks and aggregate on a cleared, level site",
+    "publishedAt": "2026-12-14",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "interior-demolition-and-strip-out",
+      "floor-and-wall-tile-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for anyone budgeting for demolition, strip-out or removal work in Dubai. It explains what makes a job cost more or less, so you can understand quotes and compare them. It does not give prices: they depend on the details below."
+      },
+      {
+        "type": "p",
+        "text": "For the work we do, see our [demolition and removal services](/services)."
+      },
+      {
+        "type": "h2",
+        "text": "Scope and materials"
+      },
+      {
+        "type": "p",
+        "text": "What comes out, and what it is made of, is the biggest factor. Light materials such as gypsum partitions or grid ceilings come out faster than solid blockwork, marble laid on a thick bed, or concrete. Structural demolition needs more planning, more equipment and more safety measures than interior removal."
+      },
+      {
+        "type": "p",
+        "text": "Removal depth matters too. Tiles only, tiles and adhesive, or down to the screed are three different jobs: see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) For the work itself, see [floor and wall tile removal](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Access, floor level and lifts"
+      },
+      {
+        "type": "p",
+        "text": "Getting people, equipment and debris in and out takes time. A ground-floor villa with space for a vehicle is very different from a unit high in a tower where everything moves through one booked service lift. Long carrying distances, narrow corridors and limited loading space all add time."
+      },
+      {
+        "type": "h2",
+        "text": "Building rules and working windows"
+      },
+      {
+        "type": "p",
+        "text": "Many buildings limit working hours, restrict noisy work to set times, and require lift and loading bookings, protection of common areas and contractor passes. Shorter working windows mean more days on site. See [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
+      },
+      {
+        "type": "h2",
+        "text": "Permits and approvals"
+      },
+      {
+        "type": "p",
+        "text": "Some jobs need a permit, and authorities charge fees for them. For example, the Dubai Development Authority publishes fees for its [demolition permit](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit). Fees change, so check the current amount with the authority rather than relying on a figure from an article. Preparing documents such as drawings, a method statement or a neighbour impact study can also be part of the cost."
+      },
+      {
+        "type": "p",
+        "text": "Make sure each quote says who applies for which permit and who pays the fees. See the [demolition permit in Dubai](/blog/demolition-permit-dubai) and the [decoration works permit](/blog/decoration-works-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Waste volume and disposal"
+      },
+      {
+        "type": "p",
+        "text": "Waste is often a large part of the cost. The more there is, and the heavier it is, the more loads it takes. Dubai Municipality’s [guidelines for construction and demolition waste](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) require it to be carried in registered, covered vehicles to facilities designated by Dubai Municipality, with a weight receipt for each trip. A quote that is much cheaper than others may not include proper disposal."
+      },
+      {
+        "type": "p",
+        "text": "See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Hazardous material discoveries"
+      },
+      {
+        "type": "p",
+        "text": "Some costs only appear once work starts. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "p",
+        "text": "A specialist survey and removal add cost and time, so ask each contractor how they would handle it and how it would be priced."
+      },
+      {
+        "type": "h2",
+        "text": "Timing"
+      },
+      {
+        "type": "p",
+        "text": "A tight deadline, such as a lease end or a fit-out start, can mean a larger team or more shifts. Work that must fit around an occupied building, or be done in stages, takes longer. Giving contractors your dates early lets them plan the most efficient programme."
+      },
+      {
+        "type": "h2",
+        "text": "Why do demolition quotes differ?"
+      },
+      {
+        "type": "p",
+        "text": "Usually because they are not pricing the same thing. One quote may include waste disposal, protection, making good and permit fees; another may leave them out. Differences in how each contractor plans to do the work, and in what they assume about access and hours, also change the price."
+      },
+      {
+        "type": "h2",
+        "text": "How to get comparable quotes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Send every contractor the same description of the job, with photos.",
+          "Say exactly what comes out, what stays and how deep removal goes.",
+          "Ask each quote to list what is included and what is excluded.",
+          "Check who handles permits, waste disposal and making good.",
+          "Ask how hazardous material would be handled and priced.",
+          "Compare line by line, not just the total."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) shows what to send, and [how to choose a demolition contractor in Dubai](/blog/how-to-choose-a-demolition-contractor-dubai) lists what to ask. For a quote from us, call or WhatsApp with the details and photos. For larger works, see [partial and complete building demolition](/services/partial-and-complete-building-demolition) and [interior demolition and strip-out](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Dubai Development Authority, Demolition Permit (fees published on the page)",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "demolish-or-renovate-villa-dubai",
+    "title": "Demolish or renovate your villa in Dubai? How to decide",
+    "category": "Planning",
+    "excerpt": "How to decide whether to renovate or demolish and rebuild a villa in Dubai: the structural assessment, what can be rebuilt, permits, disruption and cost.",
+    "answer": "Whether to demolish or renovate a villa in Dubai usually comes down to three things: what a structural engineer finds, what you are allowed to build on the plot, and how the cost and time of each route compare. Renovation keeps the structure and needs approvals for any modification; demolition needs a demolition permit and then a new building permit. Get the engineer’s assessment and the planning position before you compare quotes.",
+    "image": "/media/contact.jpg",
+    "imageAlt": "Bare concrete wall with a visible hairline crack, lit by a band of sunlight",
+    "publishedAt": "2026-12-14",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners of older villas in Dubai weighing major work: a deep renovation, or knocking down and rebuilding. It sets out the questions that usually decide it. There is no single right answer, so use it to get the right advice in the right order."
+      },
+      {
+        "type": "p",
+        "text": "If you decide to demolish, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "What does a structural assessment tell you?"
+      },
+      {
+        "type": "p",
+        "text": "Whether the existing structure can carry what you want to do. A structural engineer looks at the condition of the foundations, columns, beams, slabs and walls, and at signs of problems such as cracking, corrosion of reinforcement or water damage. The engineer can also say whether the changes you want, such as removing walls or adding a floor, are possible on the existing structure."
+      },
+      {
+        "type": "p",
+        "text": "If the structure is sound and can take the changes, renovation is usually worth considering. If it needs extensive repair, or cannot take the changes you want, rebuilding may make more sense. See [is that wall load-bearing?](/blog/load-bearing-wall-dubai) for why the engineer’s view matters."
+      },
+      {
+        "type": "h2",
+        "text": "What can be rebuilt on the plot?"
+      },
+      {
+        "type": "p",
+        "text": "Check this before you decide, not after. The authority that regulates the plot, and in many communities the master developer, set what can be built: the use, the size and the design rules. A new villa may be allowed to be larger or different from the existing one, or it may not."
+      },
+      {
+        "type": "p",
+        "text": "Ask your consultant or the master developer to confirm what a new building on your plot could be. That one answer can settle the decision."
+      },
+      {
+        "type": "h2",
+        "text": "Does the 2026 building safety law affect older villas?"
+      },
+      {
+        "type": "p",
+        "text": "It may. [Law No. (3) of 2026](https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Law%20No.%20%283%29%20of%202026%20Concerning%20the%20Quality%20and%20Safety%20of%20Buildings.html) requires a building quality and safety certificate for existing buildings once 20 years have passed since their completion certificate, and lets the owner choose demolition instead. See our guide to the [building quality and safety certificate](/blog/building-quality-safety-certificate-dubai) for which buildings it covers and when it starts to apply."
+      },
+      {
+        "type": "h2",
+        "text": "Which permits does each route need?"
+      },
+      {
+        "type": "h3",
+        "text": "Renovating"
+      },
+      {
+        "type": "p",
+        "text": "Modifications and additions to an existing building are construction works that need a permit ([Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), Articles 3 and 4). In many communities the master developer must approve them too. See the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+      },
+      {
+        "type": "h3",
+        "text": "Demolishing and rebuilding"
+      },
+      {
+        "type": "p",
+        "text": "Demolition needs its own permit, with documents such as a method statement and utility NOCs, and the new villa then needs a building permit. See the [demolition permit in Dubai](/blog/demolition-permit-dubai) and [how villa demolition works, step by step](/blog/villa-demolition-process-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Time and disruption"
+      },
+      {
+        "type": "p",
+        "text": "Both routes usually mean moving out. A renovation keeps the structure, so there is less to take down and rebuild, but hidden problems found once finishes come off can extend it. A rebuild adds demolition, a new permit and construction from the ground up, but starts from a clean plot. Ask for a programme for each route, with the approval stages included, before you compare them."
+      },
+      {
+        "type": "h2",
+        "text": "Cost factors"
+      },
+      {
+        "type": "p",
+        "text": "Compare the full cost of each route, not just the build price: approvals, demolition and waste removal, temporary accommodation, and a margin for surprises. Our guide to [what affects the cost of demolition work](/blog/demolition-cost-factors-dubai) explains the demolition side."
+      },
+      {
+        "type": "h2",
+        "text": "Demolish or renovate: a quick guide"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Structure sound and can take your changes: renovation is worth pricing.",
+          "Structure needs extensive repair: get both routes priced.",
+          "The changes you want are not possible on the existing structure: rebuilding may be the only way.",
+          "The plot allows a larger or better building than the existing one: rebuilding may add value.",
+          "You want to keep the existing character or layout: renovation fits better."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you are leaning towards demolition, call or WhatsApp us with the community, the size of the villa and photos. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) shows what helps. For a deep renovation, see [interior demolition and strip-out](/services/interior-demolition-and-strip-out) and [partial demolition](/blog/partial-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3 and 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (3) of 2026 Concerning the Quality and Safety of Buildings in Dubai (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Law%20No.%20%283%29%20of%202026%20Concerning%20the%20Quality%20and%20Safety%20of%20Buildings.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "preparing-occupied-building-for-demolition-works",
+    "title": "Preparing an occupied building for demolition works",
+    "category": "Planning",
+    "excerpt": "How to prepare an occupied building for removal or demolition work: building management, protecting common areas, dust, noise, neighbours and debris.",
+    "answer": "Preparing for demolition work in an occupied building starts with building management: agree the approvals, working hours, lift use and debris route before anyone arrives. Under Law No. 6 of 2019, lifts, corridors and other common parts must be used without disturbing or endangering other occupiers. Then protect the route, contain dust and noise at the unit, tell neighbours what is happening and when, and keep the debris moving out of the building.",
+    "image": "/media/about-portrait.jpg",
+    "imageAlt": "Tall concrete interior with full-height glazing on one side and a single column",
+    "publishedAt": "2026-12-14",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition",
+      "floor-and-wall-tile-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route."
+      },
+      {
+        "type": "p",
+        "text": "For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "What does building management need to know?"
+      },
+      {
+        "type": "p",
+        "text": "Everything, and before work starts. In a jointly owned building, owners and occupiers must comply with the building’s rules, including the Master Community Declaration and the Building Management Regulation ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 6). Those rules differ from building to building, so ask for them in writing."
+      },
+      {
+        "type": "p",
+        "text": "Building management will usually want to know:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "What work is being done, where, and for how long",
+          "Who the contractor is, and the names of the people coming on site",
+          "Whether any approval, no-objection certificate (NOC) or permit is needed, and whether you have it",
+          "Which lift, entrance and loading area will be used",
+          "How debris will leave the building, and when"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai) explains who approves what. Tenants also need the landlord’s permission first."
+      },
+      {
+        "type": "h2",
+        "text": "How do you protect lifts, corridors and common areas?"
+      },
+      {
+        "type": "p",
+        "text": "Lifts, corridors, lobbies and stairs are common parts of the building, not part of your unit (Law No. 6 of 2019, Article 7). The law also says common parts must be used without disturbing or endangering other occupiers (Article 39). In practice, protecting them usually means:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Booking the service lift, and fitting protective panels or blankets inside it",
+          "Covering corridor floors and protecting wall corners and door frames along the route",
+          "Keeping the route clear, so fire exits and escape routes are never blocked",
+          "Cleaning the route at the end of each day"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Agree the route and the protection with building management, and photograph the common areas before work starts in case of a later dispute."
+      },
+      {
+        "type": "h2",
+        "text": "How are dust and noise controlled?"
+      },
+      {
+        "type": "p",
+        "text": "Dust and noise are what neighbours notice first. Common measures include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sealing the work area from the rest of the unit and the corridor, for example with sheeting at doorways",
+          "Keeping the unit’s entrance door closed while work is under way",
+          "Agreeing with building management how air-conditioning returns and vents in the work area are protected",
+          "Never covering or disabling smoke detectors or other fire-safety equipment without building management’s agreement",
+          "Clearing dust and debris regularly rather than letting it build up"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Noisy work, such as breaking tiles or screed, is the part most often restricted. Plan it for the times the building allows."
+      },
+      {
+        "type": "h2",
+        "text": "What hours can work be done in a Dubai building?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on the building. We have not found an official rule that sets the same hours for every building in Dubai, so check the building’s own rules and get the permitted working hours and any quiet periods in writing. Some buildings also restrict noisy work to shorter windows than general work."
+      },
+      {
+        "type": "h2",
+        "text": "How should neighbours be told?"
+      },
+      {
+        "type": "p",
+        "text": "A short notice before work starts goes a long way. Building management may send it, or ask you to. It usually says:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Which unit is affected, and what work is being done",
+          "The start date and expected finish date",
+          "When the noisiest work is planned",
+          "Who to contact with a problem, and how"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How are people nearby kept safe?"
+      },
+      {
+        "type": "p",
+        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). In an occupied building, that means keeping residents and visitors out of the work area, never leaving tools or debris in common areas, and stopping work if anyone is put at risk."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Where does the debris go, and when?"
+      },
+      {
+        "type": "p",
+        "text": "Agree the debris route and where the waste is held before collection. Bagged debris should move straight from the unit to the service lift and out, not wait in corridors or stairwells."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s [guidelines for construction and demolition waste](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) expect the client to have the waste ready at the collection point and to give the carrier access to the site. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Occupied building checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Building rules, approvals and permitted working hours, in writing",
+          "Contractor details and access passes sorted",
+          "Service lift booked and protected; route covered",
+          "Work area sealed; vents and detectors agreed with building management",
+          "Neighbours told, with a contact number",
+          "Debris route, holding point and collection times agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For bathrooms, see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation). For walls and tiles, see [wall and partition demolition](/services/wall-and-partition-demolition) and [floor and wall tile removal](/services/floor-and-wall-tile-removal). Call or WhatsApp us with the building, the unit and the building’s rules, and our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) covers the rest."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 6, 7 and 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 16 and 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "bathroom-strip-out-before-renovation",
     "title": "Bathroom strip-out before renovation: what comes out first",
     "category": "Removal",
@@ -125,7 +592,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Our guide to [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai) explains who approves what, and tenants also need the landlord’s permission first."
+        "text": "Our guide to [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai) explains who approves what, and [preparing an occupied building](/blog/preparing-occupied-building-for-demolition-works) covers protection and neighbours."
       },
       {
         "type": "h2",
@@ -256,7 +723,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Our guide to the [decoration works permit](/blog/decoration-works-permit-dubai) explains who applies and which units are exempt. Building management will also have its own procedure for contractor access, working hours and use of the service lift."
+        "text": "Our guide to the [decoration works permit](/blog/decoration-works-permit-dubai) explains who applies and which units are exempt. Building management will also have its own procedure for contractor access, working hours and use of the service lift: see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
       },
       {
         "type": "h2",
@@ -441,7 +908,7 @@ export const posts: Post[] = [
         "items": [
           "Find the date of the building’s completion certificate.",
           "Get advice on what the engineering assessment is likely to require.",
-          "Compare the cost and disruption of the required works with demolition and rebuilding.",
+          "Compare the cost and disruption of the required works with demolition and rebuilding: see [demolish or renovate your villa?](/blog/demolish-or-renovate-villa-dubai)",
           "If you rent units out, take advice on the tenancy law before giving notice.",
           "If you choose demolition, plan the permit, the method statement and the waste early."
         ]
@@ -497,7 +964,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for villa owners and developers planning to demolish a villa in Dubai, usually to rebuild. It walks through the usual order of work. Every project is different, so use it to plan and to ask the right questions, not as a fixed programme."
+        "text": "This guide is for villa owners and developers planning to demolish a villa in Dubai, usually to rebuild. It walks through the usual order of work. Every project is different, so use it to plan and to ask the right questions, not as a fixed programme; if you are still deciding, see [demolish or renovate your villa?](/blog/demolish-or-renovate-villa-dubai)"
       },
       {
         "type": "p",
@@ -1434,7 +1901,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The line matters because the permit route can differ. Opening up a few rooms is a modification. Taking down a whole wing, a roof or the [entire villa](/blog/villa-demolition-process-dubai) is demolition, and demolition has its own permit, [method statement](/blog/demolition-method-statement-dubai) and utility NOCs."
+        "text": "The line matters because the permit route can differ, and it is worth [weighing renovation against rebuilding](/blog/demolish-or-renovate-villa-dubai) before you choose. Opening up a few rooms is a modification. Taking down a whole wing, a roof or the [entire villa](/blog/villa-demolition-process-dubai) is demolition, and demolition has its own permit, [method statement](/blog/demolition-method-statement-dubai) and utility NOCs."
       },
       {
         "type": "p",
@@ -1579,7 +2046,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A good quote describes the job well enough that two contractors could price the same thing. Compare quotes line by line, not just on the total."
+        "text": "A good quote describes the job well enough that two contractors could price the same thing. Compare quotes line by line, not just on the total: our guide to [demolition cost factors](/blog/demolition-cost-factors-dubai) explains why they differ."
       },
       {
         "type": "ul",
@@ -1614,7 +2081,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Agree this in advance. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and it should not be disturbed until a specialist has surveyed it. A specialist then removes it. Ask each contractor what they would do, and whether they hold the permits themselves or would bring in a specialist."
+        "text": "Agree this in advance. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and it should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "p",
+        "text": "Ask each contractor what they would do, and whether they hold the permits themselves or would bring in a specialist."
       },
       {
         "type": "h2",
@@ -1935,7 +2406,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Ask your building management for its procedure. Under Article 6(b), occupants must comply with the Master Community Declaration, the building’s statute and the Building Management Regulation. These differ from building to building, so there is no single list. Typical things to ask about:"
+        "text": "Ask your building management for its procedure (see also [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)). Under Article 6(b), occupants must comply with the Master Community Declaration, the building’s statute and the Building Management Regulation. These differ from building to building, so there is no single list. Typical things to ask about:"
       },
       {
         "type": "ul",
@@ -2585,7 +3056,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "When you are ready, call or WhatsApp us, or use the [enquiry form](/contact). To compare contractors, see [how to choose a demolition contractor in Dubai](/blog/how-to-choose-a-demolition-contractor-dubai)."
+        "text": "When you are ready, call or WhatsApp us, or use the [enquiry form](/contact). To compare contractors, see [how to choose a demolition contractor in Dubai](/blog/how-to-choose-a-demolition-contractor-dubai), and for budgeting, [what affects the cost of demolition work](/blog/demolition-cost-factors-dubai)."
       }
     ]
   },

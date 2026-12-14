@@ -4,6 +4,67 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-14 · I-19, I-18 and I-5 (new, general guidance)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-19 | `/blog/preparing-occupied-building-for-demolition-works` | `/media/about-portrait.jpg` |
+| I-18 | `/blog/demolish-or-renovate-villa-dubai` | `/media/contact.jpg` |
+| I-5 | `/blog/demolition-cost-factors-dubai` | `/media/svc-waste.jpg` |
+
+Portrait images crop to the 1253 × 480 article band (`object-fit: cover`); checked at 1440 px.
+
+### Rule waived
+
+Written on the same terms as 2026-12-11 and 2026-12-12 at the owner's request: no claims about the team's own practice, scope, timings or prices.
+
+- **I-19:** no working hours stated (gate); says no official city-wide rule was found and to get the building's hours in writing. Smoke detectors: "never cover or disable without building management's agreement".
+- **I-18:** no first-hand claims; the planning position is "check with the authority and master developer", with no specifics.
+- **I-5:** no prices and no fee amounts; links to DDA's published fees instead of quoting them.
+- **I-20** still skipped (kitchen and joinery work not confirmed).
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-19 | I-18 | I-5 | Note |
+| --- | --- | --- | --- | --- |
+| Unique primary keyword, matches `08` and `14` | ✓ | ✓ | ✓ | I-18 does not target villa demolition (service) or I-3; I-5 does not target E-1 |
+| Regulatory statements link a level A source | ✓ | ✓ | ✓ | |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 3 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | Also split pre-existing 5-sentence asbestos paragraphs in I-4 and shortened the I-3 intro after its new link |
+| Title ≤ 60; description 120–160 | 51 / 149 | 55 / 153 | 49 / 155 | |
+| At least 3 contextual inbound links | 4 | 3 | 3 | I-19 from I-12, I-21, I-6, I-5; I-18 from I-15, I-3, I-13; I-5 from E-1, I-4, I-18 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 81 static pages |
+| Smoke test (all 70 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-19 | I-18 | I-5 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **12** | **12** | **12** |
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/preparing-occupied-building-for-demolition-works https://dubaidemolitionwaste.com/blog/demolish-or-renovate-villa-dubai https://dubaidemolitionwaste.com/blog/demolition-cost-factors-dubai`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Owner input: real protection and dust-control practice (I-19); villa job experience (I-18); real cost drivers, and whether to publish any prices (I-5)
+
+### Plan status after this release
+
+All 26 planned slots are published or held. Held: **I-20** (confirm kitchen and joinery work is offered), **I-9** (real roof jobs; read O-6), **I-17** (who arranges disconnections; read O-4). No other verified topic exists (`30-DAY-SEO-CONTENT-PLAN.md` §7).
+
+---
+
 ## 2026-12-12 · E-3 (rewritten), I-6 and I-21 (new), general guidance
 
 | ID | URL | Image |
