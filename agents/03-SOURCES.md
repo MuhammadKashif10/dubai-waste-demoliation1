@@ -110,3 +110,4 @@ These were used only to understand the search results (see `04`). They are never
 | Named author or reviewer for articles | Not supplied | Bylines, `author` schema |
 | Typical timings and price factors | Not supplied | FAQs, cost-factors article |
 | Google Business Profile URL | Not created | `site.sameAs`, entity strategy |
+| Kitchen and built-in joinery dismantling is offered | **Confirmed by the owner 2026-12-15** (in chat, answering the I-20 gate) | `/blog/kitchen-and-joinery-removal-before-refit` (I-20); a possible secondary on the strip-out service page |

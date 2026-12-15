@@ -4,6 +4,66 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-15 · I-20, I-9 and I-17 (new): plan complete
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-20 | `/blog/kitchen-and-joinery-removal-before-refit` | `/media/home-demolition.jpg` (also I-4) |
+| I-9 | `/blog/roof-removal-for-extension-dubai` | `/media/svc-roof.jpg` (also I-13) |
+| I-17 | `/blog/disconnect-utilities-before-demolition-dubai` | `/media/svc-ceiling.jpg` (also I-14) |
+
+Every file in `/media` is now in use, so these three reuse the closest-fitting images. New owner photos (new file names, `11` §8) would replace them.
+
+### Owner decisions (2026-12-15)
+
+- **I-20:** the owner confirmed that kitchen and built-in joinery dismantling is offered (recorded in `03` §5). The article says we dismantle kitchens and joinery, but makes no claim about who disconnects gas, water or power: those are described as licensed trades' work.
+- **I-9 and I-17:** the owner chose to publish as general guidance, waiving the source gates (O-6 Code of Safety, O-4 DEWA page, neither reachable from the build environment) and the required owner input.
+  - I-9 names DM's Code of Safety but quotes nothing from it; it gives no developer-specific (O-22) guidance.
+  - I-17 links DEWA's page and says its process is not summarised; it states no DEWA procedure, fees or timings and does not target "DEWA demolition NOC" (I-2 keeps it). The only DEWA fact is the one already published in I-2 (a DEWA NOC is listed by DDA for mechanical demolition).
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-20 | I-9 | I-17 | Note |
+| --- | --- | --- | --- | --- |
+| Unique primary keyword, matches `08` and `14` | ✓ | ✓ | ✓ | I-20 does not target granite removal; I-9 not roof demolition (service) |
+| Regulatory statements link a level A source | ✓ | ✓ | ✓ | DEWA (O-4, level B) linked as "read the current page" only |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 4 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 54 / 156 | 49 / 155 | 50 / 150 | |
+| At least 3 contextual inbound links | 3 | 3 | 5 | I-20 from I-6, I-11, I-12; I-9 from I-3, I-13, E-5; I-17 from I-2, I-3, I-16 (+ I-9, I-20) |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 84 static pages |
+| Smoke test (all 73 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-20 | I-9 | I-17 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 1 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 1 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **12** | **12** | **12** |
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/kitchen-and-joinery-removal-before-refit https://dubaidemolitionwaste.com/blog/roof-removal-for-extension-dubai https://dubaidemolitionwaste.com/blog/disconnect-utilities-before-demolition-dubai`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Read O-6 (DM Code of Safety) and O-4 (DEWA demolishing NOC) by hand, then add verified detail to I-9, I-17 and I-16
+- [ ] Owner input: real roof jobs (I-9); who arranges disconnections on your jobs (I-17); whether units are reused or donated (I-20)
+
+### Plan status
+
+**All 26 planned items are now published** (20 new articles, 6 rewrites). Per the plan (§6), further articles should come only from Search Console queries after about week 6, each passing the `06` §5 decision path and added to `08` and `14` first. Until then, the best use of time is adding owner experience to the general-guidance articles and the service-page improvements in `07` §1.3.
+
+---
+
 ## 2026-12-14 · I-19, I-18 and I-5 (new, general guidance)
 
 | ID | URL | Image (existing file reused) |

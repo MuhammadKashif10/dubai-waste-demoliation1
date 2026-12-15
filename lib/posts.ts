@@ -37,6 +37,440 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "disconnect-utilities-before-demolition-dubai",
+    "title": "Disconnecting utilities before demolition in Dubai",
+    "category": "Demolition",
+    "excerpt": "Why services must be disconnected before demolition in Dubai, which providers are involved, isolating services for a strip-out, and who arranges what.",
+    "answer": "Before demolition work starts in Dubai, every service to the building or area must be made safe: electricity, water, gas, telecom and any others are disconnected or isolated so nothing is live. For a full or partial demolition, the providers are involved: the Dubai Development Authority lists no-objection certificates (NOCs) from the Dubai Electricity and Water Authority (DEWA) and the telecom provider among its demolition permit documents. For an interior strip-out, services are usually isolated at the unit by licensed trades, with building management’s agreement.",
+    "image": "/media/svc-ceiling.jpg",
+    "imageAlt": "Office ceiling partly removed, exposing pipes, ducts and cables above",
+    "publishedAt": "2026-12-15",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "interior-demolition-and-strip-out",
+      "roof-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners, consultants and managers planning a demolition or strip-out in Dubai. It explains why services must be disconnected first, which providers are involved, how services are isolated for interior work, and how to agree who does what. It does not set out any provider’s application procedure: check each provider’s current requirements."
+      },
+      {
+        "type": "p",
+        "text": "For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Why must services be isolated first?"
+      },
+      {
+        "type": "p",
+        "text": "Because live services are among the most serious hazards on a demolition. A cut cable can electrocute, a broken pipe can flood the building, and a damaged gas line can cause a fire or explosion. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19)."
+      },
+      {
+        "type": "p",
+        "text": "So disconnection is not a formality. No part of the structure should be touched until every service in the area has been confirmed safe."
+      },
+      {
+        "type": "h2",
+        "text": "Electricity and water"
+      },
+      {
+        "type": "p",
+        "text": "For a demolition, the Dubai Electricity and Water Authority (DEWA) is involved. DEWA runs its own [demolishing NOC](https://dewa.gov.ae/en/builder/master-plan-noc/demolishing-noc-application) process, and in Dubai Development Authority (DDA) areas a DEWA NOC is among the documents listed for a [demolition permit](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit) for mechanical demolition (checked December 2026). Read DEWA’s current page for how to apply, since its process and requirements can change."
+      },
+      {
+        "type": "p",
+        "text": "Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) explains where the utility NOCs fit into the permit application."
+      },
+      {
+        "type": "h2",
+        "text": "Telecom and gas"
+      },
+      {
+        "type": "p",
+        "text": "DDA also lists an NOC from the telecom provider for mechanical demolition. Lines and equipment from the telecom provider serving the property need to be disconnected and, where needed, recovered by the provider."
+      },
+      {
+        "type": "p",
+        "text": "If the property has a gas supply, contact the gas supplier to have it disconnected and capped, and confirm in writing that it is safe. Do not let anyone without the right approval work on gas pipes."
+      },
+      {
+        "type": "h2",
+        "text": "Interior strip-outs: isolating at the unit"
+      },
+      {
+        "type": "p",
+        "text": "For a strip-out, the building stays connected, so services are usually isolated at the unit rather than disconnected by the provider. Licensed trades, such as an electrician and a plumber, make the circuits and pipes in the work area safe, cap them, and label anything that must stay live."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment or office building, risers, shared pipes and other services that serve more than one unit are common parts ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 7). Ask building management before any shared service is isolated, and agree how the fire alarm and sprinklers in the work area will be handled. See [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
+      },
+      {
+        "type": "h2",
+        "text": "Who arranges what?"
+      },
+      {
+        "type": "p",
+        "text": "It varies between authorities and contracts. The owner, the consultant or the contractor may apply for the NOCs, and different trades carry out the disconnections. What matters is that it is agreed in writing before work starts:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Who applies for each utility NOC, and who pays the fees",
+          "Who arranges each disconnection, and by when",
+          "Who confirms in writing that each service is safe",
+          "Which services must stay live, for example temporary power or water for the site"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Put this in the quote or contract, and in the [method statement](/blog/demolition-method-statement-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Utilities checklist before demolition"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Electricity and water: DEWA NOC and disconnection",
+          "Telecom: provider NOC and disconnection",
+          "Gas: supplier disconnection and written confirmation",
+          "Roof and plant equipment disconnected and moved",
+          "Fire alarm and sprinklers in the work area agreed with building management",
+          "Every service confirmed safe in writing before work starts"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the whole sequence of a villa job, see [how villa demolition works, step by step](/blog/villa-demolition-process-dubai). For strip-outs, see [interior demolition and strip-out](/services/interior-demolition-and-strip-out). Call or WhatsApp us with the location and the type of job."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 16 and 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Demolition Permit (utility NOCs)",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Electricity and Water Authority, Demolishing NOC (process not summarised here; read the current page)",
+            "url": "https://dewa.gov.ae/en/builder/master-plan-noc/demolishing-noc-application",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "roof-removal-for-extension-dubai",
+    "title": "Removing part of a roof for an extension in Dubai",
+    "category": "Demolition",
+    "excerpt": "What to plan before removing part of a roof for an extension in Dubai: permits, who designs the opening, temporary support, safety at height and approvals.",
+    "answer": "Removing part of a roof for an extension in Dubai changes the structure, so it needs a structural engineer’s design and a permit before anything is cut: Local Order No. 3 of 1999 treats additions, modifications and demolition as construction works that need a permit. The engineer sets the size and position of the opening and how the roof around it is supported. In a master-planned community, the master developer may also need to approve the extension.",
+    "image": "/media/svc-roof.jpg",
+    "imageAlt": "Flat concrete roof with a section cut away to expose the reinforcement, the Dubai skyline in haze behind",
+    "publishedAt": "2026-12-15",
+    "relatedServices": [
+      "roof-demolition",
+      "partial-and-complete-building-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa and building owners planning an extension that means opening up or removing part of an existing roof, for example to add a floor, a stair or a double-height space. It covers the permit, the design, temporary support, safety and approvals. For the work itself, see our [roof demolition service](/services/roof-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Is it a modification or a demolition?"
+      },
+      {
+        "type": "p",
+        "text": "Both are construction works. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) defines construction works to include demolition, additions and modifications, and says none may be carried out without a permit (Articles 3 and 4). Cutting an opening in a roof to build an extension is usually treated as part of the extension, a modification or addition to the existing building."
+      },
+      {
+        "type": "p",
+        "text": "In Dubai Development Authority (DDA) areas, structural additions go through a building modification request rather than a fit-out permit ([DDA permits and NOCs](https://dda.gov.ae/en/planning-development/construction/permits-nocs), checked December 2026). If the whole roof, or a large part of the building, is coming down, it is demolition: see the [demolition permit in Dubai](/blog/demolition-permit-dubai). For villas, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Who designs the roof opening?"
+      },
+      {
+        "type": "p",
+        "text": "A structural engineer, usually working for a licensed engineering consultant. A roof slab carries loads to beams, walls and columns, and cutting into it changes how those loads travel. The engineer decides where the opening can go, how big it can be, what new beams or supports are needed, and in what order the work must be done."
+      },
+      {
+        "type": "p",
+        "text": "Have the engineer check the roof against the building’s drawings before any quote is priced. Our guide [is that wall load-bearing?](/blog/load-bearing-wall-dubai) explains why that structural check comes first."
+      },
+      {
+        "type": "h2",
+        "text": "Temporary support and weather protection"
+      },
+      {
+        "type": "p",
+        "text": "Until the new structure is in place, the roof around the opening may need temporary support, such as props below, as set out in the engineer’s design. Agree who provides and checks it, and when it can be removed."
+      },
+      {
+        "type": "p",
+        "text": "Opening a roof also exposes the rooms below. Plan how the interior will be protected from dust, debris and the weather, and whether the rooms below can stay in use during the work."
+      },
+      {
+        "type": "h3",
+        "text": "Equipment on the roof"
+      },
+      {
+        "type": "p",
+        "text": "Roofs often carry air-conditioning units, water tanks, solar panels, antennas and pipes. Anything in or near the area being removed has to be disconnected and moved first, by the right trades: see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Working safely at height"
+      },
+      {
+        "type": "p",
+        "text": "Roof work is work at height, with the added risk of an opening in the slab. Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). Dubai Municipality also publishes a Code of Safety for construction work; we have not summarised it here, so ask your contractor how their method follows it."
+      },
+      {
+        "type": "p",
+        "text": "At a minimum, ask how the roof edges and the opening will be protected, how debris will be brought down without dropping it, and how people below will be kept clear. These belong in the [method statement](/blog/demolition-method-statement-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Does the community or developer need to approve it?"
+      },
+      {
+        "type": "p",
+        "text": "Often, yes. An extension changes the outside of the building, and many master-planned communities have rules on height, appearance and roof structures. Ask your master developer or community manager what approval or no-objection certificate (NOC) it needs before you apply to the authority."
+      },
+      {
+        "type": "h2",
+        "text": "Clearing the waste"
+      },
+      {
+        "type": "p",
+        "text": "A roof opening produces heavy concrete and reinforcement that has to come down safely and leave the site. Plan how it will be lowered and where it will be loaded. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Roof opening checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Structural engineer’s design for the opening and new supports",
+          "Permit from the authority that regulates the plot",
+          "Master developer or community approval, if required",
+          "Roof equipment disconnected and moved",
+          "Temporary support and weather protection planned",
+          "Edge protection, safe debris handling and an agreed method statement",
+          "Waste route and collection agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Planning a roof opening? Call or WhatsApp us with the location, the engineer’s drawings if you have them, and photos of the roof. For larger works, see [partial demolition: when part of a building stays](/blog/partial-demolition) and our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16 and 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Building Modification Permit, Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kitchen-and-joinery-removal-before-refit",
+    "title": "Removing a kitchen and built-in joinery before a refit",
+    "category": "Removal",
+    "excerpt": "Kitchen removal before a renovation in Dubai: what comes out, who disconnects gas, water and power, built-in wardrobes, protecting what stays and the waste.",
+    "answer": "Kitchen removal before a renovation starts with making the services safe: a licensed plumber and electrician, and for gas an approved gas technician, disconnect and cap the supplies before any unit comes out. Appliances, worktops, wall and base units, and any tiling then come out in order, with the floors and walls that stay protected. Built-in wardrobes and other joinery are dismantled the same way. Agree beforehand what is kept, reused or taken away.",
+    "image": "/media/home-demolition.jpg",
+    "imageAlt": "Open interior cleared back to bare concrete walls and floor, ready for a refit",
+    "publishedAt": "2026-12-15",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "floor-and-wall-tile-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, landlords and tenants replacing a kitchen or built-in joinery in Dubai. It covers what comes out, the order of work, who disconnects the services, built-in wardrobes, protecting what stays and the waste. We dismantle kitchens and built-in joinery as part of our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "What comes out in a kitchen strip-out?"
+      },
+      {
+        "type": "p",
+        "text": "A full kitchen removal usually includes:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Appliances: hob, oven, extractor hood, dishwasher, fridge and washing machine",
+          "The sink and taps",
+          "Worktops, including stone or composite tops",
+          "Wall units, base units, tall units and their plinths and panels",
+          "Splashbacks and wall tiles, if they are being replaced",
+          "Sometimes the floor tiles, when the new layout or flooring needs it"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A partial refit might keep the worktops, the tiles or some units. Say exactly what stays. Stone worktops are heavy and need care to lift: for stone elsewhere in the home, see [marble and granite removal](/services/marble-and-granite-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Gas, water and power: who disconnects them?"
+      },
+      {
+        "type": "p",
+        "text": "Licensed trades, before any removal starts. A plumber isolates the water and caps the supply and waste pipes. An electrician makes the kitchen circuits safe, especially for the cooker and other fixed appliances. If the kitchen has a gas supply, only the gas supplier or a technician approved for gas work should disconnect and cap it."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment building, the pipes and risers that serve other units are common parts of the building, not part of your unit ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 7). Ask building management before anything shared is touched. For the wider picture, see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "In what order does a kitchen come out?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Clear the cupboards and agree what is being kept.",
+          "Protect the floors, walls and doorways that stay, and the route out.",
+          "Disconnect and cap water, power and gas.",
+          "Remove the appliances, then the sink and taps.",
+          "Lift the worktops.",
+          "Take down the wall units, then the base and tall units.",
+          "Remove splashbacks and tiles, if agreed.",
+          "Clear the debris and leave the room ready for the next trade."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Can kitchen units be reused or donated?"
+      },
+      {
+        "type": "p",
+        "text": "Sometimes. Units, appliances and worktops in good condition can be reused elsewhere, sold or donated. Careful dismantling to keep units intact takes longer than removal for disposal, so say in your enquiry if anything should be kept in one piece, and where it should go."
+      },
+      {
+        "type": "h2",
+        "text": "Wardrobes and other built-ins"
+      },
+      {
+        "type": "p",
+        "text": "Built-in wardrobes, shelving, TV units, desks and other joinery are usually fixed to the walls, floor or ceiling. They come out much like kitchen units: doors and drawers first, then the carcasses, then any fixing frames. Check for lights, sockets or cables built into the joinery, and have an electrician make them safe first."
+      },
+      {
+        "type": "p",
+        "text": "Removing built-ins leaves fixing holes and marks. Agree who makes the walls good, and to what standard."
+      },
+      {
+        "type": "h2",
+        "text": "Can kitchen cabinets be removed without damaging the walls?"
+      },
+      {
+        "type": "p",
+        "text": "Usually most of the damage can be limited, but not avoided completely. Units are screwed or bracketed to the walls, and tiles and splashbacks are bonded to them, so some making good is normal. Removing tiles in particular can take the surface behind with them. If the walls will be re-tiled, that matters less; if they will be painted, plan for filling and plastering."
+      },
+      {
+        "type": "h2",
+        "text": "Protecting floors and walls that stay"
+      },
+      {
+        "type": "p",
+        "text": "Cover floors that stay, protect door frames and wall corners on the way out, and keep the route clear. In an apartment, building management will usually want the lift and corridors protected too: see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
+      },
+      {
+        "type": "h2",
+        "text": "Renting? Ask the landlord first"
+      },
+      {
+        "type": "p",
+        "text": "A fitted kitchen or wardrobe in a rented home usually belongs to the landlord. A tenant may not make changes without the landlord’s permission and any licences the authorities require ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 19). Our guide to [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai) explains the other approvals."
+      },
+      {
+        "type": "h2",
+        "text": "Clearing the waste"
+      },
+      {
+        "type": "p",
+        "text": "A kitchen produces bulky waste: units, worktops, appliances and broken tiles. Say whether you need it collected, and whether any items are being kept or donated. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, what comes out, what stays and photos. For the bathroom, see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation); for tiles, see [floor and wall tile removal](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Article 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "demolition-cost-factors-dubai",
     "title": "What affects the cost of demolition work in Dubai",
     "category": "Planning",
@@ -739,7 +1173,7 @@ export const posts: Post[] = [
           "Partitions, glass walls and doors added by the tenant: see [wall and partition demolition](/services/wall-and-partition-demolition)",
           "Ceilings or ceiling features added for the fit-out: see [ceiling and false ceiling removal](/services/ceiling-and-false-ceiling-removal)",
           "Carpets, vinyl and other floor finishes",
-          "Kitchens, joinery, built-in furniture and signage",
+          "Kitchens, joinery, built-in furniture and signage (see [removing a kitchen and built-in joinery](/blog/kitchen-and-joinery-removal-before-refit))",
           "Making good: filling, repairing and repainting surfaces"
         ]
       },
@@ -1012,7 +1446,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Electricity, water, gas, telecom and any other services must be disconnected before the structure is touched. The DEWA NOC is part of the permit process for mechanical demolition. Agree in writing who arranges each disconnection and when, so nothing is still live when work starts."
+        "text": "Electricity, water, gas, telecom and any other services must be disconnected before the structure is touched. The DEWA NOC is part of the permit process for mechanical demolition. Agree in writing who arranges each disconnection and when, so nothing is still live when work starts: see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
       },
       {
         "type": "h2",
@@ -1032,7 +1466,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). For roofs only, see [roof demolition](/services/roof-demolition)."
+        "text": "Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). For roofs only, see [roof demolition](/services/roof-demolition) and [removing part of a roof for an extension](/blog/roof-removal-for-extension-dubai)."
       },
       {
         "type": "h2",
@@ -1371,7 +1805,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Services must be disconnected before the structure is touched. For mechanical demolition, DDA lists NOCs from the Dubai Electricity and Water Authority (DEWA) and the telecom provider. The method statement should confirm that services will be isolated, and by whom, before demolition starts."
+        "text": "Services must be disconnected before the structure is touched. For mechanical demolition, DDA lists NOCs from the Dubai Electricity and Water Authority (DEWA) and the telecom provider. The method statement should confirm that services will be isolated, and by whom, before demolition starts. See [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
       },
       {
         "type": "h3",
@@ -1569,7 +2003,7 @@ export const posts: Post[] = [
         "type": "ul",
         "items": [
           "Partitions added to create an extra room or divide a space",
-          "Built-in shelving, wardrobes or joinery fixed to walls",
+          "Built-in shelving, wardrobes or joinery fixed to walls (see [removing built-in joinery](/blog/kitchen-and-joinery-removal-before-refit))",
           "Flooring laid over or in place of the original tiles (see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over))",
           "False ceiling features, wall cladding or feature walls",
           "Fixings, brackets and holes left behind by wall-mounted items"
@@ -1905,7 +2339,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If part of the villa is coming down, read our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) and [partial demolition: when part of a building stays](/blog/partial-demolition). For roofs, see [roof demolition](/services/roof-demolition), and for larger works, [partial and complete building demolition](/services/partial-and-complete-building-demolition)."
+        "text": "If part of the villa is coming down, read our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) and [partial demolition: when part of a building stays](/blog/partial-demolition). For roofs, see [roof demolition](/services/roof-demolition) and [removing part of a roof for an extension](/blog/roof-removal-for-extension-dubai), and for larger works, [partial and complete building demolition](/services/partial-and-complete-building-demolition)."
       },
       {
         "type": "h2",
@@ -2358,7 +2792,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for apartment owners and landlords planning a renovation in Dubai, especially the removal work that comes first: tiles, ceilings, kitchens, [bathrooms](/blog/bathroom-strip-out-before-renovation) or internal walls. It explains which parts of the apartment you control, who else has to approve what, and what happens if approvals are skipped. For villas, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+        "text": "This guide is for apartment owners and landlords planning a renovation in Dubai, especially the removal work that comes first: tiles, ceilings, [kitchens](/blog/kitchen-and-joinery-removal-before-refit), [bathrooms](/blog/bathroom-strip-out-before-renovation) or internal walls. It explains which parts of the apartment you control, who else has to approve what, and what happens if approvals are skipped. For villas, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
       },
       {
         "type": "h2",
@@ -2855,7 +3289,7 @@ export const posts: Post[] = [
           "Confirm which authority regulates your plot.",
           "Choose a contractor licensed for demolition work with that authority.",
           "Prepare the drawings, method statement and neighbour impact study early.",
-          "Arrange the utility NOCs, from DEWA and the telecom provider at least.",
+          "Arrange the utility NOCs, from DEWA and the telecom provider at least: see [disconnecting utilities](/blog/disconnect-utilities-before-demolition-dubai).",
           "Plan how the waste will be collected and where it will go."
         ]
       },
@@ -3520,7 +3954,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition), or [roof demolition](/services/roof-demolition) if only the roof is coming off."
+        "text": "For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition), or [roof demolition](/services/roof-demolition) if only the roof is coming off. Opening a roof for an extension? See [removing part of a roof](/blog/roof-removal-for-extension-dubai)."
       },
       {
         "type": "h2",
