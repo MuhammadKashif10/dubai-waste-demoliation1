@@ -4,6 +4,67 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-16 · I-22, I-23 and I-24 (new topics after the plan)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-22 | `/blog/midday-break-demolition-planning-dubai` | `/media/svc-building.jpg` (also I-2) |
+| I-23 | `/blog/marble-stair-and-wall-cladding-removal` | `/media/home-removal.jpg` (also I-11) |
+| I-24 | `/blog/false-ceiling-removal-exposed-ceiling` | `/media/svc-stripout.jpg` (also I-10) |
+
+### How these topics were chosen
+
+The 30-day plan was complete. The owner asked for three more articles and, offered parked topics (pool, boundary wall, mezzanine, racking), answered "focus from the services", and chose to publish the parked midday-break topic now.
+
+- **I-22:** the parked midday-break topic (`14` §4), moved forward. Facts from O-21 (MoHRE guidance and 2026 news, level B); penalties attributed to Khaleej Times; the only legal fact is the 6-month permit validity (O-5 Art. 8). Re-check the dates each May.
+- **I-23 and I-24:** new how-to questions on the two services with the fewest articles (marble and granite: 2; ceilings: 5), each passing the `06` §5 decision path (informational, no existing article on the same intent) and added to `08` and `14` first. I-23 does not target "marble stairs removal" (a service-page secondary); I-24 does not repeat E-6.
+- General guidance only: no claims about the team's methods, timings or prices.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-22 | I-23 | I-24 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` before writing | ✓ | ✓ | ✓ | New rows added |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | I-22 relies on level B (MoHRE page via search, news) and says to check each year |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 4 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 52 / 150 | 51 / 147 | 52 / 149 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-22 from I-3, I-5, I-9; I-23 from E-3, I-7, I-11; I-24 from E-6, I-6, I-17 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 87 static pages |
+| Smoke test (all 76 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-22 | I-23 | I-24 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 1 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **12** | **12** |
+
+I-22 scores 11: its sources are level B (MoHRE's page seen via search, plus news). Opening the MoHRE page directly would raise row 1 to 2.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/midday-break-demolition-planning-dubai https://dubaidemolitionwaste.com/blog/marble-stair-and-wall-cladding-removal https://dubaidemolitionwaste.com/blog/false-ceiling-removal-exposed-ceiling`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] May 2027: update I-22 with the 2027 midday break dates
+- [ ] Optional: real stair, cladding or exposed-ceiling jobs and photos
+
+### Remaining topic pool
+
+After this release, articles linked per service: strip-out 20, building demolition 16, waste 14, walls 12, tiles 9, roof 7, ceilings 6, marble 3. No further topic passes the decision path without new evidence: the next articles should come from Search Console queries (`30-DAY-SEO-CONTENT-PLAN.md` §6) or from services the owner confirms (pool, boundary wall, mezzanine, racking).
+
+---
+
 ## 2026-12-15 · I-20, I-9 and I-17 (new): plan complete
 
 | ID | URL | Image (existing file reused) |

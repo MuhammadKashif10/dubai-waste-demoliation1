@@ -33,6 +33,9 @@ _Created 2026-12-05. **Gate for all article work:** no article is briefed, writt
 | I-19 | `/blog/preparing-occupied-building-for-demolition-works` | preparing for demolition work in an occupied building | I-how | E | `interior-demolition-and-strip-out` | PUBLISHED 2026-12-14 (general guidance; owner input waived, no working hours stated) | P3 | Must not state working hours without an official or building source | O-17, O-5, O-1 | REQUIRED: the business's real protection and dust-control practice. | 2026-12-05 |
 | I-20 | `/blog/kitchen-and-joinery-removal-before-refit` | kitchen removal before renovation Dubai | I-how | B | `interior-demolition-and-strip-out` | PUBLISHED 2026-12-15 (owner confirmed the work 2026-12-15; general guidance, no claims about who disconnects services) | P3 | Do not publish if the owner does not offer this work. Must not target granite removal Dubai | — | REQUIRED: confirm kitchen/joinery dismantling is offered (light demolition and dismantling). | 2026-12-05 |
 | I-21 | `/blog/bathroom-strip-out-before-renovation` | bathroom strip-out before renovation | I-how | A | `floor-and-wall-tile-removal` | PUBLISHED 2026-12-12 (general guidance; owner input waived 2026-12-12, scope and order described generally) | P2 | bathroom tile removal (tile service secondary) | O-17, O-5 | REQUIRED: confirm scope the business does (fixtures, screed) and its order of work. | 2026-12-05 |
+| I-22 | `/blog/midday-break-demolition-planning-dubai` | midday break demolition scheduling Dubai | I-how | C | `partial-and-complete-building-demolition` | PUBLISHED 2026-12-16 (moved forward from the parked list at the owner's request) | P3 | demolition permit Dubai (I-2); working hours in buildings (parked, unsourced) | O-21 (MoHRE guidance + 2026 news), O-5 Art. 8 | None; re-check dates in May 2027 | 2026-12-16 |
+| I-23 | `/blog/marble-stair-and-wall-cladding-removal` | planning marble stair and wall cladding removal | I-how | A | `marble-and-granite-removal` | PUBLISHED 2026-12-16 (owner asked for service-focused articles; general guidance) | P3 | marble stairs removal (service secondary), planning marble and granite removal (E-3) | O-17 Arts 7, 39; O-5 Art. 16 | Optional: real stair or cladding jobs | 2026-12-16 |
+| I-24 | `/blog/false-ceiling-removal-exposed-ceiling` | removing a false ceiling for an exposed ceiling | I-how | A | `ceiling-and-false-ceiling-removal` | PUBLISHED 2026-12-16 (owner asked for service-focused articles; general guidance) | P3 | false ceiling removal Dubai (service), taking down a false ceiling during a refit (E-6) | O-19 Art. 4, O-20, O-1 | Optional: whether the team removes hangers and fixings | 2026-12-16 |
 
 ## 2. Recommended order
 
@@ -74,7 +77,7 @@ Before briefing I-8, outline both pieces. If more than about half of I-8's secti
 | Restaurant and retail strip-out | **Rejected as an article** | "restaurant strip out Dubai" is a strip-out service secondary (`08`) |
 | Which authority regulates my building | **Parked** | Authority coverage not verifiable from official pages; folded into I-2 |
 | Renovation working hours and noise rules | **Parked** | No official city-wide source found |
-| Summer midday break and demolition scheduling | **Parked until May 2027** | Verified (MoHRE, 15 Jun–15 Sep, 12:30–3:00 pm) but seasonal and low value |
+| Summer midday break and demolition scheduling | **Published as I-22 (2026-12-16)** | Moved forward from May 2027 at the owner's request; dates to be re-checked each May |
 | Renovation without a permit: fines | **Merged** into I-1, I-12, I-13 | Same intent |
 | Neighbour damage liability | **Merged** into I-2, I-16 | Local Order 3/1999 Arts 12, 16, 19 |
 | Demolition permit cost | **Merged** into I-2 | Fees change; never quoted |

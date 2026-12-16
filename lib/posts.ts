@@ -37,6 +37,415 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "false-ceiling-removal-exposed-ceiling",
+    "title": "Removing a false ceiling for an exposed ceiling look",
+    "category": "Removal",
+    "excerpt": "What to check before removing a false ceiling for an exposed, open-ceiling look: the slab, services, sprinklers and detectors, acoustics and permits.",
+    "answer": "Taking a false ceiling down for an exposed, open-ceiling look is more than removal: everything above it becomes visible and part of the design. Before it comes down, check the condition of the slab, how ducts, pipes and cables will be rerouted or tidied, and what happens to fire-safety equipment such as sprinklers and smoke detectors, which were laid out for the old ceiling. In offices and shops, a permit and building management approval may also apply.",
+    "image": "/media/svc-stripout.jpg",
+    "imageAlt": "Exposed concrete ceiling with beams, pipes and cable trays over an empty floor",
+    "publishedAt": "2026-12-16",
+    "relatedServices": [
+      "ceiling-and-false-ceiling-removal",
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for office and shop tenants, designers and homeowners who want to remove a false ceiling and leave the structure above on show. It covers what you will find, fire safety, air-conditioning and acoustics, permits and the finish. For the removal itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "What will you see when the ceiling comes down?"
+      },
+      {
+        "type": "p",
+        "text": "The underside of the concrete slab and its beams, and everything that was hidden: air-conditioning ducts, pipes, cable trays, the hangers that held the ceiling, old fixings and patches. The condition of the slab is often unknown until the ceiling is open."
+      },
+      {
+        "type": "p",
+        "text": "Before you commit to the look, lift a few tiles or open an access panel in several places, and photograph what is above. It shows how much tidying, rerouting and repair the design will need."
+      },
+      {
+        "type": "h2",
+        "text": "What happens to sprinklers and smoke detectors?"
+      },
+      {
+        "type": "p",
+        "text": "They were designed and positioned for the old ceiling. Removing the ceiling can change how sprinklers and detectors work, so the fire-safety system may need to be redesigned for an open ceiling. Bring in the building’s fire-safety contractor and building management before the ceiling comes down, and never remove or move fire-safety equipment without them."
+      },
+      {
+        "type": "p",
+        "text": "In Dubai, Civil Defence requirements apply to interior works. Even offices and shops that are exempt from Dubai Municipality’s decoration works permit must still meet them ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html), Article 4)."
+      },
+      {
+        "type": "h2",
+        "text": "Air-conditioning, lighting and acoustics"
+      },
+      {
+        "type": "p",
+        "text": "Ducts and diffusers that sat in the ceiling now hang in open space, so they may need rerouting, new diffusers or a different layout. Lights fixed into the ceiling grid need new fixings or track. And without ceiling tiles, hard surfaces reflect sound, so open ceilings can be noisy: plan acoustic treatment with your designer."
+      },
+      {
+        "type": "h2",
+        "text": "Older buildings: check before disturbing"
+      },
+      {
+        "type": "p",
+        "text": "Insulation, fire protection or coatings on the slab and services can be disturbed when a ceiling comes down. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Does an exposed-ceiling project need a permit?"
+      },
+      {
+        "type": "p",
+        "text": "It can. For offices, shops and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)), applied for by an approved contractor. In Dubai Development Authority (DDA) areas, interior works go through DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs). Our guide to the [decoration works permit](/blog/decoration-works-permit-dubai) explains who applies and which units are exempt."
+      },
+      {
+        "type": "h2",
+        "text": "Finishing the exposed ceiling"
+      },
+      {
+        "type": "p",
+        "text": "Removal leaves hangers, fixings and patches behind. Agree in advance whether the removal includes taking out the old hangers and fixings, and who cleans, repairs and paints the slab and the services afterwards. That finishing work is usually part of the fit-out, not the removal."
+      },
+      {
+        "type": "h2",
+        "text": "Exposed ceiling checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sample areas opened and photographed before deciding",
+          "Fire-safety contractor and building management involved early",
+          "Ducts, diffusers, lighting and cables replanned for an open ceiling",
+          "Acoustic treatment planned",
+          "Permit and building management approval checked",
+          "Old hangers and fixings: removed by whom; slab finishing: by whom"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the general points of a ceiling removal, see [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling). For wider work, see [interior demolition and strip-out](/services/interior-demolition-and-strip-out) and [wall and partition demolition](/services/wall-and-partition-demolition). Call or WhatsApp us with the location, the area and photos of the ceiling and what is above it."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works, Articles 1, 2 and 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "marble-stair-and-wall-cladding-removal",
+    "title": "Removing marble from stairs and walls: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before marble or granite comes off stairs and walls: treads and risers, wall cladding, what is behind the stone, safety and the waste.",
+    "answer": "Marble and granite on stairs and walls come off differently from floor slabs. Stair treads and risers are cut to fit and bonded to the stair beneath, and wall cladding is heavy and may be fixed with adhesive, mortar or mechanical anchors. Plan how the stairs stay safe or out of use, how heavy pieces are lowered without falling, what surface the new finish needs, and how the stone leaves the building.",
+    "image": "/media/home-removal.jpg",
+    "imageAlt": "Polished white marble ending at a strip of bare, scored screed",
+    "publishedAt": "2026-12-16",
+    "relatedServices": [
+      "marble-and-granite-removal",
+      "floor-and-wall-tile-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa and apartment owners, and building managers, planning to take marble or granite off stairs, landings or walls. It covers what makes these surfaces different from floors, what is usually found behind the stone, safety and the waste. For the work itself, see our [marble and granite removal service](/services/marble-and-granite-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Why are stairs and walls different from floors?"
+      },
+      {
+        "type": "p",
+        "text": "Floor slabs are lifted from a flat surface. On stairs, each tread, riser and nosing is cut to fit and bonded to the concrete stair underneath, and the pieces have to come off without damaging the stair itself. On walls, the stone hangs on a vertical surface, so every piece must be controlled as it comes away. Both take more time and care per square metre than a floor."
+      },
+      {
+        "type": "h2",
+        "text": "Stairs: what to plan"
+      },
+      {
+        "type": "h3",
+        "text": "Treads, risers and landings"
+      },
+      {
+        "type": "p",
+        "text": "List every part involved: treads, risers, nosings, landings, and any stone skirting running along the stairs. Say whether the whole flight is being stripped or only some steps, and where removal stops at the top and bottom."
+      },
+      {
+        "type": "h3",
+        "text": "Keeping the steps even"
+      },
+      {
+        "type": "p",
+        "text": "The new finish has to leave every step the same height as the others, because uneven steps are a trip hazard. That depends on how much stone and bedding comes off each step, so agree the removal depth with whoever is fitting the new finish before work starts."
+      },
+      {
+        "type": "h3",
+        "text": "Handrails and access"
+      },
+      {
+        "type": "p",
+        "text": "Balustrades and handrails are often fixed through the stone, so they may need to be taken down and refitted. A staircase under work cannot be used safely: in a villa, plan another way up and down, and in a building, agree with building management which route people will use."
+      },
+      {
+        "type": "h2",
+        "text": "Walls: interior and exterior cladding"
+      },
+      {
+        "type": "p",
+        "text": "Inside, stone is common on feature walls, lobbies and bathrooms. It may be bonded with adhesive or mortar, or hung on metal anchors, and the fixing method decides how much of the wall behind comes away with it."
+      },
+      {
+        "type": "p",
+        "text": "Outside, stone cladding means work at height and a real risk of falling pieces, so it needs scaffolding or another safe access method and a protected zone below. In a jointly owned building, facades and external walls are common parts, not part of a unit, and substantial changes to the external appearance need approval from the Master Developer, the Dubai Land Department and the competent authority ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Articles 7 and 39). For villas, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What is behind the stone?"
+      },
+      {
+        "type": "p",
+        "text": "Usually a mortar bed or adhesive, then render, blockwork or concrete. In bathrooms and wet areas there may also be waterproofing, which removal will usually damage. Plan what the wall or stair needs before the new finish goes on: making good, levelling or new waterproofing."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Working safely with heavy stone"
+      },
+      {
+        "type": "p",
+        "text": "Stone pieces are heavy and can have sharp edges. Ask how each piece will be supported and lowered, how floors and finishes below will be protected, and how people will be kept clear of the work area. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Restore instead?"
+      },
+      {
+        "type": "p",
+        "text": "If the stone is sound and only the surface is worn, restoring it may be an option: see [before marble and granite come up](/blog/before-marble-and-granite-come-up). For tiles rather than stone, see [floor and wall tile removal](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Stairs and walls checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Every surface listed: treads, risers, nosings, landings, skirting, walls",
+          "Where removal stops, and how deep it goes",
+          "Step heights agreed with the new finish installer",
+          "Handrails and balustrades: removed and refitted by whom",
+          "Safe access for exterior cladding, and approvals for any facade change",
+          "Route for heavy pieces out of the building, and waste collection"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Removed stone is heavy construction waste: see our [construction waste collection service](/services/construction-waste-collection-transportation-disposal). Call or WhatsApp us with the location, the surfaces involved and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 7 and 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "midday-break-demolition-planning-dubai",
+    "title": "Planning demolition work around the UAE midday break",
+    "category": "Planning",
+    "excerpt": "How the UAE summer midday break affects demolition and removal work in Dubai: the 2026 dates and hours, which work it covers, exemptions and planning.",
+    "answer": "Every summer the UAE stops work outdoors in direct sunlight during the hottest part of the day. In 2026, the Ministry of Human Resources and Emiratisation (MoHRE) set the midday break from 15 June to 15 September, 12:30 to 3:00 pm. For demolition, it mainly affects outdoor and roof work, so plan that for the morning and late afternoon, provide shaded rest areas and build the lost hours into the programme. Check the dates MoHRE announces each year.",
+    "image": "/media/svc-building.jpg",
+    "imageAlt": "Concrete building frame standing on an open plot under a hazy sky, with the Dubai skyline behind",
+    "publishedAt": "2026-12-16",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "roof-demolition",
+      "interior-demolition-and-strip-out"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners, project managers and facility managers planning demolition or removal work in Dubai during the summer months. It explains the midday break, which work it affects, and how to plan a programme around it. For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "What is the UAE midday break?"
+      },
+      {
+        "type": "p",
+        "text": "A summer rule that stops work outdoors in direct sunlight during the hottest hours of the day, to protect workers from heat stress. It is set each year by the Ministry of Human Resources and Emiratisation; see its [midday break guidance](https://mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break)."
+      },
+      {
+        "type": "p",
+        "text": "For 2026, [Gulf News reported](https://gulfnews.com/uae/government/midday-outdoor-work-ban-returns-across-uae-for-22nd-year-1.500567381) that the break applied from 15 June to 15 September, from 12:30 to 3:00 pm every day, the 22nd year the policy has run. The dates and hours are announced each year, so check the current year’s announcement before you plan."
+      },
+      {
+        "type": "h2",
+        "text": "Which demolition work does it affect?"
+      },
+      {
+        "type": "p",
+        "text": "Work carried out outdoors in direct sunlight. On a demolition or removal job, that typically includes:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Demolishing a building or part of one in the open",
+          "Roof work, including roof openings and roof removal",
+          "Setting up hoarding and site fencing",
+          "Loading waste into vehicles in the open"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Interior work, such as a strip-out inside a building, is not in direct sunlight, but heat can still be a serious risk in a building whose air-conditioning is off. Ask your contractor how they protect workers indoors too."
+      },
+      {
+        "type": "h2",
+        "text": "Are there exemptions?"
+      },
+      {
+        "type": "p",
+        "text": "Only limited ones. MoHRE describes exemptions for work that cannot be interrupted for technical, operational or public-safety reasons, such as urgent repairs to essential services like water, electricity and roads. Companies carrying out exempt work remain responsible for workers’ health and safety, including providing shaded rest areas."
+      },
+      {
+        "type": "p",
+        "text": "Do not assume a demolition job is exempt. Plan as if the break applies, and ask your contractor how they will comply."
+      },
+      {
+        "type": "h2",
+        "text": "What happens if the break is ignored?"
+      },
+      {
+        "type": "p",
+        "text": "The employer is responsible. [Khaleej Times has reported](https://www.khaleejtimes.com/uae/midday-break-violators-dh50000-fine-suspension-legal-action) fines that can reach AED 50,000 for violations, along with possible suspension of the company’s file and legal action. Check the current penalties with MoHRE."
+      },
+      {
+        "type": "h2",
+        "text": "How does it change a summer programme?"
+      },
+      {
+        "type": "p",
+        "text": "It reduces the outdoor working day for three months. On a demolition, that usually means:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Scheduling heavy outdoor work, such as structural demolition and roof work, for the morning and late afternoon",
+          "Moving interior or shaded tasks into the midday window where possible",
+          "Planning waste collections outside the break hours",
+          "Allowing extra days in the programme for the hours lost"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Permits run on a clock too. Under [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), a construction works permit is valid for six months and can be renewed (Article 8). If a summer programme stretches, check the validity on your own permit so it does not lapse mid-job."
+      },
+      {
+        "type": "h2",
+        "text": "Midday break planning checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Check the current year’s midday break dates and hours",
+          "List which parts of the job are outdoors in direct sunlight",
+          "Schedule those parts outside the break hours",
+          "Agree shaded rest areas and heat-stress measures with the contractor",
+          "Add the lost hours to the programme and check permit validity"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the steps of a villa job, see [how villa demolition works, step by step](/blog/villa-demolition-process-dubai); for roofs, see [removing part of a roof for an extension](/blog/roof-removal-for-extension-dubai). Planning summer work? Call or WhatsApp us with the location, the scope and your dates."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Ministry of Human Resources and Emiratisation, The midday break (guidance)",
+            "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Gulf News, Midday outdoor work ban returns across UAE for 22nd year (2026)",
+            "url": "https://gulfnews.com/uae/government/midday-outdoor-work-ban-returns-across-uae-for-22nd-year-1.500567381",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Khaleej Times, midday break violations and penalties (news context)",
+            "url": "https://www.khaleejtimes.com/uae/midday-break-violators-dh50000-fine-suspension-legal-action",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 8 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "disconnect-utilities-before-demolition-dubai",
     "title": "Disconnecting utilities before demolition in Dubai",
     "category": "Demolition",
@@ -139,7 +548,7 @@ export const posts: Post[] = [
           "Telecom: provider NOC and disconnection",
           "Gas: supplier disconnection and written confirmation",
           "Roof and plant equipment disconnected and moved",
-          "Fire alarm and sprinklers in the work area agreed with building management",
+          "Fire alarm and sprinklers in the work area agreed with building management (see [exposed ceilings](/blog/false-ceiling-removal-exposed-ceiling))",
           "Every service confirmed safe in writing before work starts"
         ]
       },
@@ -255,7 +664,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "At a minimum, ask how the roof edges and the opening will be protected, how debris will be brought down without dropping it, and how people below will be kept clear. These belong in the [method statement](/blog/demolition-method-statement-dubai)."
+        "text": "At a minimum, ask how the roof edges and the opening will be protected, how debris will be brought down without dropping it, and how people below will be kept clear. These belong in the [method statement](/blog/demolition-method-statement-dubai). In summer, roof work must also fit around the [UAE midday break](/blog/midday-break-demolition-planning-dubai)."
       },
       {
         "type": "h2",
@@ -563,7 +972,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A tight deadline, such as a lease end or a fit-out start, can mean a larger team or more shifts. Work that must fit around an occupied building, or be done in stages, takes longer. Giving contractors your dates early lets them plan the most efficient programme."
+        "text": "A tight deadline, such as a lease end or a fit-out start, can mean a larger team or more shifts. Work that must fit around an occupied building, around the summer [midday break](/blog/midday-break-demolition-planning-dubai), or be done in stages, takes longer. Giving contractors your dates early lets them plan the most efficient programme."
       },
       {
         "type": "h2",
@@ -1139,7 +1548,7 @@ export const posts: Post[] = [
         "type": "ul",
         "items": [
           "Shell and core: the building structure, facade, cores and shared services, with the office space itself unfinished. Handing back to shell and core usually means removing the whole fit-out.",
-          "Cat A: a basic, ready-to-fit-out space, typically with ceilings, lighting, air-conditioning distribution and fire services in place. Handing back to Cat A usually means removing the tenant’s own fit-out and leaving the base installation working.",
+          "Cat A: a basic, ready-to-fit-out space, typically with ceilings (some tenants [remove them for an exposed look](/blog/false-ceiling-removal-exposed-ceiling)), lighting, air-conditioning distribution and fire services in place. Handing back to Cat A usually means removing the tenant’s own fit-out and leaving the base installation working.",
           "Cat B: the tenant’s own fit-out, such as partitions, meeting rooms, kitchens, special lighting, joinery and branding. This is what usually comes out."
         ]
       },
@@ -1494,7 +1903,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "It depends on the size and structure of the villa, access to the plot, the amount of waste and how long approvals take. DDA estimates 5 working days for its demolition permit (checked December 2026), but NOCs, community approvals and utility disconnections can take longer. Ask each contractor for a programme with the main steps and their expected duration as part of the quote."
+        "text": "It depends on the size and structure of the villa, access to the plot, the amount of waste and how long approvals take. DDA estimates 5 working days for its demolition permit (checked December 2026), but NOCs, community approvals and utility disconnections can take longer. Ask each contractor for a programme with the main steps and their expected duration as part of the quote, allowing for the [summer midday break](/blog/midday-break-demolition-planning-dubai) if work runs between June and September."
       },
       {
         "type": "h2",
@@ -1708,7 +2117,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Marble and granite raise their own questions, such as whether to restore the stone instead of replacing it. See [before marble and granite come up](/blog/before-marble-and-granite-come-up) and our [marble and granite removal service](/services/marble-and-granite-removal)."
+        "text": "Marble and granite raise their own questions, such as whether to restore the stone instead of replacing it. See [before marble and granite come up](/blog/before-marble-and-granite-come-up), [marble on stairs and walls](/blog/marble-stair-and-wall-cladding-removal) and our [marble and granite removal service](/services/marble-and-granite-removal)."
       },
       {
         "type": "h2",
@@ -2005,7 +2414,7 @@ export const posts: Post[] = [
           "Partitions added to create an extra room or divide a space",
           "Built-in shelving, wardrobes or joinery fixed to walls (see [removing built-in joinery](/blog/kitchen-and-joinery-removal-before-refit))",
           "Flooring laid over or in place of the original tiles (see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over))",
-          "False ceiling features, wall cladding or feature walls",
+          "False ceiling features, [wall cladding](/blog/marble-stair-and-wall-cladding-removal) or feature walls",
           "Fixings, brackets and holes left behind by wall-mounted items"
         ]
       },
@@ -3712,7 +4121,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Stone on walls, stairs, skirting, window sills and thresholds is handled differently from floor slabs. List every surface involved, because each one changes the time and the amount of waste."
+        "text": "Stone on walls, stairs, skirting, window sills and thresholds is [handled differently from floor slabs](/blog/marble-stair-and-wall-cladding-removal). List every surface involved, because each one changes the time and the amount of waste."
       },
       {
         "type": "h2",
@@ -4142,7 +4551,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If partitions, floors or other finishes are also being removed, describe the whole job so it can be planned together. See [interior demolition and strip-out](/services/interior-demolition-and-strip-out) and [wall and partition demolition](/services/wall-and-partition-demolition)."
+        "text": "If partitions, floors or other finishes are also being removed, describe the whole job so it can be planned together. If the ceiling is not being replaced, see [removing a false ceiling for an exposed ceiling](/blog/false-ceiling-removal-exposed-ceiling). See [interior demolition and strip-out](/services/interior-demolition-and-strip-out) and [wall and partition demolition](/services/wall-and-partition-demolition)."
       },
       {
         "type": "h2",
