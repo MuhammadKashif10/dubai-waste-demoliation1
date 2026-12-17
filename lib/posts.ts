@@ -37,6 +37,391 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "balcony-terrace-tile-removal",
+    "title": "Removing balcony and terrace tiles: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before balcony or terrace tiles come up: waterproofing, drains and falls, door thresholds, building approval and working safely at height.",
+    "answer": "Balcony and terrace tiles usually sit over a waterproofing layer and a screed laid to fall towards a drain, so removing them is not just a tiling job. Plan how the waterproofing will be protected or replaced, how the falls to the drain will be kept, how water will be kept out of the rooms and the unit below during the work, and how debris will be taken out without anything falling from height. In an apartment building, ask building management first.",
+    "image": "/media/svc-granite.jpg",
+    "imageAlt": "Dark stone tiles ending at an exposed strip of bare screed",
+    "publishedAt": "2026-12-17",
+    "relatedServices": [
+      "floor-and-wall-tile-removal",
+      "marble-and-granite-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for apartment and villa owners replacing tiles on a balcony, terrace or roof terrace. It explains what makes outdoor tiled areas different, what to agree with building management, and how to keep the work safe. For the removal itself, see our [floor and wall tile removal service](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Why are balcony tiles different from indoor tiles?"
+      },
+      {
+        "type": "p",
+        "text": "Because they keep water out. A balcony or terrace usually has a waterproofing layer under the tiles and a screed laid to slope towards a drain, so rain and washing water run away from the building. Disturbing those layers can send water into the rooms behind or the unit below."
+      },
+      {
+        "type": "p",
+        "text": "Outdoor tiles also face heat and direct sun, and the work happens at height. Our guide [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) covers the general decision; this one covers what is specific to outdoor areas."
+      },
+      {
+        "type": "h2",
+        "text": "Is the balcony yours to change?"
+      },
+      {
+        "type": "p",
+        "text": "In an apartment building, ask building management before planning anything. Under [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), facades and external parts of the building are common parts (Article 7), and substantial changes to the external appearance need approval from the Master Developer, the Dubai Land Department and the competent authority (Article 39). Whether your balcony finish counts as part of your unit or affects the facade depends on the building’s rules, so get the answer in writing."
+      },
+      {
+        "type": "p",
+        "text": "Building management may also set rules on working hours, debris removal and protecting the facade. In a villa community, the master developer may have rules for terraces visible from outside. Tenants need the landlord’s permission first."
+      },
+      {
+        "type": "h2",
+        "text": "What happens to the waterproofing?"
+      },
+      {
+        "type": "p",
+        "text": "Removing tiles usually damages the waterproofing below, especially if the tiles are well bonded or the screed comes up too. Plan for the waterproofing to be repaired or renewed, and tested, before the new tiles go down. Agree who does it and when, so the area is not left exposed to rain or washing water."
+      },
+      {
+        "type": "h2",
+        "text": "Drains, falls and door thresholds"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Protect the drain from debris during removal, so it does not block",
+          "Keep the slope towards the drain: if the screed comes up, it must be relaid to fall correctly",
+          "Check the height at the door: the new finish must stay below the door sill so water cannot run inside",
+          "Note any lights, sockets or fixings in the floor or walls"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Working safely at height"
+      },
+      {
+        "type": "p",
+        "text": "Nothing must fall from a balcony or terrace. Keep tools and debris away from the edge, bag broken tiles straight away, carry debris out through the building rather than over the edge, and protect people and property below. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "p",
+        "text": "Outdoor work in direct sunlight in summer also falls under the [UAE midday break](/blog/midday-break-demolition-planning-dubai), so plan the dates accordingly."
+      },
+      {
+        "type": "h2",
+        "text": "Balcony and terrace checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Building management or landlord approval, in writing",
+          "Waterproofing repair or renewal planned, and tested before retiling",
+          "Drain protected; falls kept or relaid",
+          "New finish height checked against the door sill",
+          "Edge kept clear; debris carried out through the building",
+          "Summer work planned around the midday break"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For bathrooms, see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation); for stone, see [marble and granite removal](/services/marble-and-granite-removal). Broken tiles and screed are construction waste: see our [waste collection service](/services/construction-waste-collection-transportation-disposal). Call or WhatsApp us with the location, the area and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 7 and 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "water-damaged-false-ceiling-removal",
+    "title": "Removing a water-damaged false ceiling: what to check",
+    "category": "Removal",
+    "excerpt": "What to do before a water-damaged false ceiling is removed: safety, finding the leak, how much must come out, drying, mould and the building’s role.",
+    "answer": "Before a water-damaged false ceiling comes down, find and stop the leak, keep people away and have an electrician check the lights and cables: wet gypsum board is heavy and can sag or fall without warning. Then remove the damaged area and enough of the surrounding ceiling to see how far the water spread, let the void dry, and deal with any mould before a new ceiling goes up. In apartments, tell building management, because the leak may come from another unit or a shared pipe.",
+    "image": "/media/blog-ceiling.jpg",
+    "imageAlt": "Exposed concrete ceiling slab with part of a suspended ceiling grid still in place",
+    "publishedAt": "2026-12-17",
+    "relatedServices": [
+      "ceiling-and-false-ceiling-removal",
+      "interior-demolition-and-strip-out",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, tenants and facility managers dealing with a stained, sagging or dripping false ceiling. It covers safety, finding the leak, how much of the ceiling has to come out, drying and mould, and who needs to know. For the removal itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Is a sagging wet ceiling dangerous?"
+      },
+      {
+        "type": "p",
+        "text": "It can be. Gypsum board that has soaked up water becomes heavy and weak, and a sagging section can drop suddenly. Water can also reach light fittings, cables and sockets in the ceiling."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Keep people and belongings out from under the affected area",
+          "Do not push or puncture a bulging section yourself",
+          "Have an electrician isolate and check the circuits in the area",
+          "Catch dripping water and protect the floor below"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Find the leak before the ceiling is replaced"
+      },
+      {
+        "type": "p",
+        "text": "Replacing a ceiling before the leak is fixed only means doing it twice. Common sources are air-conditioning condensate drains and units, water and waste pipes, a bathroom or kitchen above, and in top-floor or villa ceilings, the roof."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment or office building, tell building management straight away. The leak may come from the unit above or from a pipe that serves several units, and those shared pipes are common parts of the building ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 7). Building management can arrange access and the right repairs."
+      },
+      {
+        "type": "h2",
+        "text": "How much of the ceiling has to come out?"
+      },
+      {
+        "type": "p",
+        "text": "At least every board or tile that is wet, stained through, sagging or soft, and usually a margin around it. Water spreads across the top of a ceiling further than the stain below shows, so opening the area is the only way to see the full extent. Grid tiles can often be swapped individually; a gypsum ceiling usually needs a section cut out back to sound, dry board."
+      },
+      {
+        "type": "p",
+        "text": "Check the insulation, cables and fittings above as well: wet insulation holds water, and anything electrical that got wet should be checked before it is used again."
+      },
+      {
+        "type": "h2",
+        "text": "Drying and mould"
+      },
+      {
+        "type": "p",
+        "text": "Let the void and the slab dry fully before a new ceiling closes it up. If there is mould, it needs to be cleaned or removed properly, with the workers protected and the debris bagged, rather than covered over. A large or recurring mould problem is a job for a specialist."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Records for the building or insurer"
+      },
+      {
+        "type": "p",
+        "text": "Photograph the damage, the leak source and the area before anything is removed, and keep a note of dates. If building management, a landlord, a neighbour or an insurer is involved in the cost, these records help. Tenants should report the damage to the landlord in writing."
+      },
+      {
+        "type": "h2",
+        "text": "Water-damaged ceiling checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Area made safe and the electrics checked",
+          "Leak found and fixed, with building management involved where needed",
+          "Damage photographed before removal",
+          "All wet and damaged boards removed, with a margin",
+          "Void, slab and insulation dried; mould dealt with",
+          "New ceiling only after everything is dry"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Wet boards are heavy waste: see our [construction waste collection service](/services/construction-waste-collection-transportation-disposal). For a planned ceiling replacement, see [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling). Call or WhatsApp us with the location, the size of the damaged area and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "evict-tenants-for-demolition-dubai",
+    "title": "Ending tenancies before demolishing a building in Dubai",
+    "category": "Planning",
+    "excerpt": "What Dubai’s tenancy law says when a landlord wants tenants to leave so a building can be demolished: the grounds, the 12-month notice and planning.",
+    "answer": "In Dubai, a landlord who wants to demolish a building to rebuild it can ask tenants to leave when their leases end, but only on the grounds and with the notice the tenancy law sets. Law No. 26 of 2007, as amended by Law No. 33 of 2008, allows eviction at the end of a lease for demolition and reconstruction, with at least 12 months’ notice served through a notary public or by registered mail. Take legal advice before serving notice, and plan the demolition around the notice period.",
+    "image": "/media/blog-partial.jpg",
+    "imageAlt": "Concrete building with one wing removed beside an open, level plot",
+    "publishedAt": "2026-12-17",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "construction-waste-collection-transportation-disposal",
+      "interior-demolition-and-strip-out"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for landlords and owners of tenanted villas and buildings in Dubai who are planning to demolish and rebuild. It summarises what the tenancy law says about ending leases for demolition and how that fits into a demolition programme. It is not legal advice: the rules are detailed, so have a lawyer check your notices and timing."
+      },
+      {
+        "type": "p",
+        "text": "For tenants moving out of a home, see [moving out of a rental in Dubai](/blog/restore-rented-apartment-original-condition-dubai) instead. For the demolition itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Can a landlord evict tenants to demolish a building?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, but only at the end of the lease and only on the grounds the law allows. [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Dubai’s landlord and tenant law, was amended by [Law No. (33) of 2008](https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20%2833%29%20of%202008%20Amending%20Law%20No.%20%2826%29%20of%202007.html), which rewrote the article on eviction (Article 25). The amended article lists grounds on which a landlord may seek eviction when a lease expires, including demolishing the property to rebuild it, and also major restoration that cannot be carried out with the tenant in place."
+      },
+      {
+        "type": "p",
+        "text": "A wish to demolish is not, on its own, a reason to end a lease early. Read the exact conditions in the official text, or have a lawyer confirm them, before you rely on this ground."
+      },
+      {
+        "type": "h2",
+        "text": "How much notice must tenants get?"
+      },
+      {
+        "type": "p",
+        "text": "At least 12 months before the eviction date, according to the amended Article 25 as summarised by law firms and property publications. The notice must be served through a notary public or by registered mail. A notice given another way, or too late, may not be valid."
+      },
+      {
+        "type": "p",
+        "text": "Because each lease has its own end date, a building with several tenants usually needs several notices, timed so that the last unit is empty when demolition is due to start."
+      },
+      {
+        "type": "h2",
+        "text": "What should the landlord have in place first?"
+      },
+      {
+        "type": "p",
+        "text": "A clear plan for the demolition and rebuild. In practice, that means knowing which authority regulates the plot, what the new building can be, and what permits are needed. The demolition itself needs a permit: see the [demolition permit in Dubai](/blog/demolition-permit-dubai). Keep records of the plans and approvals, because a tenant may challenge the eviction."
+      },
+      {
+        "type": "h2",
+        "text": "Do tenants have the right to come back?"
+      },
+      {
+        "type": "p",
+        "text": "Legal commentators note that tenants evicted for demolition and rebuilding are given priority to return to the new building. Separately, where a building is demolished under Dubai’s 2026 building safety law, [Law No. (3) of 2026](https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Law%20No.%20%283%29%20of%202026%20Concerning%20the%20Quality%20and%20Safety%20of%20Buildings.html) applies the tenancy law’s eviction rules and gives tenants priority to return (Article 15). See our guide to the [building quality and safety certificate](/blog/building-quality-safety-certificate-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What if a tenant disputes the eviction?"
+      },
+      {
+        "type": "p",
+        "text": "Rental disputes in Dubai are decided through the Dubai Land Department’s rental dispute process, not by the landlord alone. A landlord should never cut services, change locks or start work on an occupied unit to force a tenant out. Take legal advice early if a tenant does not accept the notice."
+      },
+      {
+        "type": "h2",
+        "text": "Planning the demolition around the notice period"
+      },
+      {
+        "type": "p",
+        "text": "The 12-month notice usually sets the earliest start date, so use the time to prepare:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Confirm the authority, the new building and the permits needed",
+          "Appoint the consultant and plan the [method statement](/blog/demolition-method-statement-dubai)",
+          "Plan [disconnecting the utilities](/blog/disconnect-utilities-before-demolition-dubai) once the building is empty",
+          "Secure empty units as they are handed back",
+          "Get demolition quotes for a realistic start date"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the whole sequence, see [how villa demolition works, step by step](/blog/villa-demolition-process-dubai). If you rent out a villa and are still deciding, see [demolish or renovate your villa?](/blog/demolish-or-renovate-villa-dubai)"
+      },
+      {
+        "type": "h2",
+        "text": "Landlord checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Legal advice on the eviction ground and the notices",
+          "12 months’ notice for each lease, served by notary public or registered mail",
+          "Plans and approvals for the demolition and rebuild on file",
+          "Demolition permit, method statement and utility disconnections planned",
+          "No pressure tactics: disputes go through the proper process"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the building is empty and approvals are in place, call or WhatsApp us with the location, the type of building and your planned start date."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (33) of 2008 Amending Law No. (26) of 2007, Article 25 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20%2833%29%20of%202008%20Amending%20Law%20No.%20%2826%29%20of%202007.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (3) of 2026 Concerning the Quality and Safety of Buildings in Dubai, Article 15 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Law%20No.%20%283%29%20of%202026%20Concerning%20the%20Quality%20and%20Safety%20of%20Buildings.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "false-ceiling-removal-exposed-ceiling",
     "title": "Removing a false ceiling for an exposed ceiling look",
     "category": "Removal",
@@ -61,7 +446,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The underside of the concrete slab and its beams, and everything that was hidden: air-conditioning ducts, pipes, cable trays, the hangers that held the ceiling, old fixings and patches. The condition of the slab is often unknown until the ceiling is open."
+        "text": "The underside of the concrete slab and its beams, and everything that was hidden: air-conditioning ducts, pipes, cable trays, the hangers that held the ceiling, old fixings and patches. The condition of the slab is often unknown until the ceiling is open, and old leaks may show up: see [water-damaged false ceilings](/blog/water-damaged-false-ceiling-removal)."
       },
       {
         "type": "p",
@@ -344,7 +729,8 @@ export const posts: Post[] = [
           "Demolishing a building or part of one in the open",
           "Roof work, including roof openings and roof removal",
           "Setting up hoarding and site fencing",
-          "Loading waste into vehicles in the open"
+          "Loading waste into vehicles in the open",
+          "Outdoor finishes, such as [balcony and terrace tile removal](/blog/balcony-terrace-tile-removal)"
         ]
       },
       {
@@ -1103,7 +1489,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Both routes usually mean moving out. A renovation keeps the structure, so there is less to take down and rebuild, but hidden problems found once finishes come off can extend it. A rebuild adds demolition, a new permit and construction from the ground up, but starts from a clean plot. Ask for a programme for each route, with the approval stages included, before you compare them."
+        "text": "Both routes usually mean moving out, and if the villa is let, tenants’ leases have to be [ended properly first](/blog/evict-tenants-for-demolition-dubai). A renovation keeps the structure, so there is less to take down and rebuild, but hidden problems found once finishes come off can extend it. A rebuild adds demolition, a new permit and construction from the ground up, but starts from a clean plot. Ask for a programme for each route, with the approval stages included, before you compare them."
       },
       {
         "type": "h2",
@@ -1385,7 +1771,7 @@ export const posts: Post[] = [
           "Shower screens and enclosures",
           "Wall and floor tiles, and often their adhesive (for marble or granite, see [before marble and granite come up](/blog/before-marble-and-granite-come-up))",
           "Sometimes the floor screed, when levels or drainage are changing",
-          "Sometimes the false ceiling, to reach pipes, extract fans or lighting above"
+          "Sometimes the false ceiling, to reach pipes, extract fans or lighting above (for leaks, see [water-damaged false ceilings](/blog/water-damaged-false-ceiling-removal))"
         ]
       },
       {
@@ -1414,7 +1800,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Agree with your renovation contractor who does the new waterproofing and when, so the room is not left exposed. If you are keeping the floor tiles, the existing waterproofing stays in place and is not seen."
+        "text": "Agree with your renovation contractor who does the new waterproofing and when, so the room is not left exposed. Balconies raise the same issue: see [balcony and terrace tile removal](/blog/balcony-terrace-tile-removal). If you are keeping the floor tiles, the existing waterproofing stays in place and is not seen."
       },
       {
         "type": "h2",
@@ -1728,7 +2114,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If a building is to be demolished, tenants’ eviction follows the rules of [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Dubai’s landlord and tenant law, and tenants are given priority to return to the new building (Article 15). Landlords should take advice on the notice and procedure the tenancy law requires before telling tenants a building is coming down."
+        "text": "If a building is to be demolished, tenants’ eviction follows the rules of [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Dubai’s landlord and tenant law, and tenants are given priority to return to the new building (Article 15). Landlords should take advice on the notice and procedure the tenancy law requires before telling tenants a building is coming down: see [ending tenancies before demolishing a building](/blog/evict-tenants-for-demolition-dubai)."
       },
       {
         "type": "h2",
@@ -1819,7 +2205,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Decide exactly what is coming down. Is it the whole villa, or only part of it, such as an extension, an annex or the roof? List anything that must stay, such as boundary walls, trees or a neighbour’s shared wall. If part of the villa stays, see [partial demolition: when part of a building stays](/blog/partial-demolition)."
+        "text": "Decide exactly what is coming down. Is it the whole villa, or only part of it, such as an extension, an annex or the roof? List anything that must stay, such as boundary walls, trees or a neighbour’s shared wall. If the villa is let, see [ending tenancies before demolition](/blog/evict-tenants-for-demolition-dubai); if part of it stays, see [partial demolition: when part of a building stays](/blog/partial-demolition)."
       },
       {
         "type": "p",
@@ -2095,7 +2481,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Tell building management about bathroom work in an apartment, because a leak can affect the unit below. For the full order of work, see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation)."
+        "text": "Tell building management about bathroom work in an apartment, because a leak can affect the unit below. The same applies to [balconies and terraces](/blog/balcony-terrace-tile-removal). For the full order of work, see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation)."
       },
       {
         "type": "h2",
@@ -4511,7 +4897,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Mention anything you know about what sits above or in the ceiling: lighting, air-conditioning ducts and diffusers, cabling, and fire-safety equipment such as sprinklers and smoke detectors. Say whether any of it should stay in place."
+        "text": "If the ceiling is coming down because of a leak, see [removing a water-damaged false ceiling](/blog/water-damaged-false-ceiling-removal) first. Otherwise, mention anything you know about what sits above or in the ceiling: lighting, air-conditioning ducts and diffusers, cabling, and fire-safety equipment such as sprinklers and smoke detectors. Say whether any of it should stay in place."
       },
       {
         "type": "h3",

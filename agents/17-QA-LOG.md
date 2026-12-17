@@ -4,6 +4,63 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-17 · I-25, I-26 and I-27 (new service-focused topics)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-25 | `/blog/evict-tenants-for-demolition-dubai` | `/media/blog-partial.jpg` (also E-5) |
+| I-26 | `/blog/water-damaged-false-ceiling-removal` | `/media/blog-ceiling.jpg` (also E-6) |
+| I-27 | `/blog/balcony-terrace-tile-removal` | `/media/svc-granite.jpg` (also I-7) |
+
+### How these topics were chosen
+
+The owner asked for three more, continuing "focus from the services". Each is a distinct informational question tied to an existing service, checked against `08` (no matching primary or secondary) and passing the `06` §5 decision path; rows were added to `08` and `14` before writing.
+
+- **I-25 (building demolition):** for landlords; I-11 is for tenants moving out and I-15 only mentions tenants. Based on O-25 (Law 33/2008, level B) via secondary summaries; the article states the 12-month notice and the ground cautiously and recommends legal advice.
+- **I-26 (ceilings):** reactive leak scenario, distinct from a planned refit (E-6) and a design choice (I-24).
+- **I-27 (tiles):** outdoor waterproofing, drains, thresholds and height; distinct from I-7 (indoor decision) and I-21 (bathrooms).
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-25 | I-26 | I-27 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | I-25 relies on level B for the Art. 25 detail |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 3 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | One I-3 paragraph merged after its new link |
+| Title ≤ 60; description 120–160 | 55 / 148 | 53 / 148 | 48 / 151 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-25 from I-3, I-15, I-18; I-26 from E-6, I-21, I-24; I-27 from I-7, I-21, I-22 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 90 static pages |
+| Smoke test (all 79 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-25 | I-26 | I-27 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 1 | 1 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **11** | **12** |
+
+I-25 and I-26 score 11, below the pass mark: I-25's key rule comes from secondary summaries of an official text not opened directly; I-26 is largely practical know-how with one legal point. Published at the owner's request. Reading O-25 directly (I-25) and adding real leak-job experience (I-26) would bring each to 12 or more.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/evict-tenants-for-demolition-dubai https://dubaidemolitionwaste.com/blog/water-damaged-false-ceiling-removal https://dubaidemolitionwaste.com/blog/balcony-terrace-tile-removal`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Read Law 33/2008 (O-25) directly and confirm the Art. 25 wording used in I-25
+- [ ] Re-check I-25 by 2027-03-17 (3-month cycle for regulatory articles)
+
+---
+
 ## 2026-12-16 · I-22, I-23 and I-24 (new topics after the plan)
 
 | ID | URL | Image (existing file reused) |
