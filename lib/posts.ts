@@ -37,6 +37,468 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "remove-unauthorised-extension-dubai",
+    "title": "Removing an unauthorised extension in Dubai: what to plan",
+    "category": "Demolition",
+    "excerpt": "What to check before an unapproved villa extension, annex or rooftop room comes down in Dubai: its status, permits, structure, services and making good.",
+    "answer": "Removing an extension that was built without approval is itself demolition work, so it normally needs the right permit and, in many communities, the master developer’s agreement before it starts. First confirm the extension’s status against the approved drawings, then have an engineer check how it connects to the main building, isolate any services running into it, and plan how the exposed walls, roof and openings will be made good. Getting the approvals first avoids adding a second problem to the first.",
+    "image": "/media/blog-partial.jpg",
+    "imageAlt": "Concrete building with one wing removed beside an open, level plot",
+    "publishedAt": "2026-12-18",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "wall-and-partition-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa owners with an extension, annex, rooftop room or enclosed area that was built without the required approval, whether they built it, bought the property with it or have been asked to remove it. It explains what to check and plan before it comes down. For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Is the extension actually unauthorised?"
+      },
+      {
+        "type": "p",
+        "text": "Check before planning anything. Compare what stands on the plot with the approved drawings and the completion certificate, and ask the authority that regulates your plot, or your master developer, what is on record. Sometimes part of a structure was approved and part was not, and only the unapproved part has to go."
+      },
+      {
+        "type": "p",
+        "text": "If you have received a notice from an authority or your community, read exactly what it asks for and by when, and keep copies of all correspondence. A consultant can help you read it against the drawings."
+      },
+      {
+        "type": "h2",
+        "text": "Does removing it need a permit?"
+      },
+      {
+        "type": "p",
+        "text": "Usually, yes. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) defines construction works to include demolition, and construction works need a permit (Articles 3 and 4). Taking an extension down is not exempt just because it should not have been built."
+      },
+      {
+        "type": "p",
+        "text": "In Dubai Development Authority (DDA) areas, the [demolition permit](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit) is requested by the contractor and lists documents such as a method statement, a hoarding layout and site photographs. Dubai Municipality (DM) also lists a permit for demolition works covering full or partial demolition. Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) explains the process, and [partial demolition: when part of a building stays](/blog/partial-demolition) covers what changes when the main building is kept."
+      },
+      {
+        "type": "h2",
+        "text": "Does the community need to agree?"
+      },
+      {
+        "type": "p",
+        "text": "Often, yes. In master communities, the master developer or community management may run its own approval process, and an extension that changed the outside of the villa may have broken community rules as well as planning rules."
+      },
+      {
+        "type": "p",
+        "text": "Where [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html) applies, substantial alterations to a building’s structure or external appearance need the approval of the Master Developer, the Dubai Land Department and the competent authority. An owner who makes them without approval can be required to put things right at their own expense (Article 39). Ask your community what it needs before the extension comes down, not after."
+      },
+      {
+        "type": "h2",
+        "text": "How is the extension connected to the main building?"
+      },
+      {
+        "type": "p",
+        "text": "This is the main technical question. An extension may share a wall with the villa, sit on its foundations, be tied into its roof slab, or have replaced an original external wall when it was built. Taking it away carelessly can leave part of the main building unsupported or open to the weather."
+      },
+      {
+        "type": "p",
+        "text": "Have a structural engineer review the connection before the work is planned, especially where an original wall or opening was changed. Our guide [is that wall load-bearing?](/blog/load-bearing-wall-dubai) explains why structure is checked first."
+      },
+      {
+        "type": "h2",
+        "text": "Services running into the extension"
+      },
+      {
+        "type": "p",
+        "text": "Extensions often take electricity, water, drainage or air conditioning from the main villa, and not always to standard. These need to be traced, isolated and capped safely by the right people before demolition starts. Our guide to [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai) covers the wider picture."
+      },
+      {
+        "type": "h2",
+        "text": "What has to be made good afterwards?"
+      },
+      {
+        "type": "p",
+        "text": "Plan this before demolition, not after. Removing an extension usually leaves something exposed that has to be finished properly:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A former internal wall that is now external and needs weatherproofing and a finish",
+          "A door or wide opening that has to be closed or returned to the approved design",
+          "Roof edges or slabs where the extension joined, which may need waterproofing",
+          "Foundations, ground slabs and floor finishes left on the plot",
+          "Landscaping, drainage and boundary areas disturbed by the work"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If the aim is to return the villa to its approved drawings, agree with your consultant what the authority or community will expect to see when the work is finished."
+      },
+      {
+        "type": "h2",
+        "text": "Working safely next to the main villa"
+      },
+      {
+        "type": "p",
+        "text": "Demolishing a structure attached to a villa that stays, and may be lived in, needs a planned sequence, protection for the part that stays, and control of dust and falling debris. A [demolition method statement](/blog/demolition-method-statement-dubai) sets this out, and it is one of the documents listed for a DDA demolition permit. Local Order No. (3) of 1999 deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Unauthorised extension checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Status confirmed against the approved drawings and the authority’s records",
+          "Any notice read carefully, with deadlines noted",
+          "Demolition permit route confirmed for your plot",
+          "Master developer or community approval, in writing",
+          "Structural engineer’s review of where the extension joins the villa",
+          "Services traced, isolated and capped",
+          "Making-good scope agreed before demolition starts"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the approvals are in place, call or WhatsApp us with the community, photos of the extension and where it joins the villa, and any drawings you have. Debris from the demolition is construction waste: see our [waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4 and 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Demolition Permit",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "villa-strip-out-before-renovation",
+    "title": "Villa strip-out before a full renovation: what to plan",
+    "category": "Planning",
+    "excerpt": "What to plan before a villa is stripped out for a full renovation: how far to strip, what stays, approvals, services, older materials and the order of work.",
+    "answer": "A villa strip-out clears the interior back to the level the renovation needs, so the first decision is how far to go: fittings and finishes only, or back to the structure. Agree in writing what stays, have the services isolated, check which approvals your community and authority need, and have any suspect older materials surveyed before work starts. A clear room-by-room scope is what lets a contractor price and plan the strip-out properly.",
+    "image": "/media/blog-stripout.jpg",
+    "imageAlt": "View through a doorway from a stripped concrete interior to open sky",
+    "publishedAt": "2026-12-18",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa owners planning a full interior renovation who need the old interior cleared first. It covers how far to strip, what to keep, approvals, services and the order of work. Our guide [strip-out or demolition?](/blog/strip-out-or-demolition) explains the difference between the two; for the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "How far should a villa be stripped?"
+      },
+      {
+        "type": "p",
+        "text": "As far as the new design needs, and no further. Stripping more than necessary adds cost and can damage things that could have stayed. Ask your designer to confirm the level before anything is removed. Broadly, there are three levels:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Fittings: loose items, joinery, wardrobes, kitchen units and sanitaryware come out; walls, ceilings and most finishes stay",
+          "Finishes: floor and wall tiles, false ceilings and non-structural partitions come out as well",
+          "Back to structure: the interior is cleared to the slabs, columns, structural walls and external walls, ready for a new layout"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Decide what stays, room by room"
+      },
+      {
+        "type": "p",
+        "text": "A written list of what stays avoids most strip-out disagreements. Walk through the villa with whoever is designing the renovation and mark each item to keep, remove or salvage."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Structure: columns, beams, slabs and load-bearing walls stay unless an engineer has designed a change",
+          "Items to reuse, such as doors, light fittings, sanitaryware or stone, which must come out carefully",
+          "Finishes that stay, such as a staircase or a floor, and how they will be protected",
+          "Meters, panels and equipment belonging to utility providers or the community"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If any wall that is coming out might be structural, read [is that wall load-bearing?](/blog/load-bearing-wall-dubai) before it goes into the scope."
+      },
+      {
+        "type": "h2",
+        "text": "Which approvals does a villa strip-out need?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on what is changing. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) treats modifications to an existing building as construction works that need a permit (Articles 3 and 4). Replacing finishes is different from changing the layout, so ask your consultant or the authority that regulates your plot which route applies."
+      },
+      {
+        "type": "p",
+        "text": "Many master communities also want a no-objection certificate (NOC) before contractors can enter and work. Our guide to the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai) explains who applies and when the community has to agree."
+      },
+      {
+        "type": "h2",
+        "text": "Make the services safe first"
+      },
+      {
+        "type": "p",
+        "text": "Before the strip-out starts, electricity, water, gas and air conditioning in the areas being cleared should be isolated by the right people. Decide which circuits and supplies stay live for lighting, tools and site welfare, and label them. Our guide to [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai) covers the wider picture, and [kitchen and joinery removal before a refit](/blog/kitchen-and-joinery-removal-before-refit) covers kitchens and wardrobes."
+      },
+      {
+        "type": "h2",
+        "text": "What about older materials?"
+      },
+      {
+        "type": "p",
+        "text": "Older villas can contain materials that need special handling. Dubai Municipality’s [guidelines for construction and demolition waste](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "A typical order of work"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Survey the villa, agree the scope in writing and photograph the existing condition",
+          "Obtain the approvals and community NOC, and agree working hours",
+          "Isolate services and protect the items and areas that stay",
+          "Remove loose items, joinery and sanitaryware",
+          "Take down false ceilings, then the partitions that are coming out",
+          "Remove wall and floor finishes, and screed if the new design needs it",
+          "Clear debris as the work goes and hand the villa over ready for the next trade"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The exact order depends on the villa and the design, so treat this as a starting point to discuss with your contractor. For individual items, see [taking down a false ceiling](/blog/taking-down-a-false-ceiling) and [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation)."
+      },
+      {
+        "type": "h2",
+        "text": "Protecting the villa and the neighbours"
+      },
+      {
+        "type": "p",
+        "text": "A strip-out is noisy and dusty. Protect finishes that stay, keep dust inside the work area, and keep debris on your own plot so it does not spread to neighbouring villas or the street. Local Order No. (3) of 1999 deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16), and community rules often add working hours and access conditions."
+      },
+      {
+        "type": "h2",
+        "text": "Villa strip-out checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Strip level agreed with the designer",
+          "Room-by-room list of what stays, goes or is salvaged",
+          "Any wall in doubt checked by a structural engineer",
+          "Permit route and community NOC confirmed",
+          "Services isolated and live circuits labelled",
+          "Suspect older materials surveyed before work starts",
+          "Protection for finishes that stay and for neighbours"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the scope is clear, call or WhatsApp us with the community, the villa size, a room-by-room list of what is coming out and photos. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) lists what helps. Debris from the strip-out is construction waste: see our [waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4 and 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (DM-WSPD-P04-002)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hollow-loose-floor-tiles-removal",
+    "title": "Hollow or loose floor tiles: what to do before removal",
+    "category": "Removal",
+    "excerpt": "Why floor tiles sound hollow, rock or lift, how to map how far the problem goes, and when to relay a few tiles or take up the whole floor.",
+    "answer": "Hollow-sounding, loose or lifting floor tiles usually mean the tiles have lost their bond with the adhesive or screed below. Map how far the problem goes before deciding anything: a few scattered tiles can often be lifted and relaid, but if hollow areas spread across the room or tiles have started to rise, taking up the whole floor and dealing with the cause is usually the better fix. Keep people off tiles that have lifted, because they can crack suddenly.",
+    "image": "/media/blog-marble.jpg",
+    "imageAlt": "White marble tile meeting a strip of bare screed",
+    "publishedAt": "2026-12-18",
+    "relatedServices": [
+      "floor-and-wall-tile-removal",
+      "marble-and-granite-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for apartment and villa owners, tenants and facility managers with floor tiles that sound hollow, rock underfoot, crack or have started to rise. It explains the usual causes, how to judge how much of the floor is affected, and what to plan before tiles come up. For the removal itself, see our [floor and wall tile removal service](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "What does a hollow-sounding tile mean?"
+      },
+      {
+        "type": "p",
+        "text": "Usually that the tile is no longer fully bonded to the bed below. There may be a gap between the tile and the adhesive, or between the adhesive and the screed. A tile can sound hollow for years without moving, but it is weaker than a bonded tile and more likely to crack under a heavy point load."
+      },
+      {
+        "type": "h2",
+        "text": "Why do floor tiles come loose or lift?"
+      },
+      {
+        "type": "p",
+        "text": "There is rarely a single cause, and it is worth finding the likely one before a new floor goes down, or the problem can come back. Common reasons include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Too little adhesive under the tiles when they were laid, leaving voids",
+          "No movement joints, or joints filled solid, so the floor cannot take expansion",
+          "Temperature changes, for example where strong sun falls through large windows onto the floor",
+          "Water getting under the tiles from a leak, a wet room or a badly sealed balcony door",
+          "Cracks or movement in the screed or slab below"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If water is the cause, have the leak found and fixed before any tiles are relaid."
+      },
+      {
+        "type": "h2",
+        "text": "Are lifting tiles dangerous?"
+      },
+      {
+        "type": "p",
+        "text": "They can be. When tiles push against each other and rise into a ridge, sometimes called tenting, they can crack or break apart suddenly and leave sharp edges. Keep people, especially children, off the raised area, do not stand on it to push it back down, and keep heavy furniture off it until it has been looked at."
+      },
+      {
+        "type": "h2",
+        "text": "How do you find out how far the problem goes?"
+      },
+      {
+        "type": "p",
+        "text": "Map it before deciding anything. Tapping each tile lightly with something hard, such as the handle of a screwdriver, shows which ones sound hollow. Mark them with tape and photograph the floor, so the extent is clear to anyone quoting."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A few hollow tiles in different places: often a local repair",
+          "Hollow tiles grouped in one area, such as near a window or a wet room: look for a local cause",
+          "Hollow tiles across most of the room, cracks running across several tiles, or tiles that have risen: the bond has probably failed more widely"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Relay a few tiles or take up the whole floor?"
+      },
+      {
+        "type": "h3",
+        "text": "When a local repair can work"
+      },
+      {
+        "type": "p",
+        "text": "If only a few tiles are affected, there is no sign of a wider cause, and matching tiles are available, the loose tiles can be cut out and relaid on fresh adhesive. Check first that you have spares or can still buy the same tile: an exact match is often hard to find, and a mismatched patch stands out. Cutting out one tile without damaging its neighbours takes care, especially with large tiles and narrow grout joints."
+      },
+      {
+        "type": "h3",
+        "text": "When the whole floor is the better fix"
+      },
+      {
+        "type": "p",
+        "text": "If hollow areas are spread across the room, tiles have lifted, or the screed itself is cracked or loose, patching tends to move the problem around rather than solve it. Taking up the whole floor lets the bed be checked and the cause dealt with, for example by adding movement joints or repairing the screed. Our guide [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) explains why tiling over a floor that is not sound is rarely a good idea."
+      },
+      {
+        "type": "h2",
+        "text": "What to plan before the tiles come up"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Approval from building management or the landlord, and any rules on working hours and noise",
+          "Whether the screed stays or comes up too, which affects floor levels at doors and thresholds",
+          "Protection for other rooms, lifts and corridors, since tile removal is noisy and dusty",
+          "Skirting, thresholds and fixed furniture that may have to come off first",
+          "How broken tiles will be bagged and taken out of the building"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In an apartment building, [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html) requires common parts to be used without disturbing or endangering other occupants (Article 39), and building management usually sets the practical rules. Tenants need the landlord’s permission first. For outdoor floors, see [removing balcony and terrace tiles](/blog/balcony-terrace-tile-removal); for stone, see [before marble and granite come up](/blog/before-marble-and-granite-come-up)."
+      },
+      {
+        "type": "h2",
+        "text": "Hollow tile checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Raised or ridged tiles kept clear until assessed",
+          "Hollow tiles mapped, marked and photographed",
+          "Likely cause identified, and any leak fixed first",
+          "Spare or matching tiles checked before choosing a local repair",
+          "Decision made on the screed and floor levels",
+          "Building management or landlord approval in writing"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When you are ready, call or WhatsApp us with photos of the floor, the marked area and the room size. Broken tiles and screed are construction waste: see our [waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "balcony-terrace-tile-removal",
     "title": "Removing balcony and terrace tiles: what to plan",
     "category": "Removal",
@@ -85,7 +547,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Removing tiles usually damages the waterproofing below, especially if the tiles are well bonded or the screed comes up too. Plan for the waterproofing to be repaired or renewed, and tested, before the new tiles go down. Agree who does it and when, so the area is not left exposed to rain or washing water."
+        "text": "Removing tiles usually damages the waterproofing below, especially if the tiles are well bonded or the screed comes up too. Plan for the waterproofing to be repaired or renewed, and tested, before the new tiles go down. Agree who does it and when, so the area is not left exposed to rain or washing water. Water that gets under outdoor tiles is also a common reason they [sound hollow or lift](/blog/hollow-loose-floor-tiles-removal)."
       },
       {
         "type": "h2",
@@ -1238,7 +1700,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Call or WhatsApp us with the location, what comes out, what stays and photos. For the bathroom, see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation); for tiles, see [floor and wall tile removal](/services/floor-and-wall-tile-removal)."
+        "text": "Call or WhatsApp us with the location, what comes out, what stays and photos. For the bathroom, see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation); for tiles, see [floor and wall tile removal](/services/floor-and-wall-tile-removal). If the whole villa is being cleared, see [villa strip-out before a full renovation](/blog/villa-strip-out-before-renovation)."
       },
       {
         "type": "p",
@@ -1515,7 +1977,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If you are leaning towards demolition, call or WhatsApp us with the community, the size of the villa and photos. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) shows what helps. For a deep renovation, see [interior demolition and strip-out](/services/interior-demolition-and-strip-out) and [partial demolition](/blog/partial-demolition)."
+        "text": "If you are leaning towards demolition, call or WhatsApp us with the community, the size of the villa and photos. Our guide to [what to include in a demolition enquiry](/blog/what-to-include-in-a-demolition-enquiry) shows what helps. For a deep renovation, see [interior demolition and strip-out](/services/interior-demolition-and-strip-out), our guide to [villa strip-out before a full renovation](/blog/villa-strip-out-before-renovation) and [partial demolition](/blog/partial-demolition)."
       },
       {
         "type": "p",
@@ -1776,7 +2238,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A lighter refresh might keep the sanitaryware or the wall tiles. Say exactly what stays. For whether tiles need to come out at all, see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over)"
+        "text": "A lighter refresh might keep the sanitaryware or the wall tiles. Say exactly what stays. For whether tiles need to come out at all, see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over); if floor tiles are already loose, see [hollow or loose floor tiles](/blog/hollow-loose-floor-tiles-removal)."
       },
       {
         "type": "h2",
@@ -2411,7 +2873,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Tiling over a failing surface hides the problem rather than fixing it, and the new tiles can fail with the old ones."
+        "text": "Tiling over a failing surface hides the problem rather than fixing it, and the new tiles can fail with the old ones. If some tiles already sound hollow or have lifted, see [hollow or loose floor tiles](/blog/hollow-loose-floor-tiles-removal) for how to judge how far the problem goes."
       },
       {
         "type": "h2",
@@ -3146,7 +3608,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "It is simpler, and cheaper, to get the approvals before work starts than to put things right afterwards."
+        "text": "It is simpler, and cheaper, to get the approvals before work starts than to put things right afterwards. If an extension was built without approval and now has to come down, see [removing an unauthorised extension](/blog/remove-unauthorised-extension-dubai)."
       },
       {
         "type": "h2",
@@ -3981,7 +4443,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Yes. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) defines construction works to include demolition, as well as building, maintenance, additions and modifications (Article 3), and says no construction works may be carried out without a permit (Article 4). The order also requires contractors to be licensed."
+        "text": "Yes. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) defines construction works to include demolition, as well as building, maintenance, additions and modifications (Article 3), and says no construction works may be carried out without a permit (Article 4). The order also requires contractors to be licensed. That includes taking down a structure that was built without approval: see [removing an unauthorised extension](/blog/remove-unauthorised-extension-dubai)."
       },
       {
         "type": "p",
@@ -4381,7 +4843,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "For walls, see [wall and partition demolition](/services/wall-and-partition-demolition). For work where part of the building stays, see [partial demolition: when part of a building stays](/blog/partial-demolition)."
+        "text": "For walls, see [wall and partition demolition](/services/wall-and-partition-demolition). For work where part of the building stays, see [partial demolition: when part of a building stays](/blog/partial-demolition). For a whole home, see [villa strip-out before a full renovation](/blog/villa-strip-out-before-renovation)."
       },
       {
         "type": "h2",
@@ -4789,7 +5251,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The permit comes from the authority that regulates your plot. Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) explains who applies and what is usually asked for."
+        "text": "The permit comes from the authority that regulates your plot. Our guide to the [demolition permit in Dubai](/blog/demolition-permit-dubai) explains who applies and what is usually asked for. The same applies when [removing an unauthorised extension](/blog/remove-unauthorised-extension-dubai)."
       },
       {
         "type": "h2",

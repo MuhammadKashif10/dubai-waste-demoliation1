@@ -4,6 +4,64 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-18 · I-28, I-29 and I-30 (new service-focused topics)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-28 | `/blog/hollow-loose-floor-tiles-removal` | `/media/blog-marble.jpg` (also E-3) |
+| I-29 | `/blog/villa-strip-out-before-renovation` | `/media/blog-stripout.jpg` (also E-2) |
+| I-30 | `/blog/remove-unauthorised-extension-dubai` | `/media/blog-partial.jpg` (also E-5, I-25) |
+
+No new or outside images: all three reuse files already in `/media`, at the owner's request.
+
+### How these topics were chosen
+
+The owner asked for the next three articles, following the docs. Every planned row was already published, so three new topics tied to existing services were added to `08` and `14` before writing, each checked against existing primaries, secondaries and the rejected list (`14` §4).
+
+- **I-28 (tiles):** a repair problem (hollow, loose or tenting tiles), distinct from I-7 (tile-over decision), I-21 (bathrooms) and I-27 (outdoor).
+- **I-29 (strip-out):** residential whole-villa scope; I-6 is commercial lease-end, E-2 defines the terms, I-18 is the rebuild decision.
+- **I-30 (building demolition):** removing works built without approval; I-13 covers getting approval beforehand and only mentions penalties. Does not target the service secondary "extension or annex demolition". Fine amounts in Local Order 3/1999 Art. 28 deliberately not quoted.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-28 | I-29 | I-30 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | From `03` summaries (O-5, O-17, O-2 level A; O-3 level B used only for a general mention). Official sites not re-fetched from the build environment |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | Scripted check |
+| Waste rule; asbestos wording (`11` §7) | ✓ | ✓ | ✓ | Waste only linked; I-29 uses the standard asbestos paragraph |
+| Structural safety wording | ✓ | ✓ | ✓ | Engineer first; no DIY |
+| "In short" answer of 2–4 sentences | 3 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | Scripted check |
+| Title ≤ 60; description 120–160 | 54 / 138 | 54 / 156 | 57 / 152 | Brand suffix drops automatically |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-28 from I-7, I-21, I-27; I-29 from E-2, I-18, I-20; I-30 from I-2, I-13, E-5 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | |
+| Smoke test (all 82 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links, no duplicate titles or descriptions |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-28 | I-29 | I-30 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 1 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **12** | **12** |
+
+I-28 scores 11: it is mostly practical know-how (causes of hollow tiles, tap test), with one legal point. Published at the owner's request; the owner's own repair-or-replace criteria or real job photos would raise it to 12 or more.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/hollow-loose-floor-tiles-removal https://dubaidemolitionwaste.com/blog/villa-strip-out-before-renovation https://dubaidemolitionwaste.com/blog/remove-unauthorised-extension-dubai`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Re-check I-30 by 2027-03-18 (3-month cycle for regulatory articles)
+
+---
+
 ## 2026-12-17 · I-25, I-26 and I-27 (new service-focused topics)
 
 | ID | URL | Image (existing file reused) |
