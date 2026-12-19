@@ -4,6 +4,68 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-19 · I-31 and I-32 (new service-focused topics)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-31 | `/blog/making-good-after-partition-removal` | `/media/svc-partition.jpg` (viewed; shows partition lines on floor and ceiling) |
+| I-32 | `/blog/replace-damaged-concrete-roof-dubai` | `/media/svc-roof.jpg` (viewed; also I-9, I-13) |
+
+### How these topics were chosen
+
+All earlier rows are published, so two topics were added for the roof and partition services. Keywords were checked against `08` and `14`, including the rejected list.
+
+- **I-31 (partitions):** the repairs after removal. I-1 covers permission, I-10 covers structure, I-11 covers tenants moving out; each only mentions making good in a sentence.
+- **I-32 (roofs):** a failing roof on a building that stays. I-9 covers opening a sound roof for an extension.
+
+### Sources
+
+- DDA demolition permit page (O-2) re-read 2026-12-19: requester, structural demolition scope and documents match the articles.
+- dlp.dubai.gov.ae timed out on 2026-12-19 (direct download and web fetcher). O-5, O-16 and O-17 rely on the `03` readings of 2026-12-05, within the 30-day rule. O-1 also relies on its 2026-12-05 reading.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-31 | I-32 | Note |
+| --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | See Sources above |
+| Banned words, British spelling, no email; paragraphs ≤ 4 sentences | ✓ | ✓ | Scripted check |
+| Waste rule; asbestos and structural wording | ✓ | ✓ | |
+| "In short" answer sentences | 3 | 3 | |
+| Title / description length | 45 / 153 | 56 / 154 | |
+| Contextual inbound links | 3 | 3 | I-31 from I-1, I-10, I-11; I-32 from I-9, I-18, E-5 |
+| Typecheck, lint, build | ✓ | ✓ | 95 static pages |
+| Smoke test (84 sitemap URLs) | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | No overflow, image loads, no console errors |
+| Plugin scripts (`15` §3) | — | — | Plugin scripts not found on this machine |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-31 | I-32 |
+| --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 1 | 2 |
+| 2 | No invented business claims | 2 | 2 |
+| 3 | Unique intent | 2 | 2 |
+| 4 | Answer-first and citable | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 |
+| | **Total** (pass ≥ 12) | **11** | **12** |
+
+I-31 is below the pass mark because it is mostly practical know-how. Published at the owner's request; real before and after photos or the team's own practice would raise it.
+
+### Post-publish actions (owner)
+
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/making-good-after-partition-removal https://dubaidemolitionwaste.com/blog/replace-damaged-concrete-roof-dubai`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Re-check I-32 by 2027-03-19 (3-month cycle for regulatory articles)
+
+### Follow-up on 2026-12-18 (I-28 to I-30)
+
+The mobile check was not run or recorded that day. Run on 2026-12-19: all 3 pass at 390 px. All 3 URLs return 200 on the live site.
+
+---
+
 ## 2026-12-18 · I-28, I-29 and I-30 (new service-focused topics)
 
 | ID | URL | Image (existing file reused) |

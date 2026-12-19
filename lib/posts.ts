@@ -37,6 +37,370 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "replace-damaged-concrete-roof-dubai",
+    "title": "Replacing a damaged concrete roof in Dubai: what to plan",
+    "category": "Demolition",
+    "excerpt": "What to plan before a damaged concrete roof is replaced in Dubai: the engineer’s assessment, permits, moving out, support, removal and weather protection.",
+    "answer": "Start with a structural engineer, not a demolition quote: only an assessment can show whether a damaged concrete roof can be repaired or has to be replaced. If it has to go, the work needs a permit, a design for the new roof, and a method statement showing how the walls and beams that stay will be supported while the roof is off. Plan for the rooms below to be empty, the rooftop equipment to be moved first, and the new roof to follow the removal without a long gap.",
+    "image": "/media/svc-roof.jpg",
+    "imageAlt": "Flat concrete roof with sections cut out, exposing the beams and reinforcement, with the Dubai skyline in haze behind",
+    "publishedAt": "2026-12-19",
+    "relatedServices": [
+      "roof-demolition",
+      "partial-and-complete-building-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa and building owners in Dubai whose concrete roof is cracked, leaking or shedding concrete, and who may have to replace it while keeping the building below. It covers the assessment, permits, the order of work and what to protect. For the removal itself, see our [roof demolition service](/services/roof-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "Opening up a sound roof to build upwards is a different job: see [removing part of a roof for an extension](/blog/roof-removal-for-extension-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Does a damaged roof have to be replaced?"
+      },
+      {
+        "type": "p",
+        "text": "Not always. Some roof problems are in the waterproofing or the surface, and some are in the concrete and the steel inside it. The two can look alike from the room below, so a structural engineer should inspect the roof before anyone decides."
+      },
+      {
+        "type": "p",
+        "text": "Ask the engineer to look at signs such as:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Concrete breaking away from the underside of the slab, or steel showing",
+          "Rust stains, or cracks that follow straight lines",
+          "Sagging, or doors and windows below that have started to stick",
+          "Leaks that return after the waterproofing has been repaired",
+          "Extra weight added over the years, such as tanks, equipment or layers of screed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "None of these proves that the roof must be replaced. If concrete is falling or the slab is visibly sagging, keep people out of the rooms below and off the roof until the engineer has seen it."
+      },
+      {
+        "type": "h2",
+        "text": "Repair, partial removal or full replacement?"
+      },
+      {
+        "type": "p",
+        "text": "The engineer’s report should say which of these applies, and why:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Repair: the slab stays, and the damaged concrete, steel or waterproofing is treated",
+          "Partial removal: one area is cut out and rebuilt, and the rest stays",
+          "Full replacement: the whole roof comes off and a new one is built on the walls and beams that remain"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If the columns, beams or foundations are in poor condition too, a new roof may not be money well spent. Our guide [demolish or renovate your villa?](/blog/demolish-or-renovate-villa-dubai) covers that decision."
+      },
+      {
+        "type": "h2",
+        "text": "Which permits and approvals are needed?"
+      },
+      {
+        "type": "p",
+        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) treats demolition, maintenance and modifications as construction works, which need a permit (Articles 3 and 4). Replacing a roof involves both taking structure down and building it again, so ask your engineering consultant or the authority that regulates your plot whether one application covers both."
+      },
+      {
+        "type": "p",
+        "text": "In Dubai Development Authority (DDA) areas, the [demolition permit](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit) covers structural demolition work and is requested by the contractor. See the [demolition permit in Dubai](/blog/demolition-permit-dubai) for who applies and what is asked for. Many villa communities also want their own no-objection certificate (NOC) first."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment building, the roof is not one owner’s to change. [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html) lists roofs among the common parts of a jointly owned building (Article 7), so report the damage to building management."
+      },
+      {
+        "type": "h2",
+        "text": "What has to happen before the roof comes off?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "The design for the new roof is finished, so the edges and supports left behind suit it",
+          "The rooms below are emptied, and people move out of the area the engineer identifies",
+          "Air-conditioning units, water tanks, solar panels and antennas are disconnected and moved by the right trades",
+          "Cables and pipes in or under the slab are traced and isolated",
+          "False ceilings and light fittings below are taken down if they are in the way",
+          "Floors, stairs and joinery that stay are covered"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guide to [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai) explains who handles which service. For ceilings, see [ceiling and false ceiling removal](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "A typical order of work"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Assess the roof and decide between repair and replacement",
+          "Design the new roof and the temporary support",
+          "Obtain the permits and community approval",
+          "Move out, isolate services and clear the roof",
+          "Install the temporary support and edge protection",
+          "Remove roof finishes, then the slab, in the sequence the engineer has agreed",
+          "Clear the debris and prepare the bearing edges",
+          "Build, waterproof and test the new roof"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A roof often helps to hold the tops of the walls in place. That is why the sequence and the support belong in the engineer’s design and the [demolition method statement](/blog/demolition-method-statement-dubai), and are not decided on site."
+      },
+      {
+        "type": "h2",
+        "text": "Safety and weather while the roof is off"
+      },
+      {
+        "type": "p",
+        "text": "Removing a weakened slab is work at height on a structure that may not carry the usual loads. Ask how workers will be supported, where equipment and debris may be placed, and how the area underneath will be closed off. Local Order No. (3) of 1999 deals with the safety of workers, passers-by and neighbouring property (Article 16)."
+      },
+      {
+        "type": "p",
+        "text": "The building is also open to rain, dust and sun until the new roof is on. Agree who provides temporary covering, and avoid a gap between the removal and the rebuild. In summer, plan the work around the [UAE midday break](/blog/midday-break-demolition-planning-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What about old insulation and roof sheets?"
+      },
+      {
+        "type": "p",
+        "text": "Older roofs can have insulation, coatings or sheets that need checking first. Dubai Municipality’s [guidelines for construction and demolition waste](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Roof replacement checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Structural engineer’s written assessment",
+          "New roof designed before the old one is removed",
+          "Permits and community approval in place",
+          "Temporary support and removal sequence in the method statement",
+          "Rooms below empty, services isolated and rooftop equipment moved",
+          "Temporary weather protection agreed",
+          "Removal and rebuilding dates joined up"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When you have the engineer’s findings, call or WhatsApp us with the location, the type of building, the roof area and photos from above and below. Broken concrete and steel are construction waste: see our [waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4 and 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Demolition Permit",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (DM-WSPD-P04-002)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "making-good-after-partition-removal",
+    "title": "Making good after a partition wall is removed",
+    "category": "Planning",
+    "excerpt": "What is left behind when a partition wall comes out: gaps in the floor and ceiling, wall scars, cables and air conditioning, and who should put it right.",
+    "answer": "Taking out a partition usually leaves a strip of unfinished floor, a line across the ceiling, scars where it met the other walls, and cables or switches that need a new home. Making good means repairing those areas to an agreed finish. Decide before the removal who will do it, how far the new flooring, ceiling and paint will extend, and what happens to the lighting, air conditioning and fire safety devices that were laid out for two rooms.",
+    "image": "/media/svc-partition.jpg",
+    "imageAlt": "Empty open-plan floor with lines left on the floor and ceiling where partitions once stood",
+    "publishedAt": "2026-12-19",
+    "relatedServices": [
+      "wall-and-partition-demolition",
+      "ceiling-and-false-ceiling-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, landlords, tenants and office managers joining two rooms into one. It covers what a removed partition leaves behind and what to agree before work starts. For the removal itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "It assumes the wall has been confirmed as a partition and the approvals are in place. If not, start with [is that wall load-bearing?](/blog/load-bearing-wall-dubai) and [whose permission you need](/blog/partition-wall-removal-permission-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What does “making good” mean?"
+      },
+      {
+        "type": "p",
+        "text": "It means repairing the surfaces that the removal has exposed or marked, so that the space is ready to use or decorate. It is not a fixed standard. One quote may mean filling the gaps, and another may mean new flooring and paint throughout, so ask each contractor to write down what is included."
+      },
+      {
+        "type": "h2",
+        "text": "What will the floor look like?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on whether the partition was built before or after the floor finish. If it was built first, the flooring stops on each side and a bare strip is left between two floors. If it was built on top, you may find only fixing holes and marks."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Check whether the floors on each side are the same level and the same material",
+          "Look for spare tiles or boards, because an exact match may no longer be sold",
+          "Decide between patching the strip, covering it with a deliberate border, or replacing the floor in both rooms",
+          "Check that tiles next to the strip are still firmly fixed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If neighbouring tiles sound hollow or move, see [hollow or loose floor tiles](/blog/hollow-loose-floor-tiles-removal). If the whole floor is coming up, see [floor and wall tile removal](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "What happens to the ceiling?"
+      },
+      {
+        "type": "p",
+        "text": "A partition may stop at the false ceiling or carry on above it to the slab. If it stops at the ceiling, expect a line of marks and fixings. If it carries on, the two rooms have separate ceilings, which may not line up in height or pattern once the wall has gone."
+      },
+      {
+        "type": "p",
+        "text": "A narrow gap in a plain gypsum ceiling can often be patched and painted. In a tiled grid ceiling, the grid itself may need to be reset. If the levels differ, replacing one or both ceilings can be simpler: see [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling)."
+      },
+      {
+        "type": "h2",
+        "text": "Walls, skirting and paint"
+      },
+      {
+        "type": "p",
+        "text": "Where the partition met another wall there will be a vertical scar, and the skirting will have a gap. A block partition that was tied into the next wall leaves more to repair than a gypsum one on a metal frame. Fresh paint over a patch rarely matches old paint, so allow for painting the full wall or ceiling, corner to corner."
+      },
+      {
+        "type": "h2",
+        "text": "Cables, air conditioning and fire safety"
+      },
+      {
+        "type": "p",
+        "text": "These are easy to miss, because they were laid out for two rooms. Ask the right licensed trades to check them before the partition comes out:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sockets, switches and data points in the partition: remove or relocate them, and make the cables safe",
+          "Lighting: decide whether one switch should now control the whole room",
+          "Air conditioning: check that the vents, return air and thermostat still suit the larger space",
+          "Smoke detectors, sprinklers, alarms and exit signs: ask building management who may move them and what approval is needed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Do not cover, move or disconnect fire safety devices as part of a decorating job."
+      },
+      {
+        "type": "h2",
+        "text": "Who is responsible for making good?"
+      },
+      {
+        "type": "p",
+        "text": "If you own the unit, it is a matter for your contracts: say whether the demolition contractor, the fit-out contractor or a decorator does each repair. If you rent, agree it with the landlord. [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html) requires the landlord’s permission for changes (Article 19) and the return of the property in the condition it was received, except for ordinary wear and tear (Article 21)."
+      },
+      {
+        "type": "p",
+        "text": "Tenants putting a home back as it was can follow our guide to [undoing your changes when you leave a rental](/blog/restore-rented-apartment-original-condition-dubai). For offices, see the [lease-end handback guide](/blog/office-strip-out-lease-end-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What order should the work follow?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Photograph both rooms and agree the finished look",
+          "Make the services in the partition safe",
+          "Protect the floors, doors and furniture that stay",
+          "Remove the partition and clear the debris",
+          "Inspect the exposed floor, ceiling and walls, and confirm the repair scope",
+          "Complete the electrical, air-conditioning and fire safety changes",
+          "Repair the ceiling and walls, then the floor, then paint"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Step 5 matters because some things only show once the wall is out. Ask for a price or a rate for likely extras, such as levelling the floor, before you accept a quote."
+      },
+      {
+        "type": "h2",
+        "text": "Making good checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Finish agreed for the floor, ceiling, walls and skirting",
+          "Each repair assigned to a named contractor",
+          "Matching materials found, or full replacement priced",
+          "Electrical, air-conditioning and fire safety changes planned",
+          "Landlord or building management agreement in writing",
+          "Photos taken before work starts"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the length and height of the partition, what it is made of if you know, and photos of both sides, including the floor and ceiling. Say who is making good, so the removal can stop at the right point. If you want the debris taken away, see our [waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Articles 19 and 21 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "remove-unauthorised-extension-dubai",
     "title": "Removing an unauthorised extension in Dubai: what to plan",
     "category": "Demolition",
@@ -1456,7 +1820,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for villa and building owners planning an extension that means opening up or removing part of an existing roof, for example to add a floor, a stair or a double-height space. It covers the permit, the design, temporary support, safety and approvals. For the work itself, see our [roof demolition service](/services/roof-demolition)."
+        "text": "This guide is for villa and building owners planning an extension that means opening up or removing part of an existing roof, for example to add a floor, a stair or a double-height space. It covers the permit, the design, temporary support, safety and approvals. For the work itself, see our [roof demolition service](/services/roof-demolition). If the roof itself is failing, see [replacing a damaged concrete roof](/blog/replace-damaged-concrete-roof-dubai)."
       },
       {
         "type": "h2",
@@ -1903,7 +2267,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If the structure is sound and can take the changes, renovation is usually worth considering. If it needs extensive repair, or cannot take the changes you want, rebuilding may make more sense. See [is that wall load-bearing?](/blog/load-bearing-wall-dubai) for why the engineer’s view matters."
+        "text": "If the structure is sound and can take the changes, renovation is usually worth considering. If it needs extensive repair, or cannot take the changes you want, rebuilding may make more sense. See [is that wall load-bearing?](/blog/load-bearing-wall-dubai) for why the engineer’s view matters. If only the roof is failing, see [replacing a damaged concrete roof](/blog/replace-damaged-concrete-roof-dubai)."
       },
       {
         "type": "h2",
@@ -3268,7 +3632,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Removal is only half the job. The surfaces behind usually need making good, such as filling, plastering or repainting walls, or repairing the floor where a partition stood. Agree who does this, and to what standard, before work starts."
+        "text": "Removal is only half the job. The surfaces behind usually need making good, such as filling, plastering or repainting walls, or repairing the floor where a partition stood. Agree who does this, and to what standard, before work starts. See [what a removed partition leaves behind](/blog/making-good-after-partition-removal)."
       },
       {
         "type": "p",
@@ -3441,7 +3805,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Once an engineer has confirmed that a wall is a partition, removing it is usually simpler, but it still needs the right permissions: from the landlord if you rent, from the building management in a shared building, and sometimes a permit. Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) sets these out."
+        "text": "Once an engineer has confirmed that a wall is a partition, removing it is usually simpler, but it still needs the right permissions: from the landlord if you rent, from the building management in a shared building, and sometimes a permit. Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) sets these out. For the repairs afterwards, see [making good after a partition is removed](/blog/making-good-after-partition-removal)."
       },
       {
         "type": "h2",
@@ -4301,7 +4665,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Find the approved drawings for the unit before work starts, so everyone agrees what the finished space should look like. Removing a partition usually leaves marks where it met the floor, walls and ceiling. Agree in advance who makes these good, and to what standard."
+        "text": "Find the approved drawings for the unit before work starts, so everyone agrees what the finished space should look like. Removing a partition usually leaves marks where it met the floor, walls and ceiling. Agree in advance who makes these good, and to what standard. Our guide to [making good after a partition is removed](/blog/making-good-after-partition-removal) covers the usual repairs."
       },
       {
         "type": "h2",
@@ -5211,7 +5575,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition), or [roof demolition](/services/roof-demolition) if only the roof is coming off. Opening a roof for an extension? See [removing part of a roof](/blog/roof-removal-for-extension-dubai)."
+        "text": "For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition), or [roof demolition](/services/roof-demolition) if only the roof is coming off. Opening a roof for an extension? See [removing part of a roof](/blog/roof-removal-for-extension-dubai). Replacing a failing slab? See [replacing a damaged concrete roof](/blog/replace-damaged-concrete-roof-dubai)."
       },
       {
         "type": "h2",
