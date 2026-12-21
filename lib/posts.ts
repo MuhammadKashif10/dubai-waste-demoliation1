@@ -37,6 +37,407 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "mall-shop-strip-out-dubai",
+    "title": "Shop strip-out in a Dubai mall: what to plan",
+    "category": "Planning",
+    "excerpt": "What to plan for a shop strip-out in a Dubai mall: the lease and the mall operator’s rules, the permit position, night work, shopfronts, protection and waste.",
+    "answer": "A shop strip-out in a Dubai mall is shaped by two sets of rules: the lease, which says what must be removed and what condition the unit is handed back in, and the mall operator’s fit-out and strip-out rules, which usually control working hours, access, noise, protection and waste removal. Shops inside a mall are exempt from Dubai Municipality’s decoration works permit, but other rules still apply. Get the operator’s approval before any work is booked.",
+    "image": "/media/about-portrait.jpg",
+    "imageAlt": "Tall interior with full-height glazing on one side and a single concrete column",
+    "publishedAt": "2026-12-21",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "ceiling-and-false-ceiling-removal",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for retailers, brand managers and fit-out managers closing or refitting a shop inside a Dubai mall. It covers the lease and the mall operator, the permit position, working hours, the shopfront, protection and waste. For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "What does the lease ask for?"
+      },
+      {
+        "type": "p",
+        "text": "Retail leases often say exactly how a unit must be handed back, sometimes with a handback specification from the landlord. [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html) asks the tenant to return the property in the condition received, apart from ordinary wear and tear (Article 21), and not to remove improvements unless agreed with the landlord (Article 23). Agree the scope with the mall’s leasing team in writing. Our [office strip-out handback guide](/blog/office-strip-out-lease-end-dubai) covers the handback process in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "What will the mall operator require?"
+      },
+      {
+        "type": "p",
+        "text": "Malls run their own fit-out and strip-out procedures, and nothing usually starts until they approve it. Expect them to ask for:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "An application with the scope of work and the contractor’s details",
+          "Insurance and contractor registration, and passes for workers",
+          "A method statement and risk assessment",
+          "Approved working hours, often outside trading hours",
+          "Booked loading bay and service corridor slots",
+          "Hoarding or screening across the shopfront during the work"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask the operator for its current rules in writing before you get quotes, so contractors can price for them."
+      },
+      {
+        "type": "h2",
+        "text": "Does a mall shop strip-out need a permit?"
+      },
+      {
+        "type": "p",
+        "text": "Not Dubai Municipality’s decoration works permit. Under [Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html), units inside a mall or trade centre are exempt from that permit whatever their size (Article 4(a)). But the exemption is not a free pass: works must still follow the other rules in Article 4(b), including Civil Defence requirements and the owner’s consent. See our guide to the [decoration works permit](/blog/decoration-works-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Working at night and around trading hours"
+      },
+      {
+        "type": "p",
+        "text": "Noisy and dusty work is usually limited to times when the mall is closed or quiet, and the strip-out has to be planned around those windows. Fewer working hours a day means more days on site, so build that into the handback date. For working in an occupied building more generally, see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
+      },
+      {
+        "type": "h2",
+        "text": "Shopfronts, ceilings and services"
+      },
+      {
+        "type": "p",
+        "text": "The shopfront, signage and bulkhead are usually the tenant’s and come out, while the mall’s own structure, common areas and base services stay. Ceilings, lighting, air-conditioning connections and fire-safety equipment inside the unit must be handled as the mall requires: sprinklers and detectors are part of the mall’s fire system, so never disconnect them without the operator’s agreement. See [ceiling and false ceiling removal](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Protection and waste"
+      },
+      {
+        "type": "p",
+        "text": "Protect the mall’s floors, walls and service corridors along the route, and keep debris out of public areas. Waste usually leaves through the loading bay at set times. Dubai Municipality’s [guidelines for construction and demolition waste](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) require it to be carried in registered, covered vehicles to designated facilities, with a weight receipt for each trip: keep copies for the handover. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Mall shop strip-out checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Handback scope agreed with the mall’s leasing team in writing",
+          "Mall operator’s strip-out rules obtained; application approved",
+          "Working hours, loading bay and service corridor slots booked",
+          "Shopfront hoarding in place",
+          "Fire-safety equipment handled only as the operator allows",
+          "Route protected; waste removed at the permitted times",
+          "Joint inspection with the mall before the lease end date"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For partitions, see [wall and partition demolition](/services/wall-and-partition-demolition). Call or WhatsApp us with the mall, the unit size, the handback standard and the operator’s rules."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works, Article 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Articles 21 and 23 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "warehouse-industrial-unit-strip-out-dubai",
+    "title": "Warehouse and industrial unit strip-out in Dubai",
+    "category": "Planning",
+    "excerpt": "What is different about stripping out a warehouse or industrial unit in Dubai: the lease, permits for industrial units, specialist items and contaminated waste.",
+    "answer": "Stripping out a warehouse or industrial unit in Dubai follows the same basics as an office: the lease decides what must be removed, and Dubai’s tenancy law asks for the property back in the condition it was received, apart from wear and tear. What differs is the scale and the hazards: offices, mezzanines and racking inside the unit, heavy equipment and services, and possible contamination from oils or chemicals, which is hazardous waste with its own rules. Industrial units over 100 square metres can also need a decoration works permit.",
+    "image": "/media/home-demolition.jpg",
+    "imageAlt": "Large, empty industrial interior with concrete columns, steel-framed windows and overhead cable trays",
+    "publishedAt": "2026-12-21",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for tenants, owners and facility managers clearing a warehouse, workshop or other industrial unit in Dubai, at the end of a lease or before a new use. It covers what is different from an office strip-out. For offices, see [office strip-out at lease end](/blog/office-strip-out-lease-end-dubai); for the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "What does the lease ask you to remove?"
+      },
+      {
+        "type": "p",
+        "text": "Start with the lease and any fit-out approval you received when you moved in. [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html) asks the tenant to return the property in the condition received, except for ordinary wear and tear (Article 21), and not to remove improvements unless agreed with the landlord (Article 23). Agree the handback scope with the landlord in writing, item by item."
+      },
+      {
+        "type": "h2",
+        "text": "What is usually inside an industrial unit?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Site offices, partitions and toilets built inside the unit",
+          "Mezzanine floors and storage platforms",
+          "Pallet racking and shelving",
+          "Machinery, equipment bases and fixed plant",
+          "Extra power, compressed air or process services added by the tenant",
+          "Floor markings, coatings and fixings in the slab"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Racking and mezzanines are structures in their own right, often designed and installed by specialists. Ask whether your contractor dismantles them or whether a specialist should, and make sure they are taken down in a safe order."
+      },
+      {
+        "type": "h2",
+        "text": "Does an industrial strip-out need a permit?"
+      },
+      {
+        "type": "p",
+        "text": "It can. Dubai Municipality’s [Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html) requires a decoration works permit for works in commercial, professional, industrial and office units larger than 100 square metres, applied for by an approved contractor (Articles 1 and 2). Dubai Development Authority (DDA) areas use DDA’s own [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs), so ask the authority for your area, or your contractor, whether your strip-out falls under a permit. See our guide to the [decoration works permit](/blog/decoration-works-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Services and equipment"
+      },
+      {
+        "type": "p",
+        "text": "Industrial units often have heavy power supplies, gas, compressed air and process pipework. Every service in the area must be isolated and made safe by licensed trades before anything is removed. See [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Contaminated and hazardous waste"
+      },
+      {
+        "type": "p",
+        "text": "If the unit stored or used oils, fuels or chemicals, parts of the floor, drains, tanks or equipment may be contaminated. Dubai Municipality’s [guidelines for construction and demolition waste](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) treat hazardous construction waste separately: it needs a hazardous waste transport vehicle permit. Identify any contaminated material before the strip-out, and keep it apart from ordinary waste."
+      },
+      {
+        "type": "p",
+        "text": "Older industrial buildings may also contain materials such as roof or wall sheeting that need checking. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Waste volume and access"
+      },
+      {
+        "type": "p",
+        "text": "Industrial strip-outs produce large volumes of mixed waste: steel, timber, blockwork, insulation and packaging. Plan loading space, vehicle access and the number of loads, and keep the weight receipts the guidelines require for each trip. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Industrial strip-out checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Handback scope agreed with the landlord in writing",
+          "Permit position checked with the authority for the area",
+          "Racking and mezzanines: who dismantles them, and in what order",
+          "All services isolated and made safe",
+          "Contaminated or hazardous material identified and handled separately",
+          "Loading, access and waste collections planned; receipts kept",
+          "Joint inspection booked before the lease ends"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For partitions and site offices inside the unit, see [wall and partition demolition](/services/wall-and-partition-demolition). Call or WhatsApp us with the location, the unit size, what must come out and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Articles 21 and 23 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works, Articles 1 and 2 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "make-opening-in-wall-dubai",
+    "title": "Making an opening in a wall: doorways, arches and hatches",
+    "category": "Planning",
+    "excerpt": "What to check before making an opening in a wall in Dubai, such as a new doorway, arch or serving hatch: the wall type, support above, permission and services.",
+    "answer": "Making an opening in a wall in Dubai, such as a new doorway, a wider arch or a serving hatch, starts with finding out what the wall is. In a light partition, an opening mainly needs framing and a check for cables and pipes. In a block wall, the wall above the opening needs support, usually a lintel. In a load-bearing or structural wall, an engineer must design the opening and it needs the approvals for structural work, so get permission before any cutting starts.",
+    "image": "/media/blog-stripout.jpg",
+    "imageAlt": "View through a doorway in a stripped concrete interior to open sky",
+    "publishedAt": "2026-12-21",
+    "relatedServices": [
+      "wall-and-partition-demolition",
+      "interior-demolition-and-strip-out",
+      "partial-and-complete-building-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, landlords and office managers who want to open up a wall rather than remove it completely: a new doorway, a wider opening between rooms, an arch or a serving hatch. It covers the wall type, support above the opening, permission, services in the wall and finishing. For the work itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does the type of wall matter so much?"
+      },
+      {
+        "type": "p",
+        "text": "Because an opening removes part of the wall, and whatever that part was doing has to be done by something else. A partition only carries itself; a block wall carries the blocks above the opening; a structural wall carries floors or a roof. The same size of opening can be a simple job in one wall and an engineered one in another."
+      },
+      {
+        "type": "p",
+        "text": "You cannot tell which kind of wall it is by looking or knocking: see [is that wall load-bearing?](/blog/load-bearing-wall-dubai)"
+      },
+      {
+        "type": "h2",
+        "text": "Opening a partition wall"
+      },
+      {
+        "type": "p",
+        "text": "In a gypsum or other framed partition, the frame around the opening has to be rebuilt so the edges are supported and a door can be hung. Before cutting, check for cables, switches, sockets, pipes and data lines running through the wall, and have the right trade reroute them."
+      },
+      {
+        "type": "p",
+        "text": "Some walls between units or along corridors are built to resist fire. Do not cut an opening in a wall like that without building management’s agreement, because it may affect the building’s fire protection."
+      },
+      {
+        "type": "h2",
+        "text": "Opening a block wall"
+      },
+      {
+        "type": "p",
+        "text": "A block or brick wall cannot hold itself up over a gap, so the wall above the opening needs support, usually a lintel. Its size and bearing at each end depend on the opening and the wall, so have it specified rather than guessed. The wall is cut, the lintel is placed, and only then is the opening below taken out."
+      },
+      {
+        "type": "h2",
+        "text": "Opening a structural wall"
+      },
+      {
+        "type": "p",
+        "text": "A structural or load-bearing wall carries loads from above, so an opening changes how the building works. An engineer designs the opening and any new beam or columns, and the work usually needs temporary support while it is done. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) treats modifications as construction works that need a permit (Articles 3 and 4)."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment building, structural walls are common parts of the building, not part of your unit, and substantial alterations to the structure need approval from the Master Developer, the Dubai Land Department and the competent authority ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Articles 7 and 39). For villas, see the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Whose permission do you need?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "If you rent: the landlord’s permission and any licences the authorities require ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 19)",
+          "In a shared building: building management, and for structural walls the approvals above",
+          "In a villa community: the master developer, if the change needs its approval"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Our guides to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) and [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai) explain who approves what."
+      },
+      {
+        "type": "h2",
+        "text": "Finishing the opening"
+      },
+      {
+        "type": "p",
+        "text": "Cutting leaves rough edges, exposed blockwork or framing, and gaps at the floor and ceiling. Plan the finish before work starts: plastered reveals, a door frame or lining, an arch shape, and how the floor and skirting will meet across the threshold. See [making good after partition removal](/blog/making-good-after-partition-removal) for the same issues on a larger scale."
+      },
+      {
+        "type": "h2",
+        "text": "Wall opening checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Wall type confirmed: partition, block or structural",
+          "Engineer’s design for any opening in a structural wall",
+          "Lintel or new frame specified",
+          "Cables, pipes and data lines located and rerouted",
+          "Fire-rated walls checked with building management",
+          "Permission from the landlord, building or community, and any permit",
+          "Finish of the opening agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, a photo of the wall marked with the opening you want, and whether it has been checked by an engineer."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3 and 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 7 and 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Article 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "replace-damaged-concrete-roof-dubai",
     "title": "Replacing a damaged concrete roof in Dubai: what to plan",
     "category": "Demolition",
@@ -253,7 +654,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for homeowners, landlords, tenants and office managers joining two rooms into one. It covers what a removed partition leaves behind and what to agree before work starts. For the removal itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
+        "text": "This guide is for homeowners, landlords, tenants and office managers joining two rooms into one (for a doorway or arch only, see [making an opening in a wall](/blog/make-opening-in-wall-dubai)). It covers what a removed partition leaves behind and what to agree before work starts. For the removal itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
       },
       {
         "type": "p",
@@ -2385,7 +2786,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route."
+        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route. For shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai)."
       },
       {
         "type": "p",
@@ -2730,7 +3131,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for office tenants and facility managers handing a unit back at the end of a lease in Dubai. It covers what the lease and the law ask for, the usual handback standards, permits, waste records and the final inspection. For homes, see [moving out of a rental in Dubai](/blog/restore-rented-apartment-original-condition-dubai) instead."
+        "text": "This guide is for office tenants and facility managers handing a unit back at the end of a lease in Dubai. It covers what the lease and the law ask for, the usual handback standards, permits, waste records and the final inspection. For homes, see [moving out of a rental in Dubai](/blog/restore-rented-apartment-original-condition-dubai) instead; for warehouses, see [industrial unit strip-out](/blog/warehouse-industrial-unit-strip-out-dubai), and for shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai)."
       },
       {
         "type": "p",
@@ -3793,7 +4194,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Sometimes, but only as an engineered change. An engineer designs a replacement support, such as a beam with columns or posts, and the change goes through the permit and approval process before anyone touches the wall. In a shared building, the approvals in Law No. 6 of 2019 apply as well."
+        "text": "Sometimes, but only as an engineered change. An engineer designs a replacement support, such as a beam with columns or posts, and the change goes through the permit and approval process before anyone touches the wall. In a shared building, the approvals in Law No. 6 of 2019 apply as well, and the same is true of [making an opening in a structural wall](/blog/make-opening-in-wall-dubai)."
       },
       {
         "type": "p",
@@ -3888,7 +4289,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "In practice, this covers changes such as removing or moving internal walls, enlarging openings, taking down part of a structure, or building an extension. Whether a small job needs a full permit depends on the authority, so ask before work starts rather than after."
+        "text": "In practice, this covers changes such as removing or moving internal walls, [enlarging openings](/blog/make-opening-in-wall-dubai), taking down part of a structure, or building an extension. Whether a small job needs a full permit depends on the authority, so ask before work starts rather than after."
       },
       {
         "type": "h2",
@@ -4249,7 +4650,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The resolution applies to units used for commercial, professional, industrial or office purposes, or for consultations or services, and licensed as an independent business unit (Article 1). Offices and shops are the most common examples."
+        "text": "The resolution applies to units used for commercial, professional, [industrial](/blog/warehouse-industrial-unit-strip-out-dubai) or office purposes, or for consultations or services, and licensed as an independent business unit (Article 1). Offices and shops are the most common examples."
       },
       {
         "type": "h3",
@@ -4340,7 +4741,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A shop inside a mall or trade centre is exempt from the DM permit whatever its size, but the Article 4(b) rules still apply. The mall operator will also have its own fit-out and strip-out rules, such as working hours, access and waste removal. Ask for them before you plan the programme."
+        "text": "A shop inside a mall or trade centre is exempt from the DM permit whatever its size, but the Article 4(b) rules still apply. The mall operator will also have its own fit-out and strip-out rules, such as working hours, access and waste removal. Ask for them before you plan the programme: see [shop strip-out in a Dubai mall](/blog/mall-shop-strip-out-dubai)."
       },
       {
         "type": "h2",
@@ -5141,7 +5542,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A strip-out removes what has been fitted inside a space: floor and wall finishes, [false ceilings](/blog/taking-down-a-false-ceiling), partitions, joinery and fittings. The building itself stays, including its columns, beams, slabs and structural walls. It is usually the first step before a refit, or before a space is [handed back at the end of a lease](/blog/office-strip-out-lease-end-dubai). See our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+        "text": "A strip-out removes what has been fitted inside a space: floor and wall finishes, [false ceilings](/blog/taking-down-a-false-ceiling), partitions, joinery and fittings. The building itself stays, including its columns, beams, slabs and structural walls. It is usually the first step before a refit, or before a space is [handed back at the end of a lease](/blog/office-strip-out-lease-end-dubai), whether an office or a [warehouse](/blog/warehouse-industrial-unit-strip-out-dubai). See our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
       },
       {
         "type": "h2",

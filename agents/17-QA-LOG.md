@@ -4,6 +4,64 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-21 · I-33, I-34 and I-35 (new; two at the owner's override)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-33 | `/blog/make-opening-in-wall-dubai` | `/media/blog-stripout.jpg` (also E-2) |
+| I-34 | `/blog/warehouse-industrial-unit-strip-out-dubai` | `/media/home-demolition.jpg` (also I-4, I-20) |
+| I-35 | `/blog/mall-shop-strip-out-dubai` | `/media/about-portrait.jpg` (also I-19) |
+
+### Owner decision (2026-12-21)
+
+The owner was told that only one distinct topic remained (I-33) and offered the `07` §1.3 service-page fixes instead (none of the 8 service pages links to any article). The owner chose **three articles anyway**, accepting the near-duplicate risk for:
+
+- **I-34:** close to I-6 (office handback). Differentiated by industrial-specific content: AR 85/2019 covers industrial units, racking and mezzanines (described as specialist work: not confirmed as a service), process services, contaminated and hazardous waste.
+- **I-35:** retail strip-out was rejected as an article on 2026-12-05 (`14` §4, now updated). Limited to mall shops and the mall operator's rules, with the AR 85/2019 Art. 4 mall exemption; does not target "shop strip out" or "restaurant strip out Dubai" (service secondaries).
+
+**Watch in Search Console (week 4–8):** if I-34 and I-6, or I-35 and the strip-out service page, compete for the same queries, apply `13` §7 (sharpen, or merge the weaker into the stronger with a 301).
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-33 | I-34 | I-35 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | I-34's "other authorities" line replaced with the sourced DDA fit-out permit |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos and structural wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 4 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 57 / 159 | 48 / 160 | 44 / 158 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-33 from I-10, I-13, I-31; I-34 from I-6, I-14, E-2; I-35 from I-6, I-14, I-19 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 98 static pages |
+| Smoke test (all 87 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-33 | I-34 | I-35 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 1 | 1 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **12** | **11** | **11** |
+
+I-34 and I-35 score 1 on unique intent (partial overlap with I-6 and the strip-out service page) and so fall below the pass mark; published on the owner's instruction.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/make-opening-in-wall-dubai https://dubaidemolitionwaste.com/blog/warehouse-industrial-unit-strip-out-dubai https://dubaidemolitionwaste.com/blog/mall-shop-strip-out-dubai`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Confirm whether racking and mezzanine dismantling is offered (I-34)
+- [ ] Recommended next: the `07` §1.3 service-page fixes, including links from each service page to its articles
+
+---
+
 ## 2026-12-19 · I-31 and I-32 (new service-focused topics)
 
 | ID | URL | Image (existing file reused) |
