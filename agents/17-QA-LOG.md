@@ -4,6 +4,63 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-22 · I-36, I-37 and I-38 (new)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-36 | `/blog/glass-office-partition-removal` | `/media/svc-partition.jpg` (also I-1) |
+| I-37 | `/blog/office-carpet-vinyl-flooring-removal` | `/media/services-header.jpg` (also I-6) |
+| I-38 | `/blog/strip-out-handover-to-fit-out` | `/media/hero-poster.jpg` (also I-15) |
+
+### How these topics were chosen
+
+The owner again asked for three articles after being told that no remaining topic passes the plan's checks without overlap (2026-12-21), and had chosen "three articles anyway" then. Topics were limited to work the service pages already list as included, so no unconfirmed service is implied:
+
+- **I-36:** the wall service lists "glazed and system office partitions". Overrides the 2026-12-05 decision that partition-type content belongs on the service page; the comparison article stays rejected. Targets the planning question, not "glass partition removal" (service secondary).
+- **I-37:** the strip-out service lists flooring. Overrides the 2026-12-05 recommendation to cover carpet and vinyl as a service-page section. Raised access floors are mentioned only as something to keep or treat separately: not confirmed as a service.
+- **I-38:** a new question (handover from the strip-out to the fit-out contractor), distinct from I-6 (handback to a landlord).
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-36 | I-37 | I-38 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | I-37's flooring point uses C-7 as news context, as I-1 and E-6 do |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 3 | 3 | 2 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | One I-37 paragraph split in QA |
+| Title ≤ 60; description 120–160 | 46 / 154 | 55 / 155 | 59 / 159 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-36 from I-1, I-6, I-31; I-37 from I-5, I-6, I-31; I-38 from E-2, I-21, I-29 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 101 static pages |
+| Smoke test (all 90 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-36 | I-37 | I-38 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 1 | 1 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **11** | **12** |
+
+I-36 and I-37 score 1 on unique intent (close to the wall and strip-out service pages) and are below the pass mark; published at the owner's request.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/glass-office-partition-removal https://dubaidemolitionwaste.com/blog/office-carpet-vinyl-flooring-removal https://dubaidemolitionwaste.com/blog/strip-out-handover-to-fit-out`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] Watch I-36 against the wall service page and I-37 against the strip-out service page for shared queries (`13` §7)
+- [ ] Still recommended: the `07` §1.3 service-page fixes, including links from each service page to its articles (none yet)
+
+---
+
 ## 2026-12-21 · I-33, I-34 and I-35 (new; two at the owner's override)
 
 | ID | URL | Image (existing file reused) |

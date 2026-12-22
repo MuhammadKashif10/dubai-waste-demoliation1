@@ -47,6 +47,9 @@ _Created 2026-12-05. **Gate for all article work:** no article is briefed, writt
 | I-33 | `/blog/make-opening-in-wall-dubai` | making an opening in a wall Dubai | I-how | B | `wall-and-partition-demolition` | PUBLISHED 2026-12-21 (new service-focused topic; general guidance) | P3 | partition removal Dubai (service), I-1, I-10, I-31 | O-5 Arts 3, 4; O-17 Arts 7, 39; O-16 Art. 19 | Optional: real opening jobs | 2026-12-21 |
 | I-34 | `/blog/warehouse-industrial-unit-strip-out-dubai` | warehouse and industrial unit strip-out Dubai | I-how | B | `interior-demolition-and-strip-out` | PUBLISHED 2026-12-21 (owner chose to publish despite near-duplicate risk with I-6; general guidance) | P3 | office strip out at lease end (I-6), strip out contractor Dubai (service) | O-16 Arts 21, 23; O-19 Arts 1, 2; O-20; O-1 | Confirm whether racking and mezzanine dismantling is offered | 2026-12-21 |
 | I-35 | `/blog/mall-shop-strip-out-dubai` | planning a shop strip-out in a Dubai mall | I-how | B | `interior-demolition-and-strip-out` | PUBLISHED 2026-12-21 (owner overrode the 2026-12-05 rejection of retail strip-out as an article; shops only) | P3 | shop strip out, restaurant strip out Dubai (service secondaries), I-6, I-14 | O-19 Art. 4; O-16 Arts 21, 23; O-1 | Optional: real mall jobs | 2026-12-21 |
+| I-36 | `/blog/glass-office-partition-removal` | planning glass office partition removal | I-how | B | `wall-and-partition-demolition` | PUBLISHED 2026-12-22 (owner's standing request for three articles; overrides the 2026-12-05 decision that partition-type content belongs on the service page) | P3 | glass partition removal, partition removal Dubai (service), I-1, I-31 | O-5 Art. 16; O-16 Art. 19; O-19; O-20 | Optional: whether systems are dismantled for reuse | 2026-12-22 |
+| I-37 | `/blog/office-carpet-vinyl-flooring-removal` | office carpet and vinyl removal | I-how | B | `interior-demolition-and-strip-out` | PUBLISHED 2026-12-22 (owner's standing request; overrides the 2026-12-05 recommendation to use a service-page section) | P3 | strip out contractor Dubai (service), I-6 | O-19, C-7, O-20, O-16 Arts 21, 23, O-1 | Confirm whether raised access floor removal is offered (article makes no claim) | 2026-12-22 |
+| I-38 | `/blog/strip-out-handover-to-fit-out` | strip-out handover to fit-out contractor | I-how | B | `interior-demolition-and-strip-out` | PUBLISHED 2026-12-22 (new topic; passes the decision path) | P3 | office strip out at lease end (I-6), strip-out vs demolition (E-2) | O-5 Art. 24, O-17 Art. 7, O-1 | Optional: the team's own handover practice | 2026-12-22 |
 
 ## 2. Recommended order
 
@@ -82,9 +85,9 @@ Before briefing I-8, outline both pieces. If more than about half of I-8's secti
 | Arabic versions of articles | **Parked** | Owner decision and native translation needed |
 | Controlled demolition and explosives | **Rejected** | Not offered [U]; separate permit path [O-2] |
 | Tile removal depth (tiles only vs screed) | **Merged** into I-7 (2026-12-05) | Too close to I-7's decision intent |
-| Gypsum vs block vs glass partition removal | **Rejected as an article** | Service-page content (partition page) |
+| Gypsum vs block vs glass partition removal | **Comparison still rejected; glass-only how-to published as I-36 (2026-12-22, owner request)** | Service-page content (partition page) |
 | Pergola or shade structure removal | **Parked** | Transactional intent with no service page; owner hasn't confirmed the work; permit route unverified |
-| Raised floor, carpet and vinyl removal | **Rejected as articles** | Add as service-page secondaries or sections if offered |
+| Raised floor, carpet and vinyl removal | **Carpet and vinyl published as I-37 (2026-12-22, owner request); raised floors not, service unconfirmed** | Add as service-page secondaries or sections if offered |
 | Restaurant and retail strip-out | **Retail published as I-35 (2026-12-21, owner override); restaurants still rejected as an article** | "restaurant strip out Dubai" remains a strip-out service secondary (`08`); I-35 covers mall shops and the mall operator's rules only |
 | Which authority regulates my building | **Parked** | Authority coverage not verifiable from official pages; folded into I-2 |
 | Renovation working hours and noise rules | **Parked** | No official city-wide source found |

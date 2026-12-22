@@ -37,6 +37,438 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "strip-out-handover-to-fit-out",
+    "title": "After the strip-out: handing over to the fit-out contractor",
+    "category": "Planning",
+    "excerpt": "What to check when a strip-out finishes and the fit-out contractor takes over: debris cleared, services made safe and labelled, surfaces, records and sign-off.",
+    "answer": "When a strip-out finishes and the fit-out contractor takes over, walk the space together and check four things: that all debris and waste have gone, that every service left behind is capped, made safe and labelled, that the floors, walls and ceilings are in the agreed condition, and that the paperwork is complete, including waste receipts and any permit records. Record the handover in writing with photos, so any later damage or missing work is clearly someone’s responsibility.",
+    "image": "/media/hero-poster.jpg",
+    "imageAlt": "Empty concrete building floor with columns, beams and window openings, lit by low sun",
+    "publishedAt": "2026-12-22",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "ceiling-and-false-ceiling-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners, tenants and project managers whose space is being stripped out ahead of a new fit-out. It covers what to check at the handover between the two contractors, so the fit-out starts on time and nothing is missed. For handing a unit back to a landlord instead, see [office strip-out at lease end](/blog/office-strip-out-lease-end-dubai)."
+      },
+      {
+        "type": "p",
+        "text": "For the strip-out itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does the handover matter?"
+      },
+      {
+        "type": "p",
+        "text": "Because it is where responsibility changes hands. Anything left unfinished, unsafe or undocumented at this point becomes a dispute later: who removes leftover debris, who repairs a damaged slab, who reconnects a service that was cut. A short, written handover avoids most of that."
+      },
+      {
+        "type": "h2",
+        "text": "Has all the debris gone?"
+      },
+      {
+        "type": "p",
+        "text": "It should have. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) makes the contractor responsible for removing debris and construction waste when the works finish (Article 24). Check corners, risers, ceiling voids and the route out, not just the open floor. Ask for the weight receipts for the waste: Dubai Municipality’s [guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) require one for each trip."
+      },
+      {
+        "type": "h2",
+        "text": "Are the services safe and labelled?"
+      },
+      {
+        "type": "p",
+        "text": "Every service left in the space should be in a known, safe state:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Electrical circuits isolated or made safe, and cable ends terminated",
+          "Water and drainage pipes capped, with no leaks",
+          "Air-conditioning ducts and connections capped or protected",
+          "Fire-safety equipment in the state agreed with building management",
+          "Everything that must stay live clearly labelled"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In a shared building, risers and services serving other units are common parts ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 7), so confirm with building management that nothing shared was disturbed. See [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Are the surfaces in the agreed condition?"
+      },
+      {
+        "type": "p",
+        "text": "Check the floor, walls and ceiling against what was agreed before the strip-out: adhesive removed or not, fixings cut back, holes filled, the slab undamaged. Note anything that looks like damage caused during the strip-out, such as cracks, cut services or broken edges, before the fit-out contractor starts work over it."
+      },
+      {
+        "type": "h2",
+        "text": "Is the paperwork complete?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Waste receipts for each trip",
+          "Any permit, NOC or building management approval for the strip-out, and its closure if required",
+          "Records of services disconnected, and by whom",
+          "Drawings or notes of anything unexpected found during the work"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For offices and shops larger than 100 square metres, the decoration works permit system also has a completion step: see our guide to the [decoration works permit](/blog/decoration-works-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Recording the handover"
+      },
+      {
+        "type": "p",
+        "text": "Walk the space with both contractors, or their representatives, and the client. Photograph every area, list any snags and who will fix them, and have each party sign the record. Agree a date by which open items will be closed."
+      },
+      {
+        "type": "h2",
+        "text": "Handover checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "All debris and waste removed, including voids and risers",
+          "Services capped, made safe and labelled; shared services undisturbed",
+          "Surfaces in the agreed condition; any damage recorded",
+          "Waste receipts and permit records handed over",
+          "Joint walkthrough with photos; snags listed; record signed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Planning a strip-out ahead of a fit-out? Call or WhatsApp us with the location, the area and the fit-out start date. For walls and ceilings, see [wall and partition demolition](/services/wall-and-partition-demolition) and [ceiling and false ceiling removal](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "office-carpet-vinyl-flooring-removal",
+    "title": "Removing office carpet and vinyl flooring: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before office carpet or vinyl comes up: carpet tiles vs broadloom, adhesive residue, what is underneath, raised floors, permits and the waste.",
+    "answer": "Office carpet and vinyl removal is usually quick to do but easy to under-plan. Carpet tiles lift off, while broadloom carpet and vinyl are glued down and leave adhesive that may need scraping or grinding before a new floor goes down. Check what is underneath, such as screed, old tiles or a raised access floor, agree what condition the floor must be left in for the next finish or the landlord, and plan how the bulky waste leaves the building.",
+    "image": "/media/services-header.jpg",
+    "imageAlt": "Open-plan office floor stripped back to bare concrete, with columns and overhead cable trays",
+    "publishedAt": "2026-12-22",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "floor-and-wall-tile-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for office tenants and facility managers replacing floor coverings or handing an office back. It covers the common types of office flooring, adhesive, what is underneath, permits and the waste. For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out), which includes flooring."
+      },
+      {
+        "type": "h2",
+        "text": "Carpet tiles, broadloom or vinyl?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Carpet tiles are usually laid loose or with a tackifier, and lift off one by one. They are the quickest to remove and can sometimes be reused.",
+          "Broadloom carpet comes in large rolls and is usually glued down or stretched over gripper strips and underlay, so it has to be cut into strips to remove.",
+          "Vinyl sheet and luxury vinyl tiles are normally fully bonded with adhesive and come up with scraping."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you are not sure, lift a corner in a quiet spot or ask the building for the original fit-out drawings."
+      },
+      {
+        "type": "h2",
+        "text": "What about the adhesive?"
+      },
+      {
+        "type": "p",
+        "text": "Glued carpet and vinyl leave adhesive on the floor. Whether it must come off depends on the next finish: some new floors can go over a thin, firm residue, others need a clean, smooth surface, which can mean scraping, grinding or a levelling compound. Agree the required condition with the next flooring contractor, or with the landlord for a handback, before you get quotes."
+      },
+      {
+        "type": "h2",
+        "text": "What is under the flooring?"
+      },
+      {
+        "type": "p",
+        "text": "Usually the screed or the concrete slab. In some offices, there is an older floor underneath, such as tiles or an earlier vinyl, which may need to come up too. Older materials can need checking before they are disturbed."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h3",
+        "text": "Raised access floors"
+      },
+      {
+        "type": "p",
+        "text": "Many offices have a raised access floor of removable panels on pedestals, with cables and floor boxes beneath. Carpet tiles lift off the panels without disturbing them. Removing or altering the raised floor itself is a separate job: say whether it stays, and make sure cables and floor boxes beneath are made safe by an electrician first."
+      },
+      {
+        "type": "h2",
+        "text": "Does flooring removal need approval?"
+      },
+      {
+        "type": "p",
+        "text": "It can. For offices larger than 100 square metres, Dubai Municipality requires a decoration works permit for decoration works ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)). The resolution does not list flooring by name, but [Gulf News reported](https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294) in 2023 that DM’s permit covers flooring. "
+      },
+      {
+        "type": "p",
+        "text": "In Dubai Development Authority areas, interior works go through DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs). Building management will also have rules on working hours and access. See our guide to the [decoration works permit](/blog/decoration-works-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Handing the office back"
+      },
+      {
+        "type": "p",
+        "text": "If the flooring is coming out for a handback, check what the lease requires. [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html) asks tenants to return the property in the condition received, apart from ordinary wear and tear (Article 21), and not to remove improvements unless agreed with the landlord (Article 23). The landlord may want the flooring left in place, or a bare and clean floor. See [office strip-out at lease end](/blog/office-strip-out-lease-end-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Waste and access"
+      },
+      {
+        "type": "p",
+        "text": "Carpet and underlay are light but bulky, and rolled broadloom is heavy. Plan service lift slots, protection for lifts and corridors, and how the waste leaves the building. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Office flooring checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Type of flooring confirmed in a test area",
+          "Required condition of the floor agreed with the next contractor or the landlord",
+          "Older flooring underneath checked before it is disturbed",
+          "Raised floor: stays or not; cables and floor boxes made safe",
+          "Permit and building management approval checked",
+          "Lift slots, protection and waste collection booked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For tiles, see [floor and wall tile removal](/services/floor-and-wall-tile-removal). Call or WhatsApp us with the location, the floor area, the type of flooring and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Gulf News, Dubai Municipality permit for units over 100 sqm (news context, 2023)",
+            "url": "https://gulfnews.com/uae/want-to-change-home-decor-in-dubai-you-may-need-this-permit-from-dubai-municipality-1.96093294",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Articles 21 and 23 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "glass-office-partition-removal",
+    "title": "Removing glass office partitions: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before glass office partitions come out: handling the glass safely, doors and hardware, tracks and fixings, reuse, approvals and making good.",
+    "answer": "Glass office partitions come out in a different way from gypsum walls: the glass panels, doors and frames are dismantled rather than broken, and each heavy panel has to be handled and carried out safely. Plan whether any system can be reused, who disconnects access control, power and data in the frames, how the ceiling and floor tracks will be made good, and how the glass will leave the building. In a commercial unit, check the permit position and building management’s rules first.",
+    "image": "/media/svc-partition.jpg",
+    "imageAlt": "Open office floor where internal partitions have been taken down",
+    "publishedAt": "2026-12-22",
+    "relatedServices": [
+      "wall-and-partition-demolition",
+      "interior-demolition-and-strip-out",
+      "ceiling-and-false-ceiling-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for office tenants, facility managers and fit-out managers taking out glazed meeting rooms, glass fronts and system partitions. It covers what is different about glass, the order of work, reuse, approvals and what is left behind. For the work itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition), which includes glazed and system office partitions."
+      },
+      {
+        "type": "h2",
+        "text": "Why is glass different from other partitions?"
+      },
+      {
+        "type": "p",
+        "text": "A gypsum or block partition can be broken up where it stands. A glass partition is a set of large, heavy panels held in frames or clamps, and it has to be taken apart in the reverse order of how it was installed. Toughened glass can shatter suddenly into small pieces if its edge is struck, so panels are supported, lifted and moved, never knocked out."
+      },
+      {
+        "type": "h2",
+        "text": "What does a glass partition usually include?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Glass panels, single or double glazed, sometimes with manifestation film or blinds",
+          "Head and floor tracks, or clamps and channels",
+          "Glass or framed doors, with hinges, floor springs, locks and handles",
+          "Access control readers, door contacts and their cabling",
+          "Sockets, switches and data points built into the framing"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ask an electrician or the access control provider to disconnect and make safe anything powered before dismantling starts."
+      },
+      {
+        "type": "h2",
+        "text": "Can the partition system be reused?"
+      },
+      {
+        "type": "p",
+        "text": "Sometimes. Demountable system partitions are designed to be taken down and reinstalled, and doors and hardware are often worth keeping. Careful dismantling to keep panels intact takes longer than removal for disposal, so decide before work starts what should be saved, labelled and stored, and where it will go."
+      },
+      {
+        "type": "h2",
+        "text": "Moving the glass safely"
+      },
+      {
+        "type": "p",
+        "text": "Large glass panels need enough people or lifting aids to carry them, a clear route, and protection for lifts, corridors and doors along the way. Plan whether panels will leave whole or be broken down safely in a controlled area. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "p",
+        "text": "Broken glass must be bagged or boxed so it cannot cut anyone handling the waste. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Do you need approval?"
+      },
+      {
+        "type": "p",
+        "text": "Often. If you rent, the landlord’s permission and any licences the authorities require come first ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 19). For offices larger than 100 square metres, Dubai Municipality requires a decoration works permit for decoration works ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)), and in Dubai Development Authority areas interior works go through DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs). Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) explains who has to agree."
+      },
+      {
+        "type": "p",
+        "text": "Glass doors are sometimes part of a fire exit route or have fire-rated frames. Check with building management before removing any door on an escape route."
+      },
+      {
+        "type": "h2",
+        "text": "What is left behind?"
+      },
+      {
+        "type": "p",
+        "text": "Head tracks leave fixings and a line in the ceiling; floor tracks leave fixings and a gap or a different finish in the flooring. Plan who makes these good and to what standard: see [making good after partition removal](/blog/making-good-after-partition-removal). For ceilings, see [ceiling and false ceiling removal](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Glass partition checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Landlord, building management and any permit approval in place",
+          "Power, data and access control disconnected and made safe",
+          "Decision on what is reused, labelled and stored",
+          "Route protected; enough people or lifting aids for each panel",
+          "Doors on escape routes checked with building management",
+          "Broken glass bagged safely; waste collection agreed",
+          "Making good of tracks and fixings agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the number of rooms or runs of glazing, and photos. For a whole office, see [office strip-out at lease end](/blog/office-strip-out-lease-end-dubai)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Article 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "mall-shop-strip-out-dubai",
     "title": "Shop strip-out in a Dubai mall: what to plan",
     "category": "Planning",
@@ -674,7 +1106,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "It depends on whether the partition was built before or after the floor finish. If it was built first, the flooring stops on each side and a bare strip is left between two floors. If it was built on top, you may find only fixing holes and marks."
+        "text": "It depends on whether the partition was built before or after the floor finish. If it was built first, the flooring stops on each side and a bare strip is left between two floors. If it was built on top, you may find only fixing holes and marks; glass partitions leave [track fixings](/blog/glass-office-partition-removal) and office carpet may need [replacing as a whole](/blog/office-carpet-vinyl-flooring-removal)."
       },
       {
         "type": "ul",
@@ -1058,7 +1490,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The exact order depends on the villa and the design, so treat this as a starting point to discuss with your contractor. For individual items, see [taking down a false ceiling](/blog/taking-down-a-false-ceiling) and [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation)."
+        "text": "The exact order depends on the villa and the design, so treat this as a starting point to discuss with your contractor. For individual items, see [taking down a false ceiling](/blog/taking-down-a-false-ceiling) and [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation); for the end of the job, see [handing over to the fit-out contractor](/blog/strip-out-handover-to-fit-out)."
       },
       {
         "type": "h2",
@@ -2521,7 +2953,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "What comes out, and what it is made of, is the biggest factor. Light materials such as gypsum partitions or grid ceilings come out faster than solid blockwork, marble laid on a thick bed, or concrete. Structural demolition needs more planning, more equipment and more safety measures than interior removal."
+        "text": "What comes out, and what it is made of, is the biggest factor. Light materials such as gypsum partitions, grid ceilings or [carpet](/blog/office-carpet-vinyl-flooring-removal) come out faster than solid blockwork, marble laid on a thick bed, or concrete. Structural demolition needs more planning, more equipment and more safety measures than interior removal."
       },
       {
         "type": "p",
@@ -3064,7 +3496,7 @@ export const posts: Post[] = [
           "Remove the sanitaryware.",
           "Take down the false ceiling, if it is part of the job.",
           "Remove the wall tiles, then the floor tiles, and the screed if agreed.",
-          "Clear the debris and leave the room clean and ready for the next trade."
+          "Clear the debris and leave the room clean and ready for the next trade: see [handing over to the fit-out contractor](/blog/strip-out-handover-to-fit-out)."
         ]
       },
       {
@@ -3192,9 +3624,9 @@ export const posts: Post[] = [
       {
         "type": "ul",
         "items": [
-          "Partitions, glass walls and doors added by the tenant: see [wall and partition demolition](/services/wall-and-partition-demolition)",
+          "Partitions, glass walls and doors added by the tenant: see [wall and partition demolition](/services/wall-and-partition-demolition) and [removing glass office partitions](/blog/glass-office-partition-removal)",
           "Ceilings or ceiling features added for the fit-out: see [ceiling and false ceiling removal](/services/ceiling-and-false-ceiling-removal)",
-          "Carpets, vinyl and other floor finishes",
+          "Carpets, vinyl and other floor finishes: see [removing office carpet and vinyl](/blog/office-carpet-vinyl-flooring-removal)",
           "Kitchens, joinery, built-in furniture and signage (see [removing a kitchen and built-in joinery](/blog/kitchen-and-joinery-removal-before-refit))",
           "Making good: filling, repairing and repainting surfaces"
         ]
@@ -5038,7 +5470,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "In areas regulated by the Dubai Development Authority (DDA), interior works go through DDA’s own [permits and NOCs](https://dda.gov.ae/en/planning-development/construction/permits-nocs). DDA’s fit-out permit is applied for by the contractor (checked December 2026)."
+        "text": "In areas regulated by the Dubai Development Authority (DDA), interior works go through DDA’s own [permits and NOCs](https://dda.gov.ae/en/planning-development/construction/permits-nocs). DDA’s fit-out permit is applied for by the contractor (checked December 2026). For glazed meeting rooms, see [removing glass office partitions](/blog/glass-office-partition-removal)."
       },
       {
         "type": "h2",
@@ -5542,7 +5974,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A strip-out removes what has been fitted inside a space: floor and wall finishes, [false ceilings](/blog/taking-down-a-false-ceiling), partitions, joinery and fittings. The building itself stays, including its columns, beams, slabs and structural walls. It is usually the first step before a refit, or before a space is [handed back at the end of a lease](/blog/office-strip-out-lease-end-dubai), whether an office or a [warehouse](/blog/warehouse-industrial-unit-strip-out-dubai). See our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+        "text": "A strip-out removes what has been fitted inside a space: floor and wall finishes, [false ceilings](/blog/taking-down-a-false-ceiling), partitions, joinery and fittings. The building itself stays, including its columns, beams, slabs and structural walls. It is usually the first step before a [refit](/blog/strip-out-handover-to-fit-out), or before a space is [handed back at the end of a lease](/blog/office-strip-out-lease-end-dubai), whether an office or a [warehouse](/blog/warehouse-industrial-unit-strip-out-dubai). See our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
       },
       {
         "type": "h2",
