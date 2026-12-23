@@ -4,6 +4,65 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-23 · I-39, I-40 and I-41 (new)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-39 | `/blog/non-structural-block-wall-removal` | `/media/contact.jpg` (also I-18) |
+| I-40 | `/blog/staying-at-home-during-renovation-removal-work` | `/media/blog-enquiry.jpg` (also E-1) |
+| I-41 | `/blog/gypsum-bulkhead-cove-ceiling-removal` | `/media/svc-ceiling.jpg` (also I-14, I-17) |
+
+### How these topics were chosen
+
+The owner again asked for three articles. Candidates were limited to work the service pages list as included (non-structural block walls; gypsum board ceilings; strip-outs) and checked against all 43 live articles. Partial tile removal was dropped because I-28 already covers it. These three are the thinnest yet:
+
+- **I-39:** overlaps I-1 (permission), I-10 (structure), I-31 (making good) and I-33 (openings) at the edges; its own content is the block-specific work (weight, dust, ties, debris volume, top-down removal).
+- **I-40:** the household's view; I-19 covers neighbours and common areas, I-32 owns "living in a villa during roof replacement".
+- **I-41:** what bulkheads and coves hide (AC units, drains, drivers) and the trades involved; E-6, I-24 and I-26 cover other ceiling scenarios.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-39 | I-40 | I-41 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos and structural wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 3 | 4 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 50 / 155 | 49 / 156 | 58 / 158 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-39 from I-10, I-31, I-33; I-40 from I-19, I-29, I-32; I-41 from E-6, I-24, I-26 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 104 static pages |
+| Smoke test (all 93 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-39 | I-40 | I-41 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 1 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 1 | 1 | 1 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **10** | **11** |
+
+All three are below the pass mark (12), mainly on unique intent; I-40 is also mostly practical know-how. Published at the owner's request.
+
+### Content pool
+
+Every included item on the service pages now has at least one article, and the remaining ideas either repeat live articles or need services the owner has not confirmed. Further articles of this kind are likely to dilute the site rather than add to it. Recommended instead: the `07` §1.3 service-page fixes (no service page links to any of the 46 articles yet), owner photos and experience for the articles below 12, and new topics from Search Console queries.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/non-structural-block-wall-removal https://dubaidemolitionwaste.com/blog/staying-at-home-during-renovation-removal-work https://dubaidemolitionwaste.com/blog/gypsum-bulkhead-cove-ceiling-removal`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+
+---
+
 ## 2026-12-22 · I-36, I-37 and I-38 (new)
 
 | ID | URL | Image (existing file reused) |

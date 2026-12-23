@@ -37,6 +37,410 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "gypsum-bulkhead-cove-ceiling-removal",
+    "title": "Removing gypsum bulkheads and cove ceilings: what to check",
+    "category": "Removal",
+    "excerpt": "Before a gypsum bulkhead or cove ceiling comes down: what it may be hiding, such as AC units, ducts, drains and lighting drivers, fire safety and making good.",
+    "answer": "Gypsum bulkheads and cove ceilings often exist to hide something: air-conditioning units and ducts, condensate drains, sprinkler pipes, cables, or the drivers for cove lighting. Before one is removed, find out what is inside, have the right trades disconnect or reroute it, and decide whether the services will be boxed in again, exposed or moved. Check the effect on fire-safety equipment, and plan how the flat ceiling will meet the walls once the feature has gone.",
+    "image": "/media/svc-ceiling.jpg",
+    "imageAlt": "Office ceiling partly removed, exposing pipes, ducts and cables above",
+    "publishedAt": "2026-12-23",
+    "relatedServices": [
+      "ceiling-and-false-ceiling-removal",
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, tenants and fit-out managers removing a gypsum bulkhead, a dropped ceiling section, a coffer or a cove lighting feature. It covers what these features usually hide, coordination with other trades, fire safety, permits and making good. For the removal itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "What do bulkheads and coves usually hide?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Air-conditioning units, such as fan coil or ducted units, and their ducts and diffusers",
+          "Condensate drain lines from the air-conditioning",
+          "Water, drainage or sprinkler pipes",
+          "Cable trays, wiring and data cabling",
+          "Drivers and transformers for cove and strip lighting"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Look through an access panel, or open a small inspection hole, before deciding. A bulkhead that hides an air-conditioning unit cannot simply be removed without a plan for the unit."
+      },
+      {
+        "type": "h2",
+        "text": "Who handles the services inside?"
+      },
+      {
+        "type": "p",
+        "text": "The right trades, before the gypsum comes down. An electrician makes lighting and cables safe, and the air-conditioning contractor disconnects, protects or relocates units, ducts and drain lines. Decide in advance whether services will be boxed in again, left exposed or moved elsewhere, because that changes the design and the cost."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment or office building, some pipes and ducts may serve other units and are common parts of the building ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 7). Ask building management before touching anything shared."
+      },
+      {
+        "type": "h2",
+        "text": "What about fire safety?"
+      },
+      {
+        "type": "p",
+        "text": "Sprinkler heads, smoke detectors and emergency lighting are sometimes fitted into bulkheads. Moving or removing them affects the building’s fire system, so involve building management and its fire-safety contractor first. Even offices and shops exempt from Dubai Municipality’s decoration works permit must still meet Civil Defence requirements ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html), Article 4)."
+      },
+      {
+        "type": "h2",
+        "text": "Does it need a permit?"
+      },
+      {
+        "type": "p",
+        "text": "For offices, shops and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)). In Dubai Development Authority areas, interior works go through DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs). In apartments, building management sets the procedure. See our guide to the [decoration works permit](/blog/decoration-works-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Making good after the feature comes down"
+      },
+      {
+        "type": "p",
+        "text": "Removing a bulkhead or cove leaves a step or gap where it met the main ceiling and the walls, and fixings in the slab. Plan whether the main ceiling is extended across, patched or replaced, and agree who does the finishing. For a full ceiling change, see [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling); for an open look, see [removing a false ceiling for an exposed ceiling](/blog/false-ceiling-removal-exposed-ceiling)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Bulkhead and cove checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Contents checked through an access panel or inspection hole",
+          "Lighting and cables made safe by an electrician",
+          "Air-conditioning units, ducts and drains disconnected or relocated",
+          "Fire-safety equipment handled with building management",
+          "Permit and building management approval checked",
+          "Ceiling junctions and finishing agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, photos of the bulkhead or cove, and anything you know about what is inside."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works, Article 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "staying-at-home-during-renovation-removal-work",
+    "title": "Staying at home during removal work: what to plan",
+    "category": "Planning",
+    "excerpt": "Can you stay at home while tiles, walls or a kitchen are removed? What to plan for dust, noise, utilities, children and pets, and when moving out is better.",
+    "answer": "You can often stay at home during smaller removal jobs, but it needs planning. The work area should be sealed off, with a safe route for the workers that the household does not share, and children and pets kept well away. Expect noise, dust, and days without a kitchen, a bathroom or some utilities. For a whole-home strip-out, long noisy work, or anyone in the household with breathing problems, moving out for the worst part is usually easier.",
+    "image": "/media/blog-enquiry.jpg",
+    "imageAlt": "Architectural floor plan and pencils on a concrete surface",
+    "publishedAt": "2026-12-23",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "floor-and-wall-tile-removal",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for households planning to live at home while tiles, walls, ceilings, a kitchen or a bathroom are removed. It covers whether staying is realistic, how to separate the work from daily life, and when it is better to move out. For the neighbours and common areas in an apartment building, see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
+      },
+      {
+        "type": "h2",
+        "text": "Is it realistic to stay?"
+      },
+      {
+        "type": "p",
+        "text": "It depends on the size of the job and the household. Staying usually works when:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Only one or two rooms are affected, and they can be closed off",
+          "There is still a working bathroom and somewhere to prepare food",
+          "The noisiest work lasts a few days, not weeks",
+          "No one at home is very young, elderly or sensitive to dust"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For a whole-home strip-out, see [villa strip-out before renovation](/blog/villa-strip-out-before-renovation): moving out for at least the removal stage is often simpler."
+      },
+      {
+        "type": "h2",
+        "text": "How do you keep the work separate from daily life?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Seal the work area with sheeting at doorways and keep its doors closed",
+          "Agree a route for workers and debris that the household does not use",
+          "Clear the work area and nearby rooms of furniture and belongings",
+          "Cover anything that stays nearby, and protect floors along the route",
+          "Agree with the contractor how air-conditioning in the work area is handled, so dust is not spread through the home"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dust and noise"
+      },
+      {
+        "type": "p",
+        "text": "Breaking tiles, block or screed is loud and dusty. Ask the contractor when the noisiest days will be, and plan to be out then if you can. Clean regularly outside the work area, and ventilate the home once the dusty work stops. If anyone has asthma or another breathing condition, take extra care to keep them away from dust."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Utilities, kitchen and bathroom"
+      },
+      {
+        "type": "p",
+        "text": "Water, power or gas may be off in parts of the home while work is under way, and a kitchen or bathroom may be out of use for days. Agree the dates in advance, keep at least one working bathroom if you are staying, and set up a temporary food area. See [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation) and [removing a kitchen and built-in joinery](/blog/kitchen-and-joinery-removal-before-refit)."
+      },
+      {
+        "type": "h2",
+        "text": "Children, pets and safety"
+      },
+      {
+        "type": "p",
+        "text": "A work area holds tools, broken material, cables and open floors. Keep children and pets out completely, and agree with the contractor that tools and debris never sit outside the work area. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "In an apartment: the building’s rules"
+      },
+      {
+        "type": "p",
+        "text": "Building management usually sets working hours, lift use and debris removal, and occupiers must follow the building’s rules ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 6). Those rules decide when the noisy work can happen, which in turn affects whether staying at home is practical."
+      },
+      {
+        "type": "h2",
+        "text": "Staying at home checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Scope small enough to close off; one bathroom and a food area still usable",
+          "Work area sealed; separate route for workers and debris",
+          "Noisiest days known in advance",
+          "Children, pets and anyone sensitive to dust kept away",
+          "Utility shut-off dates agreed",
+          "Building rules on hours and debris checked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For roof work, see [replacing a damaged concrete roof](/blog/replace-damaged-concrete-roof-dubai). Planning removal work at home? Call or WhatsApp us with the location, the rooms involved and whether you will be living there during the work."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 6 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "non-structural-block-wall-removal",
+    "title": "Removing a non-structural block wall: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before a non-structural block wall comes down: confirming it carries no load, permission, dust and noise, debris volume, ties and making good.",
+    "answer": "A non-structural block wall is heavier, dustier and noisier to remove than a gypsum partition, and it produces far more debris. Before it comes down, have it confirmed as non-structural, get the permissions, find any cables or pipes inside it, and check where it is tied into other walls or columns. Plan dust control, how the broken blockwork leaves the building, and how the floor, ceiling and neighbouring walls will be made good.",
+    "image": "/media/contact.jpg",
+    "imageAlt": "Bare concrete wall and floor lit by a band of sunlight",
+    "publishedAt": "2026-12-23",
+    "relatedServices": [
+      "wall-and-partition-demolition",
+      "interior-demolition-and-strip-out",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for apartment and villa owners, landlords and office managers removing an internal block wall that is not part of the structure. It covers how to be sure, permission, what makes block different from gypsum, and what to plan. For the work itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition), which includes internal block walls that are not part of the structure."
+      },
+      {
+        "type": "h2",
+        "text": "How do you know the block wall is not structural?"
+      },
+      {
+        "type": "p",
+        "text": "Only a structural engineer can confirm it, from the drawings and a site check. A block wall can look like a simple divider and still carry a slab or a beam, especially in villas. Do not rely on its thickness or on a contractor’s guess: see [is that wall load-bearing?](/blog/load-bearing-wall-dubai)"
+      },
+      {
+        "type": "p",
+        "text": "In an apartment building, the unit includes its non-load-bearing internal walls, while structural walls are common parts of the building ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Articles 7 and 9). That is why the engineer’s confirmation matters before any approval."
+      },
+      {
+        "type": "h2",
+        "text": "Whose permission do you need?"
+      },
+      {
+        "type": "p",
+        "text": "Even a non-structural wall usually needs agreement first. A tenant needs the landlord’s permission and any licences the authorities require ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 19), and building management will have its own procedure. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) treats modifications and demolition as construction works that need a permit (Articles 3 and 4). See [partition wall removal permission](/blog/partition-wall-removal-permission-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What makes block different from gypsum?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Weight: broken blockwork is heavy, so debris has to be bagged in manageable loads",
+          "Dust: breaking block and mortar produces much more dust than cutting board",
+          "Noise: removal is loud, so building rules on noisy-work hours matter",
+          "Debris volume: a single wall can fill many bags, which affects lift use and waste collection",
+          "Ties: block walls are often tied into neighbouring walls or columns, leaving more to repair"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What to check inside and around the wall"
+      },
+      {
+        "type": "p",
+        "text": "Block walls often carry cables, switches, sockets and sometimes pipes buried in chases. Have them located, disconnected and rerouted by the right trades before removal. Check what sits on or against the wall too: wall-hung units, tiling, skirting and anything fixed through it from the other side."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "How is a block wall taken down safely?"
+      },
+      {
+        "type": "p",
+        "text": "Usually from the top down, course by course, so that nothing falls unpredictably, with the floor protected and the area kept clear of other people. The junctions with the ceiling, neighbouring walls and columns are cut carefully to limit damage. Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Debris and making good"
+      },
+      {
+        "type": "p",
+        "text": "When the works finish, the contractor must remove the debris and construction waste (Local Order No. 3 of 1999, Article 24). Plan lift slots, how bags are carried out and when they are collected: see our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "p",
+        "text": "Removing a block wall leaves a strip of floor, scars on the ceiling and neighbouring walls, and a gap in the skirting. See [making good after partition removal](/blog/making-good-after-partition-removal). If you only need a doorway, see [making an opening in a wall](/blog/make-opening-in-wall-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Block wall checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Engineer’s written confirmation that the wall is not structural",
+          "Landlord, building management and any permit approval",
+          "Cables, pipes and fixings located and rerouted",
+          "Dust control and noisy-work hours agreed",
+          "Floor and route protected; debris bagged in manageable loads",
+          "Waste collection and making good agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the wall’s length and height, the engineer’s confirmation if you have it, and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 7 and 9 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Article 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16 and 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "strip-out-handover-to-fit-out",
     "title": "After the strip-out: handing over to the fit-out contractor",
     "category": "Planning",
@@ -781,7 +1185,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A block or brick wall cannot hold itself up over a gap, so the wall above the opening needs support, usually a lintel. Its size and bearing at each end depend on the opening and the wall, so have it specified rather than guessed. The wall is cut, the lintel is placed, and only then is the opening below taken out."
+        "text": "A block or brick wall cannot hold itself up over a gap, so the wall above the opening needs support, usually a lintel. Its size and bearing at each end depend on the opening and the wall, so have it specified rather than guessed. The wall is cut, the lintel is placed, and only then is the opening below taken out. To remove the whole wall instead, see [removing a non-structural block wall](/blog/non-structural-block-wall-removal)."
       },
       {
         "type": "h2",
@@ -962,7 +1366,7 @@ export const posts: Post[] = [
         "type": "ul",
         "items": [
           "The design for the new roof is finished, so the edges and supports left behind suit it",
-          "The rooms below are emptied, and people move out of the area the engineer identifies",
+          "The rooms below are emptied, and people move out of the area the engineer identifies (see [staying at home during removal work](/blog/staying-at-home-during-renovation-removal-work))",
           "Air-conditioning units, water tanks, solar panels and antennas are disconnected and moved by the right trades",
           "Cables and pipes in or under the slab are traced and isolated",
           "False ceilings and light fittings below are taken down if they are in the way",
@@ -1139,7 +1543,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Where the partition met another wall there will be a vertical scar, and the skirting will have a gap. A block partition that was tied into the next wall leaves more to repair than a gypsum one on a metal frame. Fresh paint over a patch rarely matches old paint, so allow for painting the full wall or ceiling, corner to corner."
+        "text": "Where the partition met another wall there will be a vertical scar, and the skirting will have a gap. A [block partition](/blog/non-structural-block-wall-removal) that was tied into the next wall leaves more to repair than a gypsum one on a metal frame. Fresh paint over a patch rarely matches old paint, so allow for painting the full wall or ceiling, corner to corner."
       },
       {
         "type": "h2",
@@ -1498,7 +1902,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A strip-out is noisy and dusty. Protect finishes that stay, keep dust inside the work area, and keep debris on your own plot so it does not spread to neighbouring villas or the street. Local Order No. (3) of 1999 deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16), and community rules often add working hours and access conditions."
+        "text": "A strip-out is noisy and dusty. Protect finishes that stay (and see [staying at home during removal work](/blog/staying-at-home-during-renovation-removal-work) if you plan to live there), keep dust inside the work area, and keep debris on your own plot so it does not spread to neighbouring villas or the street. Local Order No. (3) of 1999 deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16), and community rules often add working hours and access conditions."
       },
       {
         "type": "h2",
@@ -1857,7 +2261,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Replacing a ceiling before the leak is fixed only means doing it twice. Common sources are air-conditioning condensate drains and units, water and waste pipes, a bathroom or kitchen above, and in top-floor or villa ceilings, the roof."
+        "text": "Replacing a ceiling before the leak is fixed only means doing it twice. Common sources are air-conditioning condensate drains and units, often hidden in [bulkheads](/blog/gypsum-bulkhead-cove-ceiling-removal), water and waste pipes, a bathroom or kitchen above, and in top-floor or villa ceilings, the roof."
       },
       {
         "type": "p",
@@ -2129,7 +2533,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Ducts and diffusers that sat in the ceiling now hang in open space, so they may need rerouting, new diffusers or a different layout. Lights fixed into the ceiling grid need new fixings or track. And without ceiling tiles, hard surfaces reflect sound, so open ceilings can be noisy: plan acoustic treatment with your designer."
+        "text": "Ducts and diffusers that sat in the ceiling or in [bulkheads](/blog/gypsum-bulkhead-cove-ceiling-removal) now hang in open space, so they may need rerouting, new diffusers or a different layout. Lights fixed into the ceiling grid need new fixings or track. And without ceiling tiles, hard surfaces reflect sound, so open ceilings can be noisy: plan acoustic treatment with your designer."
       },
       {
         "type": "h2",
@@ -3218,7 +3622,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route. For shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai)."
+        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route. For shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai); for your own household, see [staying at home during removal work](/blog/staying-at-home-during-renovation-removal-work)."
       },
       {
         "type": "p",
@@ -4638,7 +5042,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Once an engineer has confirmed that a wall is a partition, removing it is usually simpler, but it still needs the right permissions: from the landlord if you rent, from the building management in a shared building, and sometimes a permit. Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) sets these out. For the repairs afterwards, see [making good after a partition is removed](/blog/making-good-after-partition-removal)."
+        "text": "Once an engineer has confirmed that a wall is a partition, removing it is usually simpler, but it still needs the right permissions: from the landlord if you rent, from the building management in a shared building, and sometimes a permit. Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) sets these out, and [removing a non-structural block wall](/blog/non-structural-block-wall-removal) covers the work itself. For the repairs afterwards, see [making good after a partition is removed](/blog/making-good-after-partition-removal)."
       },
       {
         "type": "h2",
@@ -6556,7 +6960,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If the ceiling is coming down because of a leak, see [removing a water-damaged false ceiling](/blog/water-damaged-false-ceiling-removal) first. Otherwise, mention anything you know about what sits above or in the ceiling: lighting, air-conditioning ducts and diffusers, cabling, and fire-safety equipment such as sprinklers and smoke detectors. Say whether any of it should stay in place."
+        "text": "If the ceiling is coming down because of a leak, see [removing a water-damaged false ceiling](/blog/water-damaged-false-ceiling-removal) first. Otherwise, mention anything you know about what sits above or in the ceiling, or inside [bulkheads and coves](/blog/gypsum-bulkhead-cove-ceiling-removal): lighting, air-conditioning ducts and diffusers, cabling, and fire-safety equipment such as sprinklers and smoke detectors. Say whether any of it should stay in place."
       },
       {
         "type": "h3",
