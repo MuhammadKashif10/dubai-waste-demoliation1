@@ -5,6 +5,8 @@ export type ServiceGroup = 'removal' | 'demolition' | 'waste';
 export type Service = {
   slug: string;
   name: string;
+  /** Optional shorter H1 (before " in Dubai") when the full name is too long. */
+  h1?: string;
   /** Short form for the <title> tag, kept under ~45 characters. */
   shortName: string;
   group: ServiceGroup;
@@ -64,6 +66,7 @@ export const services: Service[] = [
     body: [
       'Tile removal clears old floor and wall finishes so that a space can be retiled, refinished or reworked. It can cover a single room, such as a kitchen or bathroom, or a whole property.',
       'The scope is set by the project: some jobs remove every tile, others take out selected areas and leave the rest in place.',
+      'This service is removal only: it does not include laying new tiles, regrouting or tile repair. If you are deciding whether old tiles need to come out at all, see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over)',
     ],
     enquiry: [
       'Where the property is in Dubai',
@@ -87,12 +90,16 @@ export const services: Service[] = [
         "a": "It depends on the floor or wall area, the type of tile and how firmly it is bonded, access to the property, and whether the waste is collected. Send the rooms involved and a few photos by WhatsApp or through the form to get a price for your job."
       },
       {
+        "q": "Can new tiles go over the old ones?",
+        "a": "Sometimes, if the old tiles are firmly bonded, flat and dry and the new products allow it. Loose or hollow tiles, wet areas with doubtful waterproofing and height problems at doors usually mean removal. Our guide [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) explains how to decide."
+      },
+      {
         "q": "Can you remove only the floor tiles and keep the wall tiles?",
         "a": "Yes. Removal can be limited to floors, walls or specific rooms. Say clearly which areas stay so the scope is agreed before work starts."
       },
       {
         "q": "Do I need permission from my building to remove tiles?",
-        "a": "In most Dubai buildings and gated communities, building management or the community's facilities team must approve noisy works and sets the permitted working hours. Check their requirements early, because they usually affect the start date."
+        "a": "In most Dubai buildings and gated communities, building management or the community's facilities team must approve noisy works and sets the permitted working hours. Check their requirements early, because they usually affect the start date. See [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai)."
       },
       {
         "q": "Will the debris be taken away?",
@@ -105,10 +112,11 @@ export const services: Service[] = [
     name: 'Marble and granite removal',
     shortName: 'Marble and Granite Removal',
     group: 'removal',
-    summary: 'Removing marble and granite from floors, walls and other surfaces.',
+    summary: 'Removing marble and granite from floors, walls, stairs and other surfaces, in selected areas or throughout.',
     body: [
       'Natural stone is heavy and usually firmly bonded, so its removal is planned as a job in its own right. Marble and granite can be taken out of floors, walls, stairs and other surfaces.',
       'It is common to remove stone in some areas and keep it in others. Being clear about what stays makes the work easier to plan.',
+      'This service is about taking marble and granite out. Polishing or restoring stone is a different service, which we do not provide: see [before marble and granite come up](/blog/before-marble-and-granite-come-up) for when restoring may be the better option.',
     ],
     enquiry: [
       'Where the stone is and roughly how much of it there is',
@@ -130,6 +138,10 @@ export const services: Service[] = [
       {
         "q": "Is marble removal different from tile removal?",
         "a": "Usually, yes. Natural stone is thicker and heavier than most ceramic tiles and is often set in a heavier bed, so it takes more effort to lift and more care to move out of the building."
+      },
+      {
+        "q": "Can marble be removed from stairs and walls?",
+        "a": "Yes. Stair treads, risers and wall cladding come off differently from floor slabs and need more care per piece. See [removing marble from stairs and walls](/blog/marble-stair-and-wall-cladding-removal)."
       },
       {
         "q": "Can marble be removed from part of a floor only?",
@@ -154,6 +166,7 @@ export const services: Service[] = [
     body: [
       'Ceiling removal takes down suspended or false ceilings, and other ceiling finishes, to open up the space above or prepare for a new layout.',
       'It is often the first step of a wider refit and is frequently combined with partition demolition or a full strip-out.',
+      'This service is removal only: it does not include installing or repairing ceilings. For what to plan, see [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling).',
     ],
     enquiry: [
       'Where the property is in Dubai',
@@ -178,7 +191,11 @@ export const services: Service[] = [
       },
       {
         "q": "What about the lights, ducts and other services above the ceiling?",
-        "a": "Tell us what sits above the ceiling and whether any of it must stay or be made safe first. Electrical and mechanical isolation should be confirmed by the relevant contractor or building management before removal starts."
+        "a": "Tell us what sits above the ceiling and whether any of it must stay or be made safe first. Electrical and mechanical isolation should be confirmed by the relevant contractor or building management before removal starts. Bulkheads often hide air-conditioning units and drains: see [removing gypsum bulkheads and cove ceilings](/blog/gypsum-bulkhead-cove-ceiling-removal)."
+      },
+      {
+        "q": "What if the ceiling is water-damaged?",
+        "a": "Keep people away from any sagging area, have the electrics checked and find the leak before the ceiling is replaced. See [removing a water-damaged false ceiling](/blog/water-damaged-false-ceiling-removal)."
       },
       {
         "q": "Is ceiling removal noisy or dusty?",
@@ -219,7 +236,7 @@ export const services: Service[] = [
     faqs: [
       {
         "q": "Do I need approval to demolish a roof in Dubai?",
-        "a": "Structural work such as roof demolition normally needs approval from the relevant authority and, in a community, the master developer. The owner or main contractor is usually responsible for this. Have the approvals in hand before booking the work."
+        "a": "Yes. Roof demolition is construction work, and construction works need a permit under Local Order No. 3 of 1999. The permit comes from the authority that regulates the plot, and in a community the master developer may also need to approve it. See [the demolition permit in Dubai](/blog/demolition-permit-dubai) and [removing part of a roof for an extension](/blog/roof-removal-for-extension-dubai)."
       },
       {
         "q": "Can part of a roof be removed while the rest stays?",
@@ -260,11 +277,11 @@ export const services: Service[] = [
     faqs: [
       {
         "q": "How do I know if a wall is load-bearing?",
-        "a": "You cannot tell reliably by looking or knocking. If you are unsure, say so in your enquiry. A wall that is part of the structure should only come out after a structural engineer has assessed it and the required approvals are in place."
+        "a": "You cannot tell reliably by looking or knocking. If you are unsure, say so in your enquiry. A wall that is part of the structure should only come out after a structural engineer has assessed it and the required approvals are in place. See [is that wall load-bearing?](/blog/load-bearing-wall-dubai)"
       },
       {
         "q": "Do I need building management approval to remove a partition?",
-        "a": "In most Dubai buildings and communities, yes. Layout changes and noisy works generally need approval, and management sets the permitted working hours."
+        "a": "Usually, yes. Tenants need the landlord's permission first, building management sets its own procedure and working hours, and larger offices and shops may need a decoration works permit. See [partition wall removal permission](/blog/partition-wall-removal-permission-dubai)."
       },
       {
         "q": "Can a partition be removed in an office that is still in use?",
@@ -281,10 +298,11 @@ export const services: Service[] = [
     name: 'Interior demolition and strip-out',
     shortName: 'Interior Demolition and Strip-Out',
     group: 'demolition',
-    summary: 'Clearing an interior back to the level the next stage of work needs.',
+    summary: 'Clearing an interior back to the level the next stage of work needs, from a few elements to the whole space.',
     body: [
       'A strip-out removes what is inside a space so that it can be refitted, reconfigured or handed back. The extent is set by the project: it can be limited to a few elements or take in the whole interior.',
       'It is often paired with ceiling removal, wall and partition demolition, and construction waste collection.',
+      'For offices and shops at the end of a lease, the lease and the landlord’s handback requirements set the scope: see [office strip-out at lease end](/blog/office-strip-out-lease-end-dubai) and [shop strip-out in a Dubai mall](/blog/mall-shop-strip-out-dubai). Not sure whether you need a strip-out or demolition? See [strip-out or demolition](/blog/strip-out-or-demolition).',
     ],
     enquiry: [
       'Where the property is in Dubai, and what kind of property it is',
@@ -328,10 +346,11 @@ export const services: Service[] = [
     name: 'Partial and complete building demolition',
     shortName: 'Building Demolition',
     group: 'demolition',
-    summary: 'Demolishing part of a building, or the whole structure.',
+    summary: 'Demolishing part of a building, such as an extension, annex or wing, or the whole structure.',
     body: [
       'Building demolition covers taking down part of a structure, such as a wing or an extension, or the whole building.',
       'For partial demolition, the most useful detail is a clear description of what stays and what goes.',
+      'Demolition is construction work and needs a permit from the authority that regulates the plot, with utility NOCs and a method statement. See [the demolition permit in Dubai](/blog/demolition-permit-dubai) and [how villa demolition works, step by step](/blog/villa-demolition-process-dubai).',
     ],
     enquiry: [
       'Where the building is in Dubai',
@@ -352,11 +371,15 @@ export const services: Service[] = [
     faqs: [
       {
         "q": "What approvals are needed to demolish a building in Dubai?",
-        "a": "Building demolition requires a permit from the relevant authority, such as Dubai Municipality or the free zone or master developer authority for the area, and utility disconnections must be arranged first. The owner or their consultant normally obtains these, so confirm they are in place before booking."
+        "a": "Demolition needs a permit from the authority that regulates the plot, such as Dubai Municipality or the Dubai Development Authority (DDA), and utilities must be disconnected first. In DDA areas the contractor applies; elsewhere, confirm with the authority who submits. See [the demolition permit in Dubai](/blog/demolition-permit-dubai)."
       },
       {
         "q": "Can part of a building be demolished while the rest is occupied?",
         "a": "Sometimes. It depends on the structure and the site. Say whether the remaining part will be in use while the work is under way, as this affects the plan."
+      },
+      {
+        "q": "What happens if asbestos is suspected?",
+        "a": "Work in that area stops. Suspect material must not be disturbed until a specialist has surveyed it, and a specialist removes it. Dubai Municipality treats asbestos-containing construction materials as hazardous waste with its own transport permit."
       },
       {
         "q": "What should a demolition enquiry include?",
@@ -367,12 +390,14 @@ export const services: Service[] = [
   {
     slug: 'construction-waste-collection-transportation-disposal',
     name: 'Post-demolition construction waste collection, transportation and disposal',
+    h1: 'Construction waste collection and disposal',
     shortName: 'Construction Waste Collection and Disposal',
     group: 'waste',
     summary: 'Collecting the construction waste left after demolition, taking it off site and disposing of it.',
     body: [
       'Demolition and removal work produces construction waste. This service collects that waste, transports it away from the site and disposes of it.',
       'It can be arranged together with any of the removal or demolition services, so one enquiry covers both the work and what it leaves behind.',
+      'In Dubai, construction and demolition waste must be carried in covered vehicles registered to the carrier, and taken only to facilities designated by Dubai Municipality, with a weight receipt for each trip. Whoever carries your waste, ask for those receipts. For what to plan before work starts, see [planning for construction waste](/blog/planning-for-construction-waste).',
     ],
     enquiry: [
       'Where the site is in Dubai',

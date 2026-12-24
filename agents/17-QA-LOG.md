@@ -4,6 +4,44 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-24 · Service-page fixes (`07` §1.3), no new articles
+
+The owner was told that every topic tied to the services is covered and that further articles would score about 10/14, below the publish rule. Offered the `30-DAY-SEO-CONTENT-PLAN.md` §6 rule for spare slots (service-page improvements), the owner chose the service-page fixes.
+
+### Changes
+
+| Area | Change |
+| --- | --- |
+| Template | FAQ answers (`components/Blocks.tsx`) and service body text render `[text](link)` via `Inline`; new "Related guides" list on every service page (main service first, newest first, max 8); optional `h1` field on services |
+| Tiles | Disambiguation (removal only); FAQ "Can new tiles go over the old ones?" → I-7; building-approval FAQ → I-12 |
+| Marble | Disambiguation (polishing not offered) → E-3; FAQ on stairs and walls → I-23; summary lengthened (description 115 → 156) |
+| Ceilings | Disambiguation (removal only) → E-6; services FAQ → I-41; FAQ on water damage → I-26 |
+| Roof | Approval FAQ rewritten from O-5 (permit needed; no fees or timings) → I-2, I-9 |
+| Walls | Load-bearing FAQ → I-10; approval FAQ rewritten → I-1 |
+| Strip-out | Handback paragraph → I-6, I-35, E-2; summary lengthened (117 → 157) |
+| Building | Permit paragraph → I-2, I-3; permit FAQ corrected (DDA: contractor applies, O-2); asbestos safety FAQ (O-1 wording); summary lengthened (104 → 141) |
+| Waste | H1 shortened to "Construction waste collection and disposal in Dubai" (`08` §5); licensed-carrier paragraph (O-1, no business permit claim) → E-4 |
+
+### Checks
+
+| Check | Result |
+| --- | --- |
+| Typecheck, lint, build | ✓ (104 static pages) |
+| Smoke test (93 sitemap URLs) | 0 issues, 0 broken internal links, no duplicate titles or descriptions |
+| Service pages | No raw link markup in HTML; each links to 5–10 articles; descriptions 125–157 characters |
+| Mobile at 390 px (tiles, waste, strip-out) | No overflow, image loads, no console errors |
+| Desktop render of "Related guides" | Checked on the marble page |
+| Banned claims | None added; no new statement about the business's licences, permits or methods |
+
+### Post-publish actions (owner)
+
+- [ ] `npm run indexnow` (all sitemap URLs: the 8 service pages changed)
+- [ ] Search Console → URL Inspection → Request indexing for the 8 service pages
+- [ ] Drift check on the service pages: H1 change on the waste page is intended; titles and canonicals unchanged
+- [ ] Owner inputs listed in `07` §1.3 status note
+
+---
+
 ## 2026-12-23 · I-39, I-40 and I-41 (new)
 
 | ID | URL | Image (existing file reused) |

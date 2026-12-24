@@ -3,6 +3,7 @@ import Image from 'next/image';
 import type { Post } from '@/lib/posts';
 import type { Faq, Service } from '@/lib/services';
 import { site, telHref, whatsappHref } from '@/lib/site';
+import { Inline } from '@/components/RichText';
 
 export const PhoneIcon = () => (
   <svg className="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
@@ -92,7 +93,9 @@ export function FaqList({ faqs, headingId, heading = 'Frequently asked questions
         {faqs.map((f, i) => (
           <details key={f.q} open={i === 0}>
             <summary>{f.q}</summary>
-            <p>{f.a}</p>
+            <p>
+              <Inline text={f.a} />
+            </p>
           </details>
         ))}
       </div>

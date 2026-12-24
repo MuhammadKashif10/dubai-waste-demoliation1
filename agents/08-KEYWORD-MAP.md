@@ -103,7 +103,7 @@ Titles follow `pageMetadata` (the brand is appended when the total is 60 charact
 | `/blog` | Demolition and Removal Advice for Dubai Projects | (keep) | Blog | Demolition and removal guides for Dubai projects |
 | `/contact` | Contact: Call or WhatsApp +971 55 765 1866 | (keep) | Discuss a project | Contact us about a demolition or removal job |
 | `/services/partial-and-complete-building-demolition` | Building Demolition in Dubai | (keep) | Partial and complete building demolition in Dubai | (keep: 51 characters, acceptable) |
-| `/services/construction-waste-collection-transportation-disposal` | Construction Waste Collection and Disposal in Dubai | (keep) | Post-demolition construction waste collection, transportation and disposal in Dubai (84 characters) | Construction waste collection and disposal in Dubai |
+| `/services/construction-waste-collection-transportation-disposal` | Construction Waste Collection and Disposal in Dubai | (keep) | Post-demolition construction waste collection, transportation and disposal in Dubai (84 characters) | Construction waste collection and disposal in Dubai  **Implemented 2026-12-24** (`h1` field) |
 | 8 area pages containing "Dubai" | e.g. Demolition and Removal in Downtown Dubai, Dubai | e.g. Demolition and Removal in Downtown Dubai | e.g. Demolition and removal in Downtown Dubai | (keep) |
 
 **Meta descriptions below 120 or above 160 characters (crawl 2026-12-05, `16`)** [R]: rewrite to 120–160 characters, answer-first, with the call or WhatsApp number where natural.
@@ -118,9 +118,9 @@ Titles follow `pageMetadata` (the brand is appended when the total is 60 charact
 | `/blog/planning-for-construction-waste` | 102 |
 | `/blog/strip-out-or-demolition` | 114 |
 | `/blog/before-marble-and-granite-come-up` | 119 |
-| `/services/partial-and-complete-building-demolition` | 104 |
-| `/services/marble-and-granite-removal` | 115 |
-| `/services/interior-demolition-and-strip-out` | 117 |
+| `/services/partial-and-complete-building-demolition` | 104 → fixed 2026-12-24 (summary lengthened) |
+| `/services/marble-and-granite-removal` | 115 → fixed 2026-12-24 (summary lengthened) |
+| `/services/interior-demolition-and-strip-out` | 117 → fixed 2026-12-24 (summary lengthened) |
 
 Post descriptions are best rewritten during each post's update slot in the 30-day plan.
 

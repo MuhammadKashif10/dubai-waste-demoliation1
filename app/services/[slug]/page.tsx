@@ -7,6 +7,8 @@ import { getService, groups, services } from '@/lib/services';
 import { getArea, popularAreaSlugs } from '@/lib/areas';
 import { breadcrumbLd, pageMetadata, serviceLd } from '@/lib/seo';
 import { reviewedLabel, site } from '@/lib/site';
+import { posts } from '@/lib/posts';
+import { Inline } from '@/components/RichText';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -38,6 +40,11 @@ export default async function ServicePage({ params }: Props) {
   const popular = popularAreaSlugs.map(getArea).filter((x): x is NonNullable<typeof x> => Boolean(x));
   const path = `/services/${s.slug}`;
   const waMessage = `Hello, I'd like to ask about ${s.name.toLowerCase()} in Dubai.`;
+  // Articles whose main service is this one, newest first; topped up with articles that list it as a related service.
+  const byDate = (a: (typeof posts)[number], b: (typeof posts)[number]) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? '');
+  const primary = posts.filter((p) => p.relatedServices[0] === s.slug).sort(byDate);
+  const secondary = posts.filter((p) => p.relatedServices[0] !== s.slug && p.relatedServices.includes(s.slug)).sort(byDate);
+  const guides = [...primary, ...secondary].slice(0, 8);
 
   return (
     <main className="ruled">
@@ -61,7 +68,7 @@ export default async function ServicePage({ params }: Props) {
               {group.label}
             </p>
             <h1 className="disp h-l" style={{ maxWidth: '12em' }}>
-              {s.name} in Dubai
+              {s.h1 ?? s.name} in Dubai
             </h1>
             <p className="answer" style={{ marginTop: 32 }}>
               {s.answer}
@@ -73,7 +80,9 @@ export default async function ServicePage({ params }: Props) {
             <div className="prose" style={{ marginTop: 24 }}>
               <h2>What does {s.shortName.toLowerCase()} involve?</h2>
               {s.body.map((p, i) => (
-                <p key={i}>{p}</p>
+                <p key={i}>
+                  <Inline text={p} />
+                </p>
               ))}
               <h2>What can be included in the job?</h2>
             </div>
@@ -96,6 +105,32 @@ export default async function ServicePage({ params }: Props) {
             <div style={{ marginTop: 64 }}>
               <FaqList faqs={s.faqs} headingId="faq-h" heading={`${s.shortName}: common questions`} />
             </div>
+            {guides.length > 0 && (
+              <nav aria-labelledby="guides-h" style={{ marginTop: 64 }}>
+                <h2 id="guides-h" className="disp h-s" style={{ marginBottom: 16 }}>
+                  Related guides
+                </h2>
+                <ul className="list closed">
+                  {guides.map((g) => (
+                    <li key={g.slug}>
+                      <Link className="plain" href={`/blog/${g.slug}`} style={{ padding: '16px 0', display: 'block' }}>
+                        <span className="t" style={{ fontWeight: 600, fontSize: 18 }}>
+                          {g.title}
+                        </span>
+                        <span className="muted" style={{ display: 'block', marginTop: 4, fontSize: 16 }}>
+                          {g.excerpt}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                <p style={{ marginTop: 16 }}>
+                  <Link href="/blog" style={{ fontWeight: 600 }}>
+                    All guides
+                  </Link>
+                </p>
+              </nav>
+            )}
             <p className="small muted" style={{ marginTop: 40 }}>
               Last reviewed {reviewedLabel}
             </p>
