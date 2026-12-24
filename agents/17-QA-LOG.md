@@ -4,6 +4,57 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-24 (second release) · I-42, I-43 and I-44 (new, below the pass mark)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-42 | `/blog/adding-a-floor-to-a-villa-roof-works-dubai` | `/media/svc-roof.jpg` (also I-9, I-13) |
+| I-43 | `/blog/building-demolition-process-dubai` | `/media/svc-building.jpg` (also I-2, I-22) |
+| I-44 | `/blog/gypsum-partition-removal-planning` | `/media/svc-partition.jpg` (also I-1, I-36) |
+
+### Owner decision
+
+After the service-page fixes the same day, the owner asked for "the three articles": the three candidates offered earlier (extra floor, multi-storey building demolition, gypsum partitions), each described as about 10/14 and overlapping live pages. Written within confirmed services (roof demolition "ahead of an extra storey"; building demolition; gypsum and drywall partitions). They appear automatically in the service pages' "Related guides" lists.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-42 | I-43 | I-44 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | I-43 and I-44 avoid service keywords |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos and structural wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 4 | 2 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | One I-43 paragraph merged in QA |
+| Title ≤ 60; description 120–160 | 50 / 159 | 50 / 159 | 43 / 158 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-42 from I-9, I-18, I-32; I-43 from I-2, I-3, I-25; I-44 from I-1, I-31, I-39 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 107 static pages |
+| Smoke test (all 96 sitemap URLs) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-42 | I-43 | I-44 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 1 | 1 | 1 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **11** | **11** |
+
+All three are below the pass mark on unique intent. Watch I-43 against I-3 and the building demolition service page, and I-44 against the wall service page (`13` §7).
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/adding-a-floor-to-a-villa-roof-works-dubai https://dubaidemolitionwaste.com/blog/building-demolition-process-dubai https://dubaidemolitionwaste.com/blog/gypsum-partition-removal-planning`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+
+---
+
 ## 2026-12-24 · Service-page fixes (`07` §1.3), no new articles
 
 The owner was told that every topic tied to the services is covered and that further articles would score about 10/14, below the publish rule. Offered the `30-DAY-SEO-CONTENT-PLAN.md` §6 rule for spare slots (service-page improvements), the owner chose the service-page fixes.
