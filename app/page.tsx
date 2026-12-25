@@ -11,8 +11,9 @@ import { posts } from '@/lib/posts';
 import { itemListLd, pageMetadata } from '@/lib/seo';
 import { site } from '@/lib/site';
 
-const homeTitle = `Demolition and Waste Services in Dubai | ${site.name}`;
-const homeDescription = `Tile, marble and ceiling removal, strip-outs, wall, roof and building demolition, and construction waste collection across Dubai. Call or WhatsApp ${site.phone}.`;
+// Title and H1 per agents/08 §5 (changed 2026-12-25; compare Search Console impressions after about 8 weeks, revert if no gain).
+const homeTitle = 'Demolition Company in Dubai: Removal, Demolition and Waste';
+const homeDescription = `Tile, marble and ceiling removal, strip-outs, wall, roof and building demolition, and construction waste collection in Dubai. Call or WhatsApp ${site.phone}.`;
 
 // `absolute` stops the layout's title template from adding the brand a second time.
 export const metadata: Metadata = {
@@ -44,8 +45,8 @@ export default function HomePage() {
       <section aria-labelledby="hero-h" style={{ overflow: 'hidden' }}>
         <div className="wrap grid">
           <div className="tf hero-copy" style={{ gridColumn: '1 / span 7' }}>
-            <h1 id="hero-h" className="disp h-xl" style={{ maxWidth: '9em' }}>
-              Demolition and waste services in Dubai
+            <h1 id="hero-h" className="disp h-l" style={{ maxWidth: '13em' }}>
+              Demolition company in Dubai for removal, demolition and waste
             </h1>
             <p className="lead" style={{ marginTop: 32 }}>
               Tile, marble and ceiling removal, interior strip-outs, wall, roof and building demolition, and collection of the construction waste once the work is done, for apartments, villas, offices and commercial buildings across Dubai.

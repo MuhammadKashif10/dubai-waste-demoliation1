@@ -4,6 +4,38 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-25 · Main-page titles and H1s (`08` §5), no new articles
+
+The owner was told no distinct article topics remain and offered the unfinished `08` §5 page fixes; the owner chose them.
+
+| Page | Title | H1 | Description |
+| --- | --- | --- | --- |
+| `/` | "Demolition Company in Dubai: Removal, Demolition and Waste" (58) | "Demolition company in Dubai for removal, demolition and waste" | 164 → 160 |
+| `/about` | "About Dubai Demolition Waste" (absolute, no duplicate brand) | "About Dubai Demolition Waste" | 163 → 159 |
+| `/blog` | unchanged | "Demolition and removal guides for Dubai projects" | unchanged (127) |
+| `/contact` | unchanged | "Contact us about a demolition or removal job" | unchanged (150) |
+
+Design: the home and blog H1s moved from `h-xl` to `h-l` (the size service pages use) after a screenshot showed the home H1 at six lines on desktop, pushing the call buttons below the fold. After the change the call button sits at 705 px (1440 × 900) and 618 px (390 × 844).
+
+### Checks
+
+| Check | Result |
+| --- | --- |
+| Typecheck, lint, build | ✓ (107 static pages) |
+| Smoke test (96 sitemap URLs) | 0 issues, 0 broken internal links, no duplicate titles or descriptions |
+| Mobile at 390 px (`/`, `/about`, `/blog`, `/contact`) | No overflow, no console errors. The contact image is hidden on mobile by design (`m-hide`) |
+| Desktop screenshots (`/`, `/blog`) | Checked |
+
+**Test-environment note:** a leftover `next-server` process from an earlier check was still serving an old build and briefly showed a duplicated About title. Clean-up now kills `next-server` as well as `next start` before each smoke test.
+
+### Post-publish actions (owner)
+
+- [ ] `npm run indexnow` (home, about, blog and contact changed)
+- [ ] Search Console → URL Inspection → Request indexing for `/`
+- [ ] Around 2027-02-19: compare `/` impressions and CTR before and after the title change; revert if no gain (`08` §5)
+
+---
+
 ## 2026-12-24 (second release) · I-42, I-43 and I-44 (new, below the pass mark)
 
 | ID | URL | Image (existing file reused) |

@@ -41,7 +41,7 @@ export default function ContactPage() {
         <div className="wrap grid" style={{ rowGap: 48 }}>
           <div className="tf" style={{ gridColumn: '1 / span 5' }}>
             <h1 id="ct-h" className="disp h-l">
-              Discuss a project
+              Contact us about a demolition or removal job
             </h1>
             <p style={{ marginTop: 28, fontSize: 20, maxWidth: '24em' }}>
               The quickest way to reach us is by phone or WhatsApp. Photos of the job on WhatsApp help us understand it straight away.

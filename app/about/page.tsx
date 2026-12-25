@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import JsonLd from '@/components/JsonLd';
@@ -7,12 +8,16 @@ import { breadcrumbLd, pageMetadata } from '@/lib/seo';
 import { site, telHref } from '@/lib/site';
 import { areaGroups } from '@/lib/areas';
 
-export const metadata = pageMetadata({
-  title: 'About Us',
-  description: `${site.name} handles demolition, removal and construction waste across Dubai, from single finishes to whole buildings. Call or WhatsApp ${site.phone}.`,
-  path: '/about',
-  image: '/media/about-portrait.jpg',
-});
+// `absolute`: the title already contains the brand, so the layout template must not add it again.
+export const metadata: Metadata = {
+  ...pageMetadata({
+    title: `About ${site.name}`,
+    description: `${site.name} handles demolition, removal and construction waste in Dubai, from single finishes to whole buildings. Call or WhatsApp ${site.phone}.`,
+    path: '/about',
+    image: '/media/about-portrait.jpg',
+  }),
+  title: { absolute: `About ${site.name}` },
+};
 
 export default function AboutPage() {
   return (
@@ -33,7 +38,7 @@ export default function AboutPage() {
         <div className="wrap grid" style={{ rowGap: 48 }}>
           <div className="tf" style={{ gridColumn: '1 / span 4' }}>
             <h1 id="ab-h" className="disp h-xl">
-              About
+              About {site.name}
             </h1>
             <Image className="ph r-4-5 t-wide m-wide" src="/media/about-portrait.jpg" alt="Tall concrete interior with a double-height window and soft daylight" width={896} height={1200} sizes="(max-width: 1023px) 100vw, 30vw" priority style={{ marginTop: 48 }} />
           </div>

@@ -36,8 +36,8 @@ export default function BlogPage() {
       </div>
       <section className="sec" aria-labelledby="bl-h" style={{ paddingTop: 72, paddingBottom: 56 }}>
         <div className="wrap grid" style={{ rowGap: 24, alignItems: 'end' }}>
-          <h1 id="bl-h" className="disp h-xl tf" style={{ gridColumn: '1 / span 6' }}>
-            Blog
+          <h1 id="bl-h" className="disp h-l tf" style={{ gridColumn: '1 / span 6' }}>
+            Demolition and removal guides for Dubai projects
           </h1>
           <p className="tf" style={{ gridColumn: '7 / span 5', fontSize: 20 }}>
             Practical notes on demolition, removal and construction waste, written to help you plan a job and describe it clearly.

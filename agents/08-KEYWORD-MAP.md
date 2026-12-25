@@ -94,7 +94,9 @@ _Created 2026-12-05. The single source of truth for which URL targets which keyw
 
 I-8 (`marble removal or polishing`) was merged into `/blog/before-marble-and-granite-come-up` on 2026-12-05 (rule in `14` §3); its keywords are now secondaries of that post (§3). I-10 to I-21 were added on 2026-12-05 with the 30-day plan (`30-DAY-SEO-CONTENT-PLAN.md`).
 
-## 5. Recommended title and H1 changes (not implemented)
+## 5. Recommended title and H1 changes
+
+**Status (2026-12-25):** implemented for `/` (title, H1, description trimmed to 160), `/about` (title "About Dubai Demolition Waste" without a duplicated brand suffix, H1, description trimmed to 159), `/blog` (H1) and `/contact` (H1). The waste service H1 was done on 2026-12-24. Home and blog H1s use the `h-l` size so the home hero's call buttons stay above the fold. **Home title test:** review Search Console impressions and CTR for `/` around 2027-02-19 (8 weeks); revert if the "company" wording shows no gain.
 
 Titles follow `pageMetadata` (the brand is appended when the total is 60 characters or fewer). Lengths below are estimates before the brand suffix.
 
