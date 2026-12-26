@@ -4,6 +4,59 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-26 · I-45, I-46 and I-47 (new, below the pass mark)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-45 | `/blog/tile-and-grid-ceiling-removal-planning` | `/media/blog-ceiling.jpg` (also E-6, I-26) |
+| I-46 | `/blog/skirting-and-threshold-removal` | `/media/home-removal.jpg` (also I-11, I-23) |
+| I-47 | `/blog/industrial-building-demolition-planning-dubai` | `/media/home-demolition.jpg` (also I-4, I-20, I-34) |
+
+### Owner decision
+
+All planned work was complete (articles, service-page fixes, main-page fixes). The owner was offered "pause (recommended)" or "three articles anyway", described as about 10/14, near-duplicates and below the publish rule, and chose three articles anyway. Topics stay within confirmed service inclusions (tile-and-grid ceilings; skirting tiles and thresholds; building demolition), and avoid the service-page secondaries "suspended ceiling removal", "grid ceiling removal office" and "warehouse demolition".
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-45 | I-46 | I-47 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 3 | 3 | 2 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | One I-47 paragraph tightened in QA (duplicate reference removed) |
+| Title ≤ 60; description 120–160 | 48 / 157 | 46 / 160 | 58 / 155 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-45 from E-6, I-24, I-41; I-46 from I-7, E-3, I-31; I-47 from I-16, I-34, I-43 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 110 static pages |
+| Smoke test (all 99 sitemap URLs, clean server) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-45 | I-46 | I-47 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 1 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 1 | 1 | 1 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **10** | **11** |
+
+### Watch list (`13` §7), now 9 pages
+
+I-34 vs I-6; I-35 vs strip-out service; I-36 vs wall service; I-37 vs strip-out service; I-43 vs I-3 and building service; I-44 vs wall service; **I-45 vs ceiling service and E-6; I-46 vs I-7; I-47 vs I-34, I-43 and building service.** Check Search Console at week 4–8; sharpen or merge (with a 301) where two URLs share the same queries.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/tile-and-grid-ceiling-removal-planning https://dubaidemolitionwaste.com/blog/skirting-and-threshold-removal https://dubaidemolitionwaste.com/blog/industrial-building-demolition-planning-dubai`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+
+---
+
 ## 2026-12-25 · Main-page titles and H1s (`08` §5), no new articles
 
 The owner was told no distinct article topics remain and offered the unfinished `08` §5 page fixes; the owner chose them.

@@ -37,6 +37,393 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "industrial-building-demolition-planning-dubai",
+    "title": "Planning the demolition of an industrial building in Dubai",
+    "category": "Demolition",
+    "excerpt": "What is different about demolishing a warehouse, factory or workshop in Dubai: steel frames, roof and wall sheeting, contamination, services and the steps.",
+    "answer": "Demolishing a warehouse, factory or workshop in Dubai follows the same permit route as any building, but the building itself is different: usually a steel or concrete frame with large spans, metal or older sheeting on the roof and walls, heavy power and process services, and sometimes contamination from oils or chemicals. Plan a survey for hazardous materials and contamination, the order in which the frame and sheeting come down, and how mixed metal and concrete waste will be separated and removed.",
+    "image": "/media/home-demolition.jpg",
+    "imageAlt": "Large, empty industrial interior with concrete columns, steel-framed windows and overhead cable trays",
+    "publishedAt": "2026-12-26",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "roof-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners and developers planning to demolish a warehouse, factory or workshop in Dubai, usually to redevelop the plot. It covers what makes industrial buildings different and the usual steps. For clearing a unit at the end of a lease instead, see [warehouse and industrial unit strip-out](/blog/warehouse-industrial-unit-strip-out-dubai). For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "What is different about an industrial building?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Structure: often a steel portal frame or a concrete frame with large spans and few internal walls",
+          "Envelope: metal cladding and roof sheeting, sometimes older sheeting that needs checking",
+          "Services: heavy power supplies, gas, compressed air and process pipework",
+          "Contents: mezzanines, racking, cranes and machinery bases",
+          "Contamination: possible oil, fuel or chemical residues in floors, drains and tanks"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Permit and approvals"
+      },
+      {
+        "type": "p",
+        "text": "Demolition is construction work and needs a permit ([Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), Articles 3 and 4). For mechanical demolition in Dubai Development Authority areas, the [demolition permit](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit) asks for a hoarding layout, a method statement, a neighbour impact study and NOCs from DEWA and the telecom provider (checked December 2026). See the [demolition permit in Dubai](/blog/demolition-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Survey for hazardous materials and contamination"
+      },
+      {
+        "type": "p",
+        "text": "Before anything is removed, survey the building and the ground floor slab, drains and tanks for anything hazardous, because Dubai Municipality’s [guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) treat hazardous construction waste separately. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Services and contents first"
+      },
+      {
+        "type": "p",
+        "text": "Every service is isolated and disconnected before demolition, including high-power supplies and any gas: see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai). Machinery, racking and mezzanines are cleared before the structure comes down, by whoever is competent to dismantle them."
+      },
+      {
+        "type": "h2",
+        "text": "Taking down the frame and sheeting"
+      },
+      {
+        "type": "p",
+        "text": "Sheeting usually comes off before the frame, and the frame comes down in the sequence set in the method statement, so that large spans do not collapse unpredictably. Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). See [demolition method statement in Dubai](/blog/demolition-method-statement-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Waste: steel, concrete and sheeting"
+      },
+      {
+        "type": "p",
+        "text": "Industrial demolition produces large volumes of steel, concrete and cladding. Dubai’s waste management law lets Dubai Municipality require waste to be segregated or sorted ([Law No. (18) of 2024](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html), Article 16), and requires temporary fences around demolition sites (Article 7). Plan loading space, vehicle access and the weight receipts the guidelines require for each trip. See [planning for construction waste](/blog/planning-for-construction-waste)."
+      },
+      {
+        "type": "h2",
+        "text": "Industrial demolition steps"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Confirm the authority and get the demolition permit and NOCs",
+          "Survey for hazardous materials and contamination",
+          "Disconnect all services, including high-power supplies and gas",
+          "Clear machinery, racking and mezzanines",
+          "Put up hoarding and set out loading and access",
+          "Remove sheeting, then demolish the frame in the approved sequence",
+          "Remove the floor slab and foundations if agreed",
+          "Clear the site with waste receipts kept"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For multi-storey buildings, see [how a multi-storey building is demolished](/blog/building-demolition-process-dubai). Call or WhatsApp us with the location, the building size and type, and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16 and 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Demolition Permit",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (18) of 2024 Regulating Waste Management in Dubai, Articles 7 and 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "skirting-and-threshold-removal",
+    "title": "Removing skirting and thresholds: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before tiled skirting, stone skirting or marble thresholds come out: damage to walls and door frames, floor heights, bathroom thresholds and order.",
+    "answer": "Skirting and thresholds are small, but they sit where floors meet walls and doorways, so removing them affects more than it seems. Tiled or stone skirting is bonded to the wall and can take plaster with it; thresholds set the level change between rooms and, at bathrooms, help keep water in. Plan the order with the floor removal, protect door frames, and agree the new floor heights before the thresholds come up, so doors still open and water stays where it should.",
+    "image": "/media/home-removal.jpg",
+    "imageAlt": "Polished white marble ending at a strip of bare, scored screed",
+    "publishedAt": "2026-12-26",
+    "relatedServices": [
+      "floor-and-wall-tile-removal",
+      "marble-and-granite-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, landlords and fit-out managers replacing floors, or just the skirting and thresholds. It covers what these details do, what removal can damage, and how to plan around them. For the work itself, see our [floor and wall tile removal service](/services/floor-and-wall-tile-removal) and [marble and granite removal service](/services/marble-and-granite-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "What do skirting and thresholds do?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Skirting covers the joint between floor and wall and protects the base of the wall",
+          "Thresholds finish the floor at doorways and handle any change in level between rooms",
+          "At bathrooms and wet areas, a threshold or upstand helps keep water from flowing into the next room"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What can removal damage?"
+      },
+      {
+        "type": "p",
+        "text": "Tiled and stone skirting is bonded to the wall with adhesive or mortar, so lifting it often pulls off some plaster or render behind it. Thresholds sit tight against door frames and linings, which can be scratched or split. Agree in advance who makes good the wall and frames, and to what standard: see [making good after partition removal](/blog/making-good-after-partition-removal) for similar repairs."
+      },
+      {
+        "type": "h2",
+        "text": "When should they come out?"
+      },
+      {
+        "type": "p",
+        "text": "Usually with the floor, because the skirting often sits on the floor finish and the threshold is part of it. If only the skirting is being replaced, the edge of the floor needs protecting. If the floor is staying, take extra care where a threshold meets it, because the edge of the remaining tile or stone can chip."
+      },
+      {
+        "type": "h2",
+        "text": "Plan the new floor height first"
+      },
+      {
+        "type": "p",
+        "text": "The new floor may be higher or lower than the old one. That decides how the new thresholds work, whether doors need trimming, and whether the level change between rooms stays acceptable. See [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) for how floor height changes."
+      },
+      {
+        "type": "h2",
+        "text": "Bathroom and balcony thresholds"
+      },
+      {
+        "type": "p",
+        "text": "Thresholds at bathrooms, showers and balconies are part of keeping water in, together with the waterproofing below. Removing one can disturb the waterproofing at the doorway. Plan for the waterproofing to be renewed there with the new floor: see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation) and [balcony and terrace tile removal](/blog/balcony-terrace-tile-removal)."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment, tell building management about work that could affect waterproofing, because a leak can reach the unit below ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 6: occupiers follow the building’s rules)."
+      },
+      {
+        "type": "h2",
+        "text": "Marble and stone details"
+      },
+      {
+        "type": "p",
+        "text": "Marble thresholds, stone skirting and window sills are heavier and more brittle than tile. They need care to lift without cracking the stone that stays next to them. For stone on stairs and walls, see [removing marble from stairs and walls](/blog/marble-stair-and-wall-cladding-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Skirting and threshold checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Every skirting run and threshold listed, room by room",
+          "New floor heights agreed before thresholds come up",
+          "Door frames and remaining floors protected",
+          "Making good of walls and frames agreed",
+          "Waterproofing at wet-area thresholds planned with the new floor",
+          "Waste collection agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the rooms involved and photos of the skirting and thresholds."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 6 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tile-and-grid-ceiling-removal-planning",
+    "title": "Taking out a tile-and-grid ceiling: what to plan",
+    "category": "Removal",
+    "excerpt": "What is in a tile-and-grid ceiling and what to plan before it comes out: lights, diffusers and fire equipment in the grid, the order of work, reuse and dust.",
+    "answer": "A tile-and-grid ceiling is made of lay-in tiles sitting in a metal grid hung from the slab on wires, with lights, air-conditioning diffusers, sprinklers, detectors and speakers set into it. It comes out in reverse: tiles first, then the fittings by the right trades, then the grid, wall angle and hangers. Plan who disconnects each fitting, whether any tiles or grid are being kept, how the dust that has gathered above the tiles is contained, and whether fire-safety equipment must stay working.",
+    "image": "/media/blog-ceiling.jpg",
+    "imageAlt": "Exposed concrete ceiling slab with part of a suspended ceiling grid still in place",
+    "publishedAt": "2026-12-26",
+    "relatedServices": [
+      "ceiling-and-false-ceiling-removal",
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for office tenants, facility managers and shop owners taking out a lay-in tile ceiling, often called a grid or suspended ceiling. It covers what the ceiling is made of, what sits in it, the order of work and what to agree. For the work itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "What is a tile-and-grid ceiling made of?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lay-in ceiling tiles, often mineral fibre or metal",
+          "Main runners and cross tees that form the grid",
+          "Wall angle around the edges of the room",
+          "Hanger wires or rods fixed to the slab above"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Lights, air-conditioning diffusers and grilles, sprinkler heads, smoke detectors, speakers and access panels are set into the grid or rest in it."
+      },
+      {
+        "type": "h2",
+        "text": "In what order does it come out?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Disconnect and make safe the lights, diffusers and other fittings, by the right trades",
+          "Lift out the tiles, area by area",
+          "Remove the fittings that sat in the grid",
+          "Take down the grid, then the wall angle",
+          "Remove the hangers and fixings, if agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sprinklers and detectors are part of the building’s fire system. Agree with building management and its fire-safety contractor how they are handled before any tiles come down. For the services above, see [removing gypsum bulkheads and cove ceilings](/blog/gypsum-bulkhead-cove-ceiling-removal) and [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Can the tiles or grid be reused?"
+      },
+      {
+        "type": "p",
+        "text": "Sometimes, if they are in good condition and the new design uses the same system and module size. Reuse means lifting tiles carefully, keeping them clean and dry, and storing them flat. Decide before work starts, because careful removal takes longer than removal for disposal."
+      },
+      {
+        "type": "h2",
+        "text": "Dust and older ceilings"
+      },
+      {
+        "type": "p",
+        "text": "Years of dust settle on top of ceiling tiles, and it falls as soon as they are lifted. Seal the work area, protect anything that stays, and clean as you go. In occupied buildings, see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
+      },
+      {
+        "type": "p",
+        "text": "Older ceiling tiles and the materials above them can need checking before they are disturbed. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Removing part of a grid ceiling"
+      },
+      {
+        "type": "p",
+        "text": "Partial removal is common when one area of an office is refitted. Mark where removal stops, and agree how the cut edge of the grid will be supported and finished so the remaining ceiling stays level. For other partial jobs, see [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling)."
+      },
+      {
+        "type": "h2",
+        "text": "Does it need approval?"
+      },
+      {
+        "type": "p",
+        "text": "For offices, shops and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)); in Dubai Development Authority areas, interior works go through DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs). Building management also sets working hours and lift use. See our guide to the [decoration works permit](/blog/decoration-works-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Grid ceiling checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lights, diffusers and other fittings disconnected by the right trades",
+          "Sprinklers and detectors handled with building management",
+          "Decision on reuse of tiles or grid",
+          "Work area sealed against dust",
+          "Edge of any remaining ceiling supported and finished",
+          "Permit and building approval checked; waste collection agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ceiling tiles and grid are light but bulky waste: see our [construction waste collection service](/services/construction-waste-collection-transportation-disposal). Call or WhatsApp us with the location, the ceiling area and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "gypsum-partition-removal-planning",
     "title": "Taking out a gypsum partition: what to plan",
     "category": "Removal",
@@ -270,7 +657,7 @@ export const posts: Post[] = [
           "Tenancies: several leases, each with its own notice",
           "Height: more protection for pavements, roads and the facade",
           "Neighbours: buildings are often closer, so the impact study matters more",
-          "Volume: far more waste, so loading and vehicle access need planning",
+          "Volume: far more waste, so loading and vehicle access need planning (for warehouses, see [industrial building demolition](/blog/industrial-building-demolition-planning-dubai))",
           "Programme: more floors to strip and a longer structural phase"
         ]
       },
@@ -503,7 +890,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Look through an access panel, or open a small inspection hole, before deciding. A bulkhead that hides an air-conditioning unit cannot simply be removed without a plan for the unit."
+        "text": "Look through an access panel, or open a small inspection hole, before deciding. A bulkhead that hides an air-conditioning unit cannot simply be removed without a plan for the unit. For the flat grid ceiling around it, see [taking out a tile-and-grid ceiling](/blog/tile-and-grid-ceiling-removal-planning)."
       },
       {
         "type": "h2",
@@ -1508,7 +1895,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Older industrial buildings may also contain materials such as roof or wall sheeting that need checking. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+        "text": "Older industrial buildings may also contain materials such as roof or wall sheeting that need checking (see [planning the demolition of an industrial building](/blog/industrial-building-demolition-planning-dubai)). Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
       },
       {
         "type": "h2",
@@ -1975,7 +2362,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Where the partition met another wall there will be a vertical scar, and the skirting will have a gap. A [block partition](/blog/non-structural-block-wall-removal) that was tied into the next wall leaves more to repair than a gypsum one on a metal frame. Fresh paint over a patch rarely matches old paint, so allow for painting the full wall or ceiling, corner to corner."
+        "text": "Where the partition met another wall there will be a vertical scar, and the [skirting](/blog/skirting-and-threshold-removal) will have a gap. A [block partition](/blog/non-structural-block-wall-removal) that was tied into the next wall leaves more to repair than a gypsum one on a metal frame. Fresh paint over a patch rarely matches old paint, so allow for painting the full wall or ceiling, corner to corner."
       },
       {
         "type": "h2",
@@ -2965,7 +3352,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Ducts and diffusers that sat in the ceiling or in [bulkheads](/blog/gypsum-bulkhead-cove-ceiling-removal) now hang in open space, so they may need rerouting, new diffusers or a different layout. Lights fixed into the ceiling grid need new fixings or track. And without ceiling tiles, hard surfaces reflect sound, so open ceilings can be noisy: plan acoustic treatment with your designer."
+        "text": "Ducts and diffusers that sat in the ceiling or in [bulkheads](/blog/gypsum-bulkhead-cove-ceiling-removal) now hang in open space, so they may need rerouting, new diffusers or a different layout. Lights fixed into the [ceiling grid](/blog/tile-and-grid-ceiling-removal-planning) need new fixings or track. And without ceiling tiles, hard surfaces reflect sound, so open ceilings can be noisy: plan acoustic treatment with your designer."
       },
       {
         "type": "h2",
@@ -4921,7 +5308,7 @@ export const posts: Post[] = [
         "items": [
           "Doors may need trimming to open over the new floor",
           "Thresholds and the joins with neighbouring floors may become steps",
-          "Skirting may need to be removed and refitted",
+          "Skirting may need to be removed and refitted: see [removing skirting and thresholds](/blog/skirting-and-threshold-removal)",
           "Kitchen units, appliances and worktops may no longer line up",
           "In bathrooms, the falls to drains and shower trays may need adjusting"
         ]
@@ -5063,7 +5450,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "This is the core of the statement: the order in which the building comes down. It should say what is stripped out first, which parts are removed next, how the structure is taken down, and what equipment and access will be used. For a partial demolition, it should also show where the cut line is and how the part that stays will be supported. For where it fits in a whole job, see [how villa demolition works, step by step](/blog/villa-demolition-process-dubai)."
+        "text": "This is the core of the statement: the order in which the building comes down. It should say what is stripped out first, which parts are removed next, how the structure is taken down, and what equipment and access will be used. For a partial demolition, it should also show where the cut line is and how the part that stays will be supported. For where it fits in a whole job, see [how villa demolition works, step by step](/blog/villa-demolition-process-dubai) or, for warehouses, [industrial building demolition](/blog/industrial-building-demolition-planning-dubai)."
       },
       {
         "type": "h3",
@@ -6994,7 +7381,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Stone often continues from one area into another, for example from a hallway into a living room, or from a floor onto a step. Mark clearly where removal stops, and say how the edge of the stone that stays should be left."
+        "text": "Stone often continues from one area into another, for example from a hallway into a living room, or from a floor onto a step. Mark clearly where removal stops, and say how the edge of the stone that stays should be left. Thresholds need particular care: see [removing skirting and thresholds](/blog/skirting-and-threshold-removal)."
       },
       {
         "type": "h2",
@@ -7408,7 +7795,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "They are built differently, so say which you have. A grid ceiling has lay-in tiles sitting in a suspended metal grid. A gypsum ceiling, also called plasterboard or drywall, is made of boards fixed to a hidden frame and finished to a smooth surface. Many spaces have both, for example a grid in open areas and gypsum around the edges or in feature areas."
+        "text": "They are built differently, so say which you have. A [grid ceiling](/blog/tile-and-grid-ceiling-removal-planning) has lay-in tiles sitting in a suspended metal grid. A gypsum ceiling, also called plasterboard or drywall, is made of boards fixed to a hidden frame and finished to a smooth surface. Many spaces have both, for example a grid in open areas and gypsum around the edges or in feature areas."
       },
       {
         "type": "p",
