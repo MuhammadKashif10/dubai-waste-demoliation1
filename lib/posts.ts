@@ -37,6 +37,371 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "villa-outbuilding-demolition-planning",
+    "title": "Demolishing a villa outbuilding: what to plan",
+    "category": "Demolition",
+    "excerpt": "What to plan before a villa outbuilding comes down in Dubai, such as a staff room, store, garage or majlis: permit, services, boundary walls and the plot.",
+    "answer": "Demolishing a villa outbuilding, such as a staff accommodation block, a store room, a garage or a separate majlis, is partial demolition: it needs a permit even when the main villa stays untouched. Plan which services feed the outbuilding and need disconnecting, whether it shares a wall with the boundary or the villa, how close it is to neighbours, and how the ground will be left. In a community, check what the master developer needs before applying.",
+    "image": "/media/blog-partial.jpg",
+    "imageAlt": "Concrete building with one wing removed beside an open, level plot",
+    "publishedAt": "2026-12-28",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "roof-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa owners removing an approved outbuilding on their plot, to free up space, replace it or build something new. If the structure was built without approval, see [removing an unauthorised extension](/blog/remove-unauthorised-extension-dubai) instead. For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Does an outbuilding need a demolition permit?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) treats demolition as construction works and says none may be carried out without a permit (Articles 3 and 4), with no exception for small or separate buildings. The permit comes from the authority that regulates the plot: see the [demolition permit in Dubai](/blog/demolition-permit-dubai). In a master-planned community, the master developer may also need to approve it."
+      },
+      {
+        "type": "h2",
+        "text": "Services to the outbuilding"
+      },
+      {
+        "type": "p",
+        "text": "Outbuildings often have their own electricity, water, drainage, air-conditioning and sometimes a kitchen or bathroom, fed from the main villa or directly. Trace and disconnect every service at a point that keeps the villa working: see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Shared walls and the boundary"
+      },
+      {
+        "type": "p",
+        "text": "Many outbuildings are built against the plot boundary wall or the villa itself. Decide whether that wall stays, and if so, how it will be protected and made good once the outbuilding comes away. Where the boundary is shared with a neighbour, tell them before work starts. Local Order No. 3 of 1999 deals with the safety of neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Roof, structure and hazardous materials"
+      },
+      {
+        "type": "p",
+        "text": "Outbuildings range from concrete-framed blocks to lightweight structures with sheet roofs. The roof usually comes off first, then the walls and structure, then the slab and foundations if agreed: see [partial demolition: when part of a building stays](/blog/partial-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Leaving the plot ready"
+      },
+      {
+        "type": "p",
+        "text": "Agree what the area should look like afterwards: slab and foundations removed or left, ground levelled, drains capped. When the works finish, the contractor must remove the debris and construction waste (Local Order No. 3 of 1999, Article 24), and Dubai’s waste law requires temporary fences around demolition sites so waste does not scatter ([Law No. (18) of 2024](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html), Article 7). See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Outbuilding checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Approval status confirmed; demolition permit and any master developer approval",
+          "Services traced and disconnected without cutting off the villa",
+          "Shared walls with the villa or boundary identified and protected",
+          "Neighbours told before work starts",
+          "Roof and older materials checked before removal",
+          "Finished state of the ground agreed; waste removed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the whole villa, see [how villa demolition works, step by step](/blog/villa-demolition-process-dubai). Call or WhatsApp us with the community, the outbuilding’s size and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16 and 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (18) of 2024 Regulating Waste Management in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pitched-villa-roof-removal-dubai",
+    "title": "Removing a pitched roof on a Dubai villa: what to plan",
+    "category": "Demolition",
+    "excerpt": "What to plan before a pitched or sloped villa roof comes off in Dubai: what it is made of, permits and community approval, safety on a slope and the waste.",
+    "answer": "Removing a pitched, or sloped, roof on a Dubai villa means taking off the roof tiles or sheets, the battens and membrane, and then the timber, steel or concrete structure beneath, in an order that keeps the rest of the roof stable. It is construction work that needs a permit, and in most communities the master developer will want to approve any change to the roofline. Plan safe access on the slope, protection for the rooms below, and how the tiles and structure will be lowered and taken away.",
+    "image": "/media/svc-roof.jpg",
+    "imageAlt": "Concrete roof with a section cut away to expose the reinforcement, with the Dubai skyline in the distance",
+    "publishedAt": "2026-12-28",
+    "relatedServices": [
+      "roof-demolition",
+      "partial-and-complete-building-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa owners replacing, raising or removing a sloped roof, often a tiled roof over a concrete slab or a lightweight roof structure. It covers what the roof is made of, approvals, safety and the order of work. For flat concrete roofs, see [replacing a damaged concrete roof](/blog/replace-damaged-concrete-roof-dubai). For the work itself, see our [roof demolition service](/services/roof-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "What is a pitched villa roof made of?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Roof tiles, or metal or other sheets, on the outside",
+          "Battens and a membrane or underlay beneath them",
+          "A structure: timber or steel rafters and trusses, or a sloped concrete slab",
+          "Gutters, ridge and edge details, and sometimes insulation"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Many villas have a decorative pitched roof built over a flat concrete slab. Find out which kind you have from the drawings or a look into the roof space, because it changes the whole job."
+      },
+      {
+        "type": "h2",
+        "text": "Permits and community approval"
+      },
+      {
+        "type": "p",
+        "text": "Removing or changing a roof is construction work that needs a permit ([Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), Articles 3 and 4). In Dubai Development Authority areas, structural changes go through a building modification request ([DDA permits and NOCs](https://dda.gov.ae/en/planning-development/construction/permits-nocs), checked December 2026). The roofline is part of how the villa looks from outside, so in a master-planned community, ask the master developer what approval it needs before you design a new roof. See the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Working safely on a slope"
+      },
+      {
+        "type": "p",
+        "text": "A pitched roof adds the risk of sliding and falling to ordinary work at height. Ask how the contractor will provide safe access and edge protection, how tiles will be lowered rather than dropped, and how people below will be kept clear. Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). In summer, plan around the [UAE midday break](/blog/midday-break-demolition-planning-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "In what order does it come off?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Disconnect and remove roof equipment, lights and anything fixed to the roof",
+          "Strip the tiles or sheets, working evenly so the load stays balanced",
+          "Remove battens, membrane and insulation",
+          "Take down the roof structure in the sequence the engineer or method statement sets",
+          "Protect the top of the walls or slab left behind from the weather"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Older roofing materials can need checking before they are disturbed. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Reuse and waste"
+      },
+      {
+        "type": "p",
+        "text": "Roof tiles in good condition can sometimes be lifted carefully and reused, which takes longer than stripping for disposal. Decide before work starts. Otherwise, tiles, timber, steel and membrane leave as mixed waste: see our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Pitched roof checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Roof type confirmed: over a slab, or a structure of its own",
+          "Permit and master developer approval for any change to the roofline",
+          "Safe access, edge protection and controlled lowering agreed",
+          "Roof equipment and services disconnected",
+          "Weather protection for what is left",
+          "Reuse decided; waste collection agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Planning a new floor instead of a new roof? See [adding a floor to a villa](/blog/adding-a-floor-to-a-villa-roof-works-dubai). Call or WhatsApp us with the community, photos of the roof and drawings if you have them."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16 and 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Building Modification Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "open-plan-kitchen-wall-removal-dubai",
+    "title": "Opening up a kitchen in Dubai: removing the wall",
+    "category": "Planning",
+    "excerpt": "What to check before removing the wall between a kitchen and living room in Dubai: structure, permission, services in the wall, gas, ventilation and units.",
+    "answer": "Removing the wall between a kitchen and a living room in Dubai is a popular change, but kitchen walls often carry more than other partitions: water and waste pipes, cables, gas lines, extractor ducts and wall units. Have the wall confirmed as non-structural, get permission from the landlord and building management, and have the services rerouted by the right trades. If the kitchen uses gas, ask building management whether an open layout is allowed with it before you plan the design.",
+    "image": "/media/svc-stripout.jpg",
+    "imageAlt": "Empty concrete floor with columns and beams carrying the slab above, and a large window at the far end",
+    "publishedAt": "2026-12-28",
+    "relatedServices": [
+      "wall-and-partition-demolition",
+      "interior-demolition-and-strip-out",
+      "floor-and-wall-tile-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for apartment and villa owners, and landlords, who want to open a closed kitchen onto the living area. It covers what is different about kitchen walls and what to check before the wall comes down. For the work itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Is the kitchen wall structural?"
+      },
+      {
+        "type": "p",
+        "text": "Check before anything else. A wall between two rooms can carry load, especially in villas, and only a structural engineer can confirm it: see [is that wall load-bearing?](/blog/load-bearing-wall-dubai) In an apartment building, structural walls are common parts of the building, while non-load-bearing internal walls belong to the unit ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Articles 7 and 9). If the wall is structural, an opening may still be possible with an engineer’s design: see [making an opening in a wall](/blog/make-opening-in-wall-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Whose permission do you need?"
+      },
+      {
+        "type": "p",
+        "text": "A tenant needs the landlord’s permission and any licences the authorities require ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 19). Building management will have its own procedure, and modifications are construction works that can need a permit ([Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), Articles 3 and 4). See [renovating an apartment in Dubai](/blog/apartment-renovation-approval-dubai) and, for villas, the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What is usually in a kitchen wall?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Water supply and waste pipes for the sink, dishwasher or washing machine",
+          "Cables and sockets for appliances and lighting",
+          "A gas pipe, if the kitchen uses gas",
+          "The extractor duct and its route to the outside",
+          "Wall units, shelves and a tiled splashback fixed to it"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Each of these needs the right trade to disconnect and reroute it before the wall comes out. In an apartment, shared pipes and risers are common parts: ask building management before anything shared is touched."
+      },
+      {
+        "type": "h2",
+        "text": "Gas and ventilation"
+      },
+      {
+        "type": "p",
+        "text": "A closed kitchen keeps cooking smoke, smells and heat away from the living area. Opening it up changes that, so plan the extraction for the new layout. If the kitchen uses gas, only the gas supplier or an approved gas technician should work on the supply, and building management should confirm whether an open layout is allowed with gas in your building before the design is fixed."
+      },
+      {
+        "type": "h2",
+        "text": "What happens to the units and the floor?"
+      },
+      {
+        "type": "p",
+        "text": "Wall units, the splashback and anything else fixed to the wall come out first: see [removing a kitchen and built-in joinery](/blog/kitchen-and-joinery-removal-before-refit). Removing the wall leaves a strip of floor where it stood, and the kitchen and living room floors may be different finishes or levels. Plan how they will meet: see [making good after partition removal](/blog/making-good-after-partition-removal)."
+      },
+      {
+        "type": "p",
+        "text": "For a gypsum wall, see [taking out a gypsum partition](/blog/gypsum-partition-removal-planning); for block, see [removing a non-structural block wall](/blog/non-structural-block-wall-removal)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Open-plan kitchen checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Engineer’s confirmation that the wall is not structural, or a design for an opening",
+          "Landlord, building management and any permit approval",
+          "Pipes, cables, gas and duct rerouted by the right trades",
+          "Gas and open layout confirmed with building management",
+          "Units and splashback removed first",
+          "Floor junction and making good agreed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, photos of both sides of the wall and the engineer’s confirmation if you have it."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 7 and 9 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Article 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3 and 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "industrial-building-demolition-planning-dubai",
     "title": "Planning the demolition of an industrial building in Dubai",
     "category": "Demolition",
@@ -734,7 +1099,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for villa owners thinking about adding a storey. It focuses on what happens to the existing roof, which is where the demolition work in such a project sits. For the work itself, see our [roof demolition service](/services/roof-demolition), which includes roof demolition ahead of an extra storey."
+        "text": "This guide is for villa owners thinking about adding a storey. It focuses on what happens to the existing roof, flat or [pitched](/blog/pitched-villa-roof-removal-dubai), which is where the demolition work in such a project sits. For the work itself, see our [roof demolition service](/services/roof-demolition), which includes roof demolition ahead of an extra storey."
       },
       {
         "type": "h2",
@@ -1972,7 +2337,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for homeowners, landlords and office managers who want to open up a wall rather than remove it completely: a new doorway, a wider opening between rooms, an arch or a serving hatch. It covers the wall type, support above the opening, permission, services in the wall and finishing. For the work itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
+        "text": "This guide is for homeowners, landlords and office managers who want to open up a wall rather than remove it completely: a new doorway, a wider opening between rooms, an arch or a serving hatch (to remove a kitchen wall completely, see [opening up a kitchen](/blog/open-plan-kitchen-wall-removal-dubai)). It covers the wall type, support above the opening, permission, services in the wall and finishing. For the work itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
       },
       {
         "type": "h2",
@@ -2113,7 +2478,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Opening up a sound roof to build upwards is a different job: see [removing part of a roof for an extension](/blog/roof-removal-for-extension-dubai)."
+        "text": "Opening up a sound roof to build upwards is a different job: see [removing part of a roof for an extension](/blog/roof-removal-for-extension-dubai). For tiled or sloped roofs, see [removing a pitched roof](/blog/pitched-villa-roof-removal-dubai)."
       },
       {
         "type": "h2",
@@ -2473,7 +2838,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for villa owners with an extension, annex, rooftop room or enclosed area that was built without the required approval, whether they built it, bought the property with it or have been asked to remove it. It explains what to check and plan before it comes down. For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+        "text": "This guide is for villa owners with an extension, annex, rooftop room or enclosed area that was built without the required approval, whether they built it, bought the property with it or have been asked to remove it (for approved outbuildings, see [demolishing a villa outbuilding](/blog/villa-outbuilding-demolition-planning)). It explains what to check and plan before it comes down. For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
       },
       {
         "type": "h2",
@@ -3876,7 +4241,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for villa and building owners planning an extension that means opening up or removing part of an existing roof, for example to add a floor, a stair or a double-height space. It covers the permit, the design, temporary support, safety and approvals. For the work itself, see our [roof demolition service](/services/roof-demolition). If the roof itself is failing, see [replacing a damaged concrete roof](/blog/replace-damaged-concrete-roof-dubai)."
+        "text": "This guide is for villa and building owners planning an extension that means opening up or removing part of an existing roof, for example to add a floor, a stair or a double-height space. It covers the permit, the design, temporary support, safety and approvals. For the work itself, see our [roof demolition service](/services/roof-demolition). If the roof itself is failing, see [replacing a damaged concrete roof](/blog/replace-damaged-concrete-roof-dubai); for sloped roofs, see [removing a pitched roof](/blog/pitched-villa-roof-removal-dubai)."
       },
       {
         "type": "h2",
@@ -4092,7 +4457,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Usually most of the damage can be limited, but not avoided completely. Units are screwed or bracketed to the walls, and tiles and splashbacks are bonded to them, so some making good is normal. Removing tiles in particular can take the surface behind with them. If the walls will be re-tiled, that matters less; if they will be painted, plan for filling and plastering."
+        "text": "Usually most of the damage can be limited, but not avoided completely. Units are screwed or bracketed to the walls, and tiles and splashbacks are bonded to them, so some making good is normal. Removing tiles in particular can take the surface behind with them. If the walls will be re-tiled, that matters less; if they will be painted, plan for filling and plastering, and if the wall itself is going, see [opening up a kitchen](/blog/open-plan-kitchen-wall-removal-dubai)."
       },
       {
         "type": "h2",
@@ -5087,7 +5452,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Decide exactly what is coming down. Is it the whole villa, or only part of it, such as an extension, an annex or the roof? List anything that must stay, such as boundary walls, trees or a neighbour’s shared wall. If the villa is let, see [ending tenancies before demolition](/blog/evict-tenants-for-demolition-dubai); if part of it stays, see [partial demolition: when part of a building stays](/blog/partial-demolition)."
+        "text": "Decide exactly what is coming down. Is it the whole villa, or only part of it, such as an extension, an [outbuilding](/blog/villa-outbuilding-demolition-planning) or the roof? List anything that must stay, such as boundary walls, trees or a neighbour’s shared wall. If the villa is let, see [ending tenancies before demolition](/blog/evict-tenants-for-demolition-dubai); if part of it stays, see [partial demolition: when part of a building stays](/blog/partial-demolition)."
       },
       {
         "type": "p",
@@ -5861,7 +6226,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Once an engineer has confirmed that a wall is a partition, removing it is usually simpler, but it still needs the right permissions: from the landlord if you rent, from the building management in a shared building, and sometimes a permit. Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) sets these out, and [removing a non-structural block wall](/blog/non-structural-block-wall-removal) covers the work itself. For the repairs afterwards, see [making good after a partition is removed](/blog/making-good-after-partition-removal)."
+        "text": "Once an engineer has confirmed that a wall is a partition, removing it, for example to [open up a kitchen](/blog/open-plan-kitchen-wall-removal-dubai), is usually simpler, but it still needs the right permissions: from the landlord if you rent, from the building management in a shared building, and sometimes a permit. Our guide to [partition wall removal permission](/blog/partition-wall-removal-permission-dubai) sets these out, and [removing a non-structural block wall](/blog/non-structural-block-wall-removal) covers the work itself. For the repairs afterwards, see [making good after a partition is removed](/blog/making-good-after-partition-removal)."
       },
       {
         "type": "h2",
@@ -7627,7 +7992,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "Partial demolition removes one part of a building while the rest remains: an extension, a wing, an upper floor, a roof or a section of structure. (For whole older buildings, see the [building quality and safety certificate](/blog/building-quality-safety-certificate-dubai).) Because something is being kept, the planning matters more than usual. This guide is for owners and managers of buildings where part of the structure will stay, and often stay in use."
+        "text": "Partial demolition removes one part of a building while the rest remains: an extension, a wing, an [outbuilding](/blog/villa-outbuilding-demolition-planning), an upper floor, a roof or a section of structure. (For whole older buildings, see the [building quality and safety certificate](/blog/building-quality-safety-certificate-dubai).) Because something is being kept, the planning matters more than usual. This guide is for owners and managers of buildings where part of the structure will stay, and often stay in use."
       },
       {
         "type": "p",
