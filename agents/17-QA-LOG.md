@@ -4,6 +4,57 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-29 · I-51, I-52 and I-53 (new, below the pass mark)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-51 | `/blog/decorative-gypsum-ceiling-cornice-removal` | `/media/hero-poster.jpg` (also I-15, I-38) |
+| I-52 | `/blog/wall-panelling-feature-wall-removal` | `/media/contact.jpg` (also I-18, I-39) |
+| I-53 | `/blog/strip-out-after-fire-damage` | `/media/blog-waste.jpg` (also E-4) |
+
+### Owner decision
+
+Owner's standing choice (2026-12-26) to publish three articles per request below the pass mark. Topics within confirmed services: gypsum ceilings (ceiling service), internal finishes and joinery (strip-out service). I-53 gives no Civil Defence or insurance procedure; it says to wait until the fire service or building management declares the space safe and to involve the insurer before removal.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-51 | I-52 | I-53 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos and structural wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 3 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 48 / 154 | 55 / 154 | 44 / 159 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-51 from E-6, I-41, I-45; I-52 from I-6, I-11, I-20; I-53 from I-26, I-29, I-38 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 116 static pages |
+| Smoke test (all 105 sitemap URLs, clean server) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-51 | I-52 | I-53 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 2 | 1 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 1 | 1 | 2 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **11** | **11** |
+
+I-53 is a distinct intent but mostly practical safety guidance with little legal sourcing. Watch list (`13` §7) now 14 pages: add I-51 vs the ceiling service and I-41; I-52 vs the strip-out service.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/decorative-gypsum-ceiling-cornice-removal https://dubaidemolitionwaste.com/blog/wall-panelling-feature-wall-removal https://dubaidemolitionwaste.com/blog/strip-out-after-fire-damage`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+
+---
+
 ## 2026-12-28 · I-48, I-49 and I-50 (new, below the pass mark)
 
 | ID | URL | Image (existing file reused) |

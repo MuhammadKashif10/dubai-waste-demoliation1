@@ -37,6 +37,390 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "strip-out-after-fire-damage",
+    "title": "Stripping out after a fire: what to do first",
+    "category": "Planning",
+    "excerpt": "What to do before a fire-damaged home, office or shop is stripped out in Dubai: safety, the engineer’s check, insurers, services, soot, water damage and waste.",
+    "answer": "After a fire, do not start stripping out until the space has been declared safe to enter and, where the fire was serious, a structural engineer has checked the building: heat can weaken concrete and steel. Tell building management or the landlord, and let the insurer inspect and record the damage before anything is removed. Have an electrician isolate the damaged services, then strip out burnt and smoke-damaged finishes with the workers protected, dealing with water damage from firefighting at the same time.",
+    "image": "/media/blog-waste.jpg",
+    "imageAlt": "Small pile of broken concrete on a swept floor inside an empty building",
+    "publishedAt": "2026-12-29",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "ceiling-and-false-ceiling-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, tenants, landlords and facility managers dealing with a fire-damaged apartment, villa, office or shop. It covers what has to happen before the strip-out, and what the strip-out involves. For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "Is it safe to go in?"
+      },
+      {
+        "type": "p",
+        "text": "Not until the fire service or building management says so. Fire can leave unstable ceilings, damaged electrics and weakened structure. Where the fire was more than minor, have a structural engineer check slabs, beams, columns and walls before any strip-out starts, because heat can weaken concrete and steel without obvious signs."
+      },
+      {
+        "type": "h2",
+        "text": "Who needs to know?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Building management, in an apartment or office building, because common parts and other units may be affected",
+          "The landlord, if you rent",
+          "Your insurer, and the landlord’s or building’s insurer where relevant"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In a jointly owned building, the structure, shared services and other common parts are not part of your unit ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 7), so building management decides how they are assessed and repaired."
+      },
+      {
+        "type": "h2",
+        "text": "Records before anything is removed"
+      },
+      {
+        "type": "p",
+        "text": "Insurers often want to inspect or record the damage before it is cleared. Photograph every room, keep a list of damaged items, and agree with the insurer when removal can begin. Removing damaged material too early can make a claim harder."
+      },
+      {
+        "type": "h2",
+        "text": "Services first"
+      },
+      {
+        "type": "p",
+        "text": "Fire and firefighting water damage cables, sockets, lights and equipment. Have an electrician isolate the affected circuits, and the right trades check water, gas and air-conditioning, before strip-out begins: see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What comes out?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Burnt and smoke-damaged ceilings, partitions, panelling and joinery",
+          "Wet boards, insulation and flooring damaged by firefighting water",
+          "Finishes that hold soot and smell, such as soft ceiling tiles and fabric panels",
+          "Damaged light fittings and other fixtures, once made safe"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Soot and ash are messy and unpleasant to breathe, so workers need suitable protection and the area should be sealed from the rest of the building. For water damage, see [removing a water-damaged false ceiling](/blog/water-damaged-false-ceiling-removal)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Waste from a fire"
+      },
+      {
+        "type": "p",
+        "text": "Fire-damaged material is mixed and often wet and dirty. Keep anything hazardous apart from ordinary waste, and use a carrier that takes construction waste to facilities designated by Dubai Municipality, with a weight receipt for each trip ([guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf)). When the works finish, the contractor must remove the debris (Local Order No. 3 of 1999, Article 24). See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "After a fire: checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Space declared safe to enter; engineer’s check where needed",
+          "Building management, landlord and insurers told",
+          "Damage photographed and recorded before removal",
+          "Services isolated and checked",
+          "Workers protected; area sealed from the rest of the building",
+          "Hazardous material kept separate; waste receipts kept"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16). When the strip-out is done, see [handing over to the fit-out contractor](/blog/strip-out-handover-to-fit-out). Call or WhatsApp us with the location and photos once the space is safe to enter."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 16 and 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "wall-panelling-feature-wall-removal",
+    "title": "Removing wall panelling and feature walls: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before wall panelling or a feature wall comes off: how it is fixed, hidden wiring and lighting, mirrors, the wall behind, handback and reuse.",
+    "answer": "Wall panelling and feature walls, such as timber or MDF panels, fabric or acoustic panels, slatted walls and mirrored walls, are fixed with glue, battens or clips, and that decides how much of the wall behind survives removal. Before they come off, have any lighting, TV wiring or sockets behind them made safe, handle mirrors and glass carefully, and decide whether anything will be reused. If you rent, check with the landlord whether the panelling should stay or go.",
+    "image": "/media/contact.jpg",
+    "imageAlt": "Bare concrete wall and floor lit by a band of sunlight",
+    "publishedAt": "2026-12-29",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, tenants and office or shop managers removing decorative wall finishes: panelling, feature walls, acoustic panels and mirrored walls. For stone cladding, see [removing marble from stairs and walls](/blog/marble-stair-and-wall-cladding-removal). For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "How is the panelling fixed?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Glued directly to the wall: removal usually pulls off some plaster or paint",
+          "Screwed to timber or metal battens: the panels come off cleanly, then the battens",
+          "Hung on clips or rails: often the easiest to remove, and the most likely to be reusable"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Lift a corner or check behind an edge to find out, because the fixing decides both the method and the making good afterwards."
+      },
+      {
+        "type": "h2",
+        "text": "What might be behind it?"
+      },
+      {
+        "type": "p",
+        "text": "Feature walls often hide wiring for LED strips, wall lights, TVs and speakers, and sometimes sockets or data points moved behind the panels. Have an electrician disconnect and make them safe before removal. Mirrors and glass panels need careful handling: they can break suddenly, so they are supported and lifted rather than levered off."
+      },
+      {
+        "type": "h2",
+        "text": "Renting? Check before removing"
+      },
+      {
+        "type": "p",
+        "text": "Panelling a tenant added is an improvement, and Dubai’s tenancy law says a tenant may not remove improvements unless this is agreed with the landlord ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 23), while also asking for the property back in the condition received (Article 21). Agree in writing whether it stays or goes: see [moving out of a rental in Dubai](/blog/restore-rented-apartment-original-condition-dubai), or for offices, [office strip-out at lease end](/blog/office-strip-out-lease-end-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Reuse, permits and safety"
+      },
+      {
+        "type": "p",
+        "text": "Panels hung on clips or rails can sometimes be reused; decide before work starts so they are removed carefully. For offices, shops and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)). [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers and others during construction works (Article 16)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Making good the wall"
+      },
+      {
+        "type": "p",
+        "text": "Expect fixing holes, batten marks and patches where glue pulled away the plaster. Plan filling, skimming and painting, or a new finish, as part of the job: see [making good after partition removal](/blog/making-good-after-partition-removal) for the same kinds of repair."
+      },
+      {
+        "type": "h2",
+        "text": "Panelling checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Fixing method checked",
+          "Lighting, TV wiring and sockets made safe by an electrician",
+          "Mirrors and glass handled safely",
+          "Landlord’s agreement in writing if you rent",
+          "Reuse decided; permit checked for larger commercial units",
+          "Making good agreed; waste collection booked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For fitted wardrobes and other built-ins, see [removing a kitchen and built-in joinery](/blog/kitchen-and-joinery-removal-before-refit). Call or WhatsApp us with the location and photos of the walls."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Articles 21 and 23 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "decorative-gypsum-ceiling-cornice-removal",
+    "title": "Removing decorative gypsum ceilings and cornices",
+    "category": "Removal",
+    "excerpt": "What to plan before decorative gypsum comes down: cornices, coffers, domes and ceiling roses, heavy light fittings, partial removal, dust and making good.",
+    "answer": "Decorative gypsum, such as cornices, coffered or domed ceilings and ceiling roses, is often cast in heavy pieces and fixed with adhesive, screws or wires, so it comes down in a controlled way rather than being pulled off. Before removal, have heavy light fittings such as chandeliers taken down by an electrician, decide whether any of the decoration stays, and plan how a clean edge will be left against it. Expect fine dust, and agree how the ceiling and walls will be made good.",
+    "image": "/media/hero-poster.jpg",
+    "imageAlt": "Empty concrete building floor with columns, beams and window openings, lit by low sun",
+    "publishedAt": "2026-12-29",
+    "relatedServices": [
+      "ceiling-and-false-ceiling-removal",
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa and apartment owners, and hospitality and office managers, removing decorative gypsum work: cornices along the top of walls, coffered or domed ceilings, ceiling roses and other moulded features. For plain false ceilings, see [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling). For the work itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "What kinds of decorative gypsum are there?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cornices and coving where the walls meet the ceiling",
+          "Coffered ceilings, with recessed panels between beams",
+          "Domes, trays and other shaped ceiling features",
+          "Ceiling roses and medallions around light fittings",
+          "Bulkheads and coves with hidden lighting: see [removing gypsum bulkheads and cove ceilings](/blog/gypsum-bulkhead-cove-ceiling-removal)"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why does it need care?"
+      },
+      {
+        "type": "p",
+        "text": "Cast gypsum pieces can be heavy, and they are often fixed with adhesive and screws, sometimes hung on wires or a frame. A piece pulled at the wrong point can drop suddenly or take the plaster behind it. They are taken down in a planned order, with the area below kept clear. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Light fittings and fire-safety equipment"
+      },
+      {
+        "type": "p",
+        "text": "Chandeliers and other heavy fittings are often fixed through decorative ceilings into the slab. Have an electrician disconnect and remove them first. Smoke detectors, sprinklers and speakers may also be set into the decoration: in a shared building, agree with building management how they are handled before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Keeping some of the decoration"
+      },
+      {
+        "type": "p",
+        "text": "It is common to remove decoration in one room and keep it in another, or to keep cornices while replacing the ceiling. Mark exactly where removal stops, and agree how the cut edge will be finished so the remaining decoration is not cracked. Matching new pieces to old ones later can be difficult, so decide before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Dust, older finishes and permits"
+      },
+      {
+        "type": "p",
+        "text": "Breaking gypsum produces fine dust that spreads easily: seal the room and protect anything that stays."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "p",
+        "text": "For offices, shops and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)). In apartments, occupiers follow the building’s rules on works ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 6)."
+      },
+      {
+        "type": "h2",
+        "text": "Decorative gypsum checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Heavy light fittings removed by an electrician",
+          "Detectors, sprinklers and speakers handled with building management",
+          "What stays marked, and its edge finish agreed",
+          "Area below kept clear; pieces taken down in a planned order",
+          "Room sealed against dust",
+          "Making good of ceiling and walls agreed; waste collection booked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For a tile-and-grid ceiling, see [taking out a tile-and-grid ceiling](/blog/tile-and-grid-ceiling-removal-planning). Call or WhatsApp us with the location and photos of the ceiling and cornices."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 6 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "villa-outbuilding-demolition-planning",
     "title": "Demolishing a villa outbuilding: what to plan",
     "category": "Demolition",
@@ -717,7 +1101,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Years of dust settle on top of ceiling tiles, and it falls as soon as they are lifted. Seal the work area, protect anything that stays, and clean as you go. In occupied buildings, see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
+        "text": "Years of dust settle on top of ceiling tiles, and it falls as soon as they are lifted. Seal the work area, protect anything that stays (such as [decorative cornices](/blog/decorative-gypsum-ceiling-cornice-removal)), and clean as you go. In occupied buildings, see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
       },
       {
         "type": "p",
@@ -1237,7 +1621,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for homeowners, tenants and fit-out managers removing a gypsum bulkhead, a dropped ceiling section, a coffer or a cove lighting feature. It covers what these features usually hide, coordination with other trades, fire safety, permits and making good. For the removal itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+        "text": "This guide is for homeowners, tenants and fit-out managers removing a gypsum bulkhead, a dropped ceiling section, a coffer or a cove lighting feature (for cornices, domes and ceiling roses, see [decorative gypsum ceilings](/blog/decorative-gypsum-ceiling-cornice-removal)). It covers what these features usually hide, coordination with other trades, fire safety, permits and making good. For the removal itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
       },
       {
         "type": "h2",
@@ -1653,7 +2037,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Because it is where responsibility changes hands. Anything left unfinished, unsafe or undocumented at this point becomes a dispute later: who removes leftover debris, who repairs a damaged slab, who reconnects a service that was cut. A short, written handover avoids most of that."
+        "text": "Because it is where responsibility changes hands. Anything left unfinished, unsafe or undocumented at this point becomes a dispute later: who removes leftover debris, who repairs a damaged slab, who reconnects a service that was cut, especially after a [fire-damage strip-out](/blog/strip-out-after-fire-damage). A short, written handover avoids most of that."
       },
       {
         "type": "h2",
@@ -3001,7 +3385,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "As far as the new design needs, and no further. Stripping more than necessary adds cost and can damage things that could have stayed. Ask your designer to confirm the level before anything is removed. Broadly, there are three levels:"
+        "text": "As far as the new design needs, and no further. Stripping more than necessary adds cost and can damage things that could have stayed (after a fire, see [stripping out after fire damage](/blog/strip-out-after-fire-damage)). Ask your designer to confirm the level before anything is removed. Broadly, there are three levels:"
       },
       {
         "type": "ul",
@@ -3420,7 +3804,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for homeowners, tenants and facility managers dealing with a stained, sagging or dripping false ceiling. It covers safety, finding the leak, how much of the ceiling has to come out, drying and mould, and who needs to know. For the removal itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+        "text": "This guide is for homeowners, tenants and facility managers dealing with a stained, sagging or dripping false ceiling (after a fire, see [stripping out after a fire](/blog/strip-out-after-fire-damage)). It covers safety, finding the leak, how much of the ceiling has to come out, drying and mould, and who needs to know. For the removal itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
       },
       {
         "type": "h2",
@@ -4445,7 +4829,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Built-in wardrobes, shelving, TV units, desks and other joinery are usually fixed to the walls, floor or ceiling. They come out much like kitchen units: doors and drawers first, then the carcasses, then any fixing frames. Check for lights, sockets or cables built into the joinery, and have an electrician make them safe first."
+        "text": "Built-in wardrobes, shelving, TV units, desks, [wall panelling](/blog/wall-panelling-feature-wall-removal) and other joinery are usually fixed to the walls, floor or ceiling. They come out much like kitchen units: doors and drawers first, then the carcasses, then any fixing frames. Check for lights, sockets or cables built into the joinery, and have an electrician make them safe first."
       },
       {
         "type": "p",
@@ -5215,7 +5599,7 @@ export const posts: Post[] = [
           "Partitions, glass walls and doors added by the tenant: see [wall and partition demolition](/services/wall-and-partition-demolition) and [removing glass office partitions](/blog/glass-office-partition-removal)",
           "Ceilings or ceiling features added for the fit-out: see [ceiling and false ceiling removal](/services/ceiling-and-false-ceiling-removal)",
           "Carpets, vinyl and other floor finishes: see [removing office carpet and vinyl](/blog/office-carpet-vinyl-flooring-removal)",
-          "Kitchens, joinery, built-in furniture and signage (see [removing a kitchen and built-in joinery](/blog/kitchen-and-joinery-removal-before-refit))",
+          "Kitchens, joinery, built-in furniture and signage (see [removing a kitchen and built-in joinery](/blog/kitchen-and-joinery-removal-before-refit)), and [wall panelling](/blog/wall-panelling-feature-wall-removal)",
           "Making good: filling, repairing and repainting surfaces"
         ]
       },
@@ -6047,7 +6431,7 @@ export const posts: Post[] = [
           "Partitions added to create an extra room or divide a space",
           "Built-in shelving, wardrobes or joinery fixed to walls (see [removing built-in joinery](/blog/kitchen-and-joinery-removal-before-refit))",
           "Flooring laid over or in place of the original tiles (see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over))",
-          "False ceiling features, [wall cladding](/blog/marble-stair-and-wall-cladding-removal) or feature walls",
+          "False ceiling features, [wall cladding](/blog/marble-stair-and-wall-cladding-removal) or [feature walls](/blog/wall-panelling-feature-wall-removal)",
           "Fixings, brackets and holes left behind by wall-mounted items"
         ]
       },
@@ -8120,7 +8504,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "False ceilings are often one of the first things to come down in a refit. A little planning makes the rest of the work easier. This guide is for office tenants, facility managers and homeowners replacing or removing a ceiling."
+        "text": "False ceilings are often one of the first things to come down in a refit. A little planning makes the rest of the work easier (for cornices and decorative ceilings, see [removing decorative gypsum](/blog/decorative-gypsum-ceiling-cornice-removal)). This guide is for office tenants, facility managers and homeowners replacing or removing a ceiling."
       },
       {
         "type": "p",
