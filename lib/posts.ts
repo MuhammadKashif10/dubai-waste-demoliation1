@@ -37,6 +37,359 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "mosaic-tile-removal",
+    "title": "Removing mosaic tiles: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before mosaic tiles come off: why mosaics are slow to remove, sharp glass, shower waterproofing, the wall behind, partial removal and the waste.",
+    "answer": "Mosaic tiles are small tiles, often glass, ceramic or stone, laid in sheets on a mesh or paper backing, so there are far more joints and much more adhesive per square metre than with large tiles. That makes removal slower and the wall behind more likely to need repair. Glass mosaics break into sharp pieces, so workers need protection. In showers and bathrooms, plan for the waterproofing behind the mosaic to be renewed, and decide early whether any mosaic stays.",
+    "image": "/media/svc-tile.jpg",
+    "imageAlt": "Wall with a section of white ceramic tiles removed, showing the rendered surface beneath",
+    "publishedAt": "2026-12-30",
+    "relatedServices": [
+      "floor-and-wall-tile-removal",
+      "interior-demolition-and-strip-out",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, landlords and hospitality managers removing mosaic tiles from bathrooms, showers, kitchens or feature walls. It covers what makes mosaic different from ordinary tiles and what to plan. For the work itself, see our [floor and wall tile removal service](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Why is mosaic slower to remove?"
+      },
+      {
+        "type": "p",
+        "text": "A mosaic is made of many small pieces, each bonded with adhesive and surrounded by grout. Where a large tile comes off in one piece, a mosaic comes off in fragments, and the adhesive under it covers the whole surface. Expect more time per square metre, more noise and more dust than with large-format tiles."
+      },
+      {
+        "type": "h2",
+        "text": "Glass mosaic: sharp pieces"
+      },
+      {
+        "type": "p",
+        "text": "Glass mosaic breaks into sharp shards and splinters. Workers need gloves, eye protection and suitable clothing, and broken glass should be bagged securely so no one handling the waste is cut. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers and others during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Showers and waterproofing"
+      },
+      {
+        "type": "p",
+        "text": "Mosaics are common in showers and wet areas because they follow curves and falls easily. Behind them there is usually a waterproofing layer, which removal will almost always damage. Plan for new waterproofing, tested before retiling: see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation)."
+      },
+      {
+        "type": "p",
+        "text": "In an apartment, tell building management, because a leak can reach the unit below; occupiers follow the building’s rules on works ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 6)."
+      },
+      {
+        "type": "h2",
+        "text": "The wall or floor behind"
+      },
+      {
+        "type": "p",
+        "text": "Because the adhesive covers the whole surface, removing mosaic often leaves a rough, uneven wall or floor. Plan for grinding, patching or skimming before the new finish. If the new finish is large tiles, the surface may need to be flatter than it was under the mosaic."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Keeping part of the mosaic"
+      },
+      {
+        "type": "p",
+        "text": "Feature strips and borders are sometimes kept. Mark exactly where removal stops, and cut cleanly along a grout line so the remaining mosaic is not loosened. Replacement sheets may be hard to match later, so decide before work starts. For other tiles, see [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over)"
+      },
+      {
+        "type": "h2",
+        "text": "Mosaic checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Areas and type of mosaic listed: glass, ceramic or stone",
+          "Workers protected against sharp glass; broken glass bagged securely",
+          "Waterproofing renewal planned for wet areas",
+          "Surface preparation agreed for the new finish",
+          "What stays marked and cut along a grout line",
+          "Building management told; waste collection booked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the areas involved and photos of the mosaic. Broken tiles and adhesive are construction waste: see our [waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 6 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "double-height-ceiling-removal",
+    "title": "Removing ceilings in double-height spaces: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before a ceiling comes down in a double-height lobby, stairwell or villa living room: safe access at height, heavy fittings, the floor and dust.",
+    "answer": "Removing a ceiling in a double-height space, such as a lobby, atrium, stairwell or tall villa living room, is mainly a question of safe access: the work is done from scaffolding, access towers or powered platforms, not ladders. Plan the access and how its weight will sit on the floor, take down chandeliers and other heavy fittings first, and keep the area below clear while pieces are lowered. In a shared building, agree the work with building management, especially in common areas.",
+    "image": "/media/about-portrait.jpg",
+    "imageAlt": "Tall concrete interior with full-height glazing on one side and a single column",
+    "publishedAt": "2026-12-30",
+    "relatedServices": [
+      "ceiling-and-false-ceiling-removal",
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa owners, facility managers and building managers removing a ceiling high above the floor: in a double-height living room, an entrance hall, an atrium, a stairwell or a lobby. For ordinary rooms, see [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling). For the work itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Why is height the main issue?"
+      },
+      {
+        "type": "p",
+        "text": "Because everyone works above a long drop and everything removed has to come down safely. Ladders are not suitable; the work needs proper access, such as scaffolding, mobile access towers or powered platforms, set up by people competent to do it. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "What does the access need?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A level, strong enough floor to stand on, or spreader boards to protect it",
+          "Enough space around stairs, balconies or voids, with edges protected",
+          "A plan for moving it around the space as the work progresses",
+          "Protection for finishes the access stands on or rests against"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Stairwells are the hardest, because the floor below is stepped. Agree in advance how access will be set up there, and how the stair route will be closed or kept open."
+      },
+      {
+        "type": "h2",
+        "text": "Heavy fittings and decoration"
+      },
+      {
+        "type": "p",
+        "text": "Tall spaces often have chandeliers, pendant lights and decorative features fixed high in the ceiling. Have an electrician disconnect and take down heavy fittings first. For cornices, domes and other features, see [removing decorative gypsum ceilings and cornices](/blog/decorative-gypsum-ceiling-cornice-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Lowering debris safely"
+      },
+      {
+        "type": "p",
+        "text": "Nothing should be dropped from height. Boards, grid and fittings are lowered by hand or in bags, and the area below is closed off while work is overhead. Dust falls a long way and spreads, so seal the space from the rest of the building where possible."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Common areas and permits"
+      },
+      {
+        "type": "p",
+        "text": "Lobbies, atriums and stairwells in shared buildings are usually common parts, managed by building management ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 7), so the work needs its agreement and is often limited to quiet hours. For offices, shops and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html))."
+      },
+      {
+        "type": "h2",
+        "text": "High ceiling checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Access method agreed: scaffolding, towers or powered platform",
+          "Floor protected and strong enough for the access",
+          "Stair routes and voids made safe",
+          "Heavy fittings removed by an electrician first",
+          "Area below closed off; nothing dropped from height",
+          "Building management approval for common areas; permit checked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For an open, exposed look instead of a new ceiling, see [removing a false ceiling for an exposed ceiling](/blog/false-ceiling-removal-exposed-ceiling). Call or WhatsApp us with the location, the ceiling height and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "demolishing-building-with-basement-dubai",
+    "title": "Demolishing a building with a basement in Dubai",
+    "category": "Demolition",
+    "excerpt": "What a basement changes when a building is demolished in Dubai: retaining walls, neighbouring plots and roads, groundwater, and keeping or backfilling it.",
+    "answer": "A basement changes a demolition because its walls hold back the ground, and often support neighbouring plots, roads and services. Taking away the building above can unsettle those walls, so a structural or geotechnical engineer decides whether the basement is kept for the new building or demolished and backfilled, and how the walls are supported in the meantime. Groundwater may also need managing. All of this goes into the method statement and the study of the impact on neighbouring buildings.",
+    "image": "/media/about-wide.jpg",
+    "imageAlt": "Wide, level cleared plot with the Dubai skyline in haze behind",
+    "publishedAt": "2026-12-30",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "construction-waste-collection-transportation-disposal",
+      "roof-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners and developers planning to demolish a building that has one or more basement levels, such as an apartment block with underground parking. It covers what the basement changes and what to settle with the engineer early. For the overall steps, see [how a multi-storey building is demolished](/blog/building-demolition-process-dubai). For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Why does a basement change the job?"
+      },
+      {
+        "type": "p",
+        "text": "A basement is a box below ground. Its walls retain the soil around it, and the floors and building above help hold those walls in place. Remove the building carelessly and the walls can move, affecting neighbouring plots, roads, pavements and buried services. That is why the order of demolition below ground matters as much as the order above it."
+      },
+      {
+        "type": "h2",
+        "text": "Keep the basement, or remove it?"
+      },
+      {
+        "type": "p",
+        "text": "That depends on the new project and on the engineer. Sometimes the existing basement can be reused, at least in part, for the new building. Otherwise it is demolished and the void backfilled with suitable material, placed and compacted as the engineer specifies. Decide early, because it changes the permit drawings, the programme and the cost."
+      },
+      {
+        "type": "h2",
+        "text": "Supporting the walls during demolition"
+      },
+      {
+        "type": "p",
+        "text": "Where the basement walls stay up while the structure around them is removed, they may need temporary support, such as props or bracing, until the new structure or the backfill takes over. The engineer designs this support and the sequence, and the contractor follows it."
+      },
+      {
+        "type": "p",
+        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19)."
+      },
+      {
+        "type": "h2",
+        "text": "Neighbours, roads and groundwater"
+      },
+      {
+        "type": "p",
+        "text": "For mechanical demolition in Dubai Development Authority areas, the [demolition permit](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit) asks for a study of the impact on neighbouring buildings and a method statement (checked December 2026). For a building with a basement, these should explain how neighbouring plots and the road edge will be protected. Groundwater can collect in a basement or press on its walls, so the engineer should say whether it needs pumping or other control during the work."
+      },
+      {
+        "type": "h2",
+        "text": "Waste and access"
+      },
+      {
+        "type": "p",
+        "text": "Basement demolition adds a large volume of heavy concrete, and removing it from below ground needs access ramps or lifting. Plan loading space and vehicle movements, and keep the weight receipts Dubai Municipality’s [guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) require for each trip. See [planning for construction waste](/blog/planning-for-construction-waste)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Basement checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Engineer’s decision: keep, partly keep, or demolish and backfill the basement",
+          "Temporary support for retaining walls designed and sequenced",
+          "Neighbour impact study covering plots, roads and services",
+          "Groundwater assessed and controlled if needed",
+          "Access, loading and waste removal from below ground planned",
+          "Backfill material and compaction specified, if the basement is removed"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "See also the [demolition method statement](/blog/demolition-method-statement-dubai) and the [demolition permit in Dubai](/blog/demolition-permit-dubai). Call or WhatsApp us with the location, the number of floors and basement levels, and drawings if you have them."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 16 and 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Demolition Permit",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "strip-out-after-fire-damage",
     "title": "Stripping out after a fire: what to do first",
     "category": "Planning",
@@ -340,7 +693,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Chandeliers and other heavy fittings are often fixed through decorative ceilings into the slab. Have an electrician disconnect and remove them first. Smoke detectors, sprinklers and speakers may also be set into the decoration: in a shared building, agree with building management how they are handled before work starts."
+        "text": "Chandeliers and other heavy fittings are often fixed through decorative ceilings into the slab. Have an electrician disconnect and remove them first, using proper access for [high ceilings](/blog/double-height-ceiling-removal). Smoke detectors, sprinklers and speakers may also be set into the decoration: in a shared building, agree with building management how they are handled before work starts."
       },
       {
         "type": "h2",
@@ -1405,7 +1758,7 @@ export const posts: Post[] = [
         "items": [
           "Tenancies: several leases, each with its own notice",
           "Height: more protection for pavements, roads and the facade",
-          "Neighbours: buildings are often closer, so the impact study matters more",
+          "Neighbours: buildings are often closer, so the impact study matters more, and [basements](/blog/demolishing-building-with-basement-dubai) add retaining walls to plan for",
           "Volume: far more waste, so loading and vehicle access need planning (for warehouses, see [industrial building demolition](/blog/industrial-building-demolition-planning-dubai))",
           "Programme: more floors to strip and a longer structural phase"
         ]
@@ -3564,7 +3917,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If water is the cause, have the leak found and fixed before any tiles are relaid."
+        "text": "If water is the cause, have the leak found and fixed before any tiles are relaid. (Small [mosaic tiles](/blog/mosaic-tile-removal) come off differently from large floor tiles.)"
       },
       {
         "type": "h2",
@@ -4077,7 +4430,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The underside of the concrete slab and its beams, and everything that was hidden: air-conditioning ducts, pipes, cable trays, the hangers that held the ceiling, old fixings and patches. The condition of the slab is often unknown until the ceiling is open, and old leaks may show up: see [water-damaged false ceilings](/blog/water-damaged-false-ceiling-removal)."
+        "text": "The underside of the concrete slab and its beams (in [double-height spaces](/blog/double-height-ceiling-removal), a long way up), and everything that was hidden: air-conditioning ducts, pipes, cable trays, the hangers that held the ceiling, old fixings and patches. The condition of the slab is often unknown until the ceiling is open, and old leaks may show up: see [water-damaged false ceilings](/blog/water-damaged-false-ceiling-removal)."
       },
       {
         "type": "p",
@@ -5400,7 +5753,7 @@ export const posts: Post[] = [
           "Sanitaryware: toilet, basin, bath or shower tray, and taps",
           "Vanity units, mirrors, cabinets and accessories",
           "Shower screens and enclosures",
-          "Wall and floor tiles, and often their adhesive (for marble or granite, see [before marble and granite come up](/blog/before-marble-and-granite-come-up))",
+          "Wall and floor tiles, and often their adhesive (for marble or granite, see [before marble and granite come up](/blog/before-marble-and-granite-come-up); for mosaics, see [removing mosaic tiles](/blog/mosaic-tile-removal))",
           "Sometimes the floor screed, when levels or drainage are changing",
           "Sometimes the false ceiling, to reach pipes, extract fans or lighting above (for leaks, see [water-damaged false ceilings](/blog/water-damaged-false-ceiling-removal))"
         ]
@@ -6108,7 +6461,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "In wet areas, the waterproofing under the tiles matters more than the tiles themselves. Tiling over leaves the old waterproofing in place and hides it. If there are signs of leaks, or you do not know how old the waterproofing is, removing the tiles lets the new waterproofing be done properly."
+        "text": "In wet areas, the waterproofing under the tiles matters more than the tiles themselves. Tiling over leaves the old waterproofing in place and hides it. If there are signs of leaks, or you do not know how old the waterproofing is, removing the tiles lets the new waterproofing be done properly. For small tiles, see [removing mosaic tiles](/blog/mosaic-tile-removal)."
       },
       {
         "type": "p",
@@ -6215,7 +6568,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), which regulates construction works in Dubai, deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). DDA asks for a study of the impact on neighbouring buildings. The method statement should explain how adjoining buildings, boundary walls, roads and footpaths will be protected while the work is under way."
+        "text": "[Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), which regulates construction works in Dubai, deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19). DDA asks for a study of the impact on neighbouring buildings, which matters even more for a [building with a basement](/blog/demolishing-building-with-basement-dubai). The method statement should explain how adjoining buildings, boundary walls, roads and footpaths will be protected while the work is under way."
       },
       {
         "type": "h3",
@@ -8428,7 +8781,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Through planning before anything comes down. A structural engineer should assess how the remaining structure will stay stable once the adjoining part is removed, and whether temporary supports are needed during the work. The cut line, the sequence and the protection measures then go into the method statement."
+        "text": "Through planning before anything comes down. A structural engineer should assess how the remaining structure will stay stable once the adjoining part is removed, and whether temporary supports are needed during the work. The cut line, the sequence and the protection measures then go into the method statement. Below ground, see [demolishing a building with a basement](/blog/demolishing-building-with-basement-dubai)."
       },
       {
         "type": "p",
@@ -8516,7 +8869,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Say whether the whole ceiling is being removed or only certain areas, and mark where removal stops. A plan or a photo with the area marked is the clearest way to show it."
+        "text": "Say whether the whole ceiling is being removed or only certain areas, and mark where removal stops. A plan or a photo with the area marked is the clearest way to show it. For tall rooms and stairwells, see [removing ceilings in double-height spaces](/blog/double-height-ceiling-removal)."
       },
       {
         "type": "p",
