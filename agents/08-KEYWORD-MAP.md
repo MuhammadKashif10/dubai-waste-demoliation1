@@ -103,6 +103,9 @@ _Created 2026-12-05. The single source of truth for which URL targets which keyw
 | I-54 | `/blog/demolishing-building-with-basement-dubai` | demolishing a building with a basement Dubai | basement demolition and backfill · retaining walls during demolition · underground car park demolition | I-how | `/services/partial-and-complete-building-demolition` | P3 |
 | I-55 | `/blog/double-height-ceiling-removal` | removing ceilings in double-height spaces | atrium ceiling removal · stairwell ceiling removal · high ceiling access | I-how | `/services/ceiling-and-false-ceiling-removal` | P3 |
 | I-56 | `/blog/mosaic-tile-removal` | removing mosaic tiles | glass mosaic removal · shower mosaic removal · mosaic feature wall removal | I-how | `/services/floor-and-wall-tile-removal` | P3 |
+| I-57 | `/blog/timber-metal-pvc-panel-ceiling-removal` | removing timber, metal and PVC panel ceilings | aluminium ceiling removal bathroom · wooden slat ceiling removal · PVC ceiling panel removal | I-how | `/services/ceiling-and-false-ceiling-removal` | P3 |
+| I-58 | `/blog/concrete-canopy-carport-roof-removal` | removing a concrete canopy or carport roof | entrance canopy demolition · carport slab removal · cantilever canopy removal | I-how | `/services/roof-demolition` | P3 |
+| I-59 | `/blog/hotel-room-strip-out-dubai` | hotel room strip-out Dubai | hotel refurbishment strip-out · stripping out hotel floors · FF&E removal hotel | I-how | `/services/interior-demolition-and-strip-out` | P3 |
 
 I-8 (`marble removal or polishing`) was merged into `/blog/before-marble-and-granite-come-up` on 2026-12-05 (rule in `14` §3); its keywords are now secondaries of that post (§3). I-10 to I-21 were added on 2026-12-05 with the 30-day plan (`30-DAY-SEO-CONTENT-PLAN.md`).
 

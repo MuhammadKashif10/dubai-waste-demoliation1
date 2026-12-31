@@ -37,6 +37,390 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "hotel-room-strip-out-dubai",
+    "title": "Stripping out hotel rooms while the hotel stays open",
+    "category": "Planning",
+    "excerpt": "How to plan a hotel room strip-out in Dubai while the hotel keeps operating: phasing, guest areas, noise windows, back-of-house routes, fire systems and waste.",
+    "answer": "Stripping out hotel rooms while the hotel stays open is mainly about keeping guests unaware of the work. Rooms are usually taken out of service floor by floor or in blocks, work runs within noise windows agreed with the operator, and workers and debris use service lifts and back-of-house routes only. Fire detection and alarms on occupied floors must keep working, so agree how they are handled with the hotel’s fire-safety contractor, and check whether a permit applies before work starts.",
+    "image": "/media/blog-stripout.jpg",
+    "imageAlt": "View through a doorway from a stripped concrete interior to open sky",
+    "publishedAt": "2026-12-31",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "floor-and-wall-tile-removal",
+      "ceiling-and-false-ceiling-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for hotel owners, operators, asset managers and project managers planning to strip out guest rooms ahead of a refurbishment, with the rest of the hotel trading. It covers phasing, protecting guests, routes, fire safety and waste. For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "How are the rooms phased?"
+      },
+      {
+        "type": "p",
+        "text": "Usually floor by floor, or in blocks of rooms grouped around a service lift, so that whole areas can be closed to guests together. Closing a full floor makes protection, noise control and fire safety much simpler than working on scattered rooms next to occupied ones. Agree the phasing with the operator early, because it decides room availability."
+      },
+      {
+        "type": "h2",
+        "text": "What comes out of a hotel room?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Furniture, fixtures and equipment that are not being reused",
+          "Carpets and other floor finishes: see [removing office carpet and vinyl](/blog/office-carpet-vinyl-flooring-removal)",
+          "Bathroom fittings, tiles and screens: see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation)",
+          "Wall finishes, panelling and headboards",
+          "Ceilings and light fittings, where the design replaces them"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Decide what is being kept, sold or donated before the strip-out, so it is removed carefully and stored separately."
+      },
+      {
+        "type": "h2",
+        "text": "Keeping guests unaware"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Noise windows agreed with the operator, with the loudest work at the quietest times",
+          "Work floors sealed from guest corridors, with signs and hoarding where needed",
+          "Workers and debris using service lifts and back-of-house routes only",
+          "Guest lifts, lobbies and corridors protected and kept clean"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the general principles, see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
+      },
+      {
+        "type": "h2",
+        "text": "Fire safety on a working hotel"
+      },
+      {
+        "type": "p",
+        "text": "Detectors, sprinklers and alarms protect the guests on every other floor, so they must keep working wherever people are staying. On the work floor, any change to detection, such as covering detectors against dust, should only happen as agreed with the hotel and its fire-safety contractor, and escape routes must stay clear."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Permits and approvals"
+      },
+      {
+        "type": "p",
+        "text": "Hotels are commercial premises. Dubai Municipality requires a decoration works permit for decoration works in commercial and similar units larger than 100 square metres ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)), and Dubai Development Authority areas use DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs). Ask the authority or your contractor whether your strip-out falls under a permit. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Waste from a hotel strip-out"
+      },
+      {
+        "type": "p",
+        "text": "Hotel strip-outs produce large volumes of bulky waste, usually moved at night through the loading bay. Plan collection times so trucks are not at the entrance in guest hours, and keep the weight receipts Dubai Municipality’s [guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) require for each trip. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Hotel strip-out checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Phasing agreed: floors or blocks closed together",
+          "Items to keep, sell or donate identified",
+          "Noise windows and back-of-house routes agreed with the operator",
+          "Guest areas protected; work floors sealed",
+          "Fire systems on occupied floors kept working; changes agreed with the fire contractor",
+          "Permit checked; night-time waste collections booked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the hotel location, the number of rooms and the phasing you have in mind."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "concrete-canopy-carport-roof-removal",
+    "title": "Removing a concrete canopy or carport roof",
+    "category": "Demolition",
+    "excerpt": "What to plan before a concrete entrance canopy, carport roof or overhang is removed: how it is held up, engineer’s design, approvals, protection and waste.",
+    "answer": "A concrete canopy over an entrance, a carport roof or a roof overhang is part of the building’s structure, often cantilevered from it or carried on columns, so removing it is structural demolition. An engineer should confirm how it is supported and how it can come down without damaging the building, usually by propping it from below and cutting it in a planned sequence. It needs a permit, and in a community the master developer may need to approve the change to the building’s appearance.",
+    "image": "/media/svc-building.jpg",
+    "imageAlt": "Concrete building frame standing on a cleared plot with the Dubai skyline behind",
+    "publishedAt": "2026-12-31",
+    "relatedServices": [
+      "roof-demolition",
+      "partial-and-complete-building-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for villa and building owners removing a concrete entrance canopy, a carport roof, a balcony roof or an overhang, to replace it or open up the frontage. For the work itself, see our [roof demolition service](/services/roof-demolition), which includes partial removal of a roof structure."
+      },
+      {
+        "type": "h2",
+        "text": "How is a canopy held up?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cantilevered: projecting from the building with no columns, held by reinforcement tied into the floor or beam behind",
+          "On columns: a slab supported by columns at the front and the building at the back",
+          "Hung: suspended from the building with steel ties or brackets"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A cantilevered canopy is held by the structure it sticks out from, so cutting it carelessly can damage that structure or make the canopy drop. Only an engineer, with the drawings and a site check, should confirm how yours is supported."
+      },
+      {
+        "type": "h2",
+        "text": "What does the engineer decide?"
+      },
+      {
+        "type": "p",
+        "text": "How the canopy will be supported while it is cut, often with props from below, where the cut line goes, and in what order the pieces come down. The engineer also says how the edge left on the building should be finished and protected, so exposed reinforcement does not rust."
+      },
+      {
+        "type": "h2",
+        "text": "Permits and approvals"
+      },
+      {
+        "type": "p",
+        "text": "Removing part of a structure is construction work that needs a permit ([Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), Articles 3 and 4). In Dubai Development Authority areas, structural changes go through a building modification request ([DDA permits and NOCs](https://dda.gov.ae/en/planning-development/construction/permits-nocs), checked December 2026). A canopy is part of how the building looks from outside: in a jointly owned building, substantial changes to the external appearance need approval from the Master Developer, the Dubai Land Department and the competent authority ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 39), and villa communities usually have their own rules. See the [villa modification permit in Dubai](/blog/villa-modification-permit-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Services, drainage and protection"
+      },
+      {
+        "type": "p",
+        "text": "Canopies often carry lights, cameras, signs and rainwater drainage. Have these disconnected and rerouted first. Protect the facade, doors and windows nearby, and close off the area below, especially where a carport sits next to a road, pavement or neighbour. Local Order No. 3 of 1999 deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "In what order is it removed?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Permit and approvals in place; engineer’s design agreed",
+          "Services, lights and drainage disconnected",
+          "Area below closed off; facade protected",
+          "Canopy propped as the engineer specifies",
+          "Cut and lowered in the planned sequence",
+          "Edge on the building finished and protected"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Waste and next steps"
+      },
+      {
+        "type": "p",
+        "text": "Concrete and reinforcement are heavy and need loading space close by. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal). For a standalone garage or store, see [demolishing a villa outbuilding](/blog/villa-outbuilding-demolition-planning); for roof openings, see [removing part of a roof for an extension](/blog/roof-removal-for-extension-dubai)."
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, photos of the canopy from above and below, and drawings if you have them."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16 and 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Building Modification Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "timber-metal-pvc-panel-ceiling-removal",
+    "title": "Removing timber, metal and PVC panel ceilings",
+    "category": "Removal",
+    "excerpt": "What to plan before a timber, metal or PVC panel ceiling comes down: how it is fixed, kitchen and bathroom fittings above it, moisture, reuse and the waste.",
+    "answer": "Timber slatted ceilings, metal strip or panel ceilings and PVC panels are usually clipped into carriers or fixed to battens, so they come down panel by panel rather than being broken up. In kitchens and bathrooms, the space above often holds extract fans, lights and pipes, and sometimes moisture or mould from old leaks. Have fittings disconnected first, check for damp above the panels, decide whether metal or timber panels will be reused, and keep different materials apart for the waste.",
+    "image": "/media/svc-ceiling.jpg",
+    "imageAlt": "Office ceiling partly removed, exposing pipes, ducts and cables above",
+    "publishedAt": "2026-12-31",
+    "relatedServices": [
+      "ceiling-and-false-ceiling-removal",
+      "interior-demolition-and-strip-out",
+      "floor-and-wall-tile-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, landlords and facility managers removing ceilings that are not gypsum or grid: timber slats and boards, metal strip or panel ceilings common in kitchens and bathrooms, and PVC panels. For gypsum, see [taking down a false ceiling during a refit](/blog/taking-down-a-false-ceiling); for lay-in tiles, see [taking out a tile-and-grid ceiling](/blog/tile-and-grid-ceiling-removal-planning). For the work itself, see our [ceiling and false ceiling removal service](/services/ceiling-and-false-ceiling-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "How are these ceilings fixed?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Metal strip and panel ceilings: usually clipped into metal carriers hung from the slab",
+          "Timber slats or boards: screwed, nailed or clipped to timber or metal battens",
+          "PVC panels: slotted together and fixed to battens, often with edge trims"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Remove one panel at an edge or access point first to see how it is fixed. That decides whether panels can come out whole for reuse or will be broken during removal."
+      },
+      {
+        "type": "h2",
+        "text": "What is above a kitchen or bathroom ceiling?"
+      },
+      {
+        "type": "p",
+        "text": "Extract fans and their ducts, downlights and their drivers, water and waste pipes, and sometimes an air-conditioning unit. Have an electrician and the right trades disconnect and make these safe before the panels come down. In an apartment, pipes that serve other units are common parts of the building ([Law No. (6) of 2019](${LAW6}), Article 7): ask building management before anything shared is touched."
+      },
+      {
+        "type": "h2",
+        "text": "Moisture and mould"
+      },
+      {
+        "type": "p",
+        "text": "Panel ceilings in wet rooms often hide old leaks: stained carriers, wet insulation or mould on the slab. If you find them, find and fix the leak before the new ceiling goes up, and let everything dry. See [removing a water-damaged false ceiling](/blog/water-damaged-false-ceiling-removal)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Reuse and waste"
+      },
+      {
+        "type": "p",
+        "text": "Metal panels and timber in good condition can sometimes be reused if they are removed carefully. Otherwise, keep metal, timber and plastic apart where you can: Dubai Municipality may require waste to be segregated or sorted ([Law No. (18) of 2024](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html), Article 16). See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Approvals"
+      },
+      {
+        "type": "p",
+        "text": "For offices, shops and other commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)). In apartments, building management sets the procedure and the working hours. For bathrooms as a whole, see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation)."
+      },
+      {
+        "type": "h2",
+        "text": "Panel ceiling checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Fixing method checked at an edge or access panel",
+          "Fans, lights and pipes disconnected by the right trades",
+          "Shared pipes checked with building management",
+          "Damp and mould dealt with before a new ceiling",
+          "Reuse decided; materials kept apart for the waste",
+          "Permit and building approval checked"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the type of ceiling and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 7 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (18) of 2024 Regulating Waste Management in Dubai, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "mosaic-tile-removal",
     "title": "Removing mosaic tiles: what to plan",
     "category": "Removal",
@@ -806,7 +1190,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Outbuildings often have their own electricity, water, drainage, air-conditioning and sometimes a kitchen or bathroom, fed from the main villa or directly. Trace and disconnect every service at a point that keeps the villa working: see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
+        "text": "Outbuildings often have their own electricity, water, drainage, air-conditioning and sometimes a kitchen or bathroom, fed from the main villa or directly. Trace and disconnect every service at a point that keeps the villa working (a [carport roof](/blog/concrete-canopy-carport-roof-removal) attached to the villa is a separate job): see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
       },
       {
         "type": "h2",
@@ -919,7 +1303,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Many villas have a decorative pitched roof built over a flat concrete slab. Find out which kind you have from the drawings or a look into the roof space, because it changes the whole job."
+        "text": "Many villas have a decorative pitched roof built over a flat concrete slab. Find out which kind you have from the drawings or a look into the roof space, because it changes the whole job. For concrete overhangs and carports, see [removing a concrete canopy or carport roof](/blog/concrete-canopy-carport-roof-removal)."
       },
       {
         "type": "h2",
@@ -1412,7 +1796,7 @@ export const posts: Post[] = [
       {
         "type": "ul",
         "items": [
-          "Lay-in ceiling tiles, often mineral fibre or metal",
+          "Lay-in ceiling tiles, often mineral fibre or metal (for clip-in strip and panel ceilings, see [timber, metal and PVC panel ceilings](/blog/timber-metal-pvc-panel-ceiling-removal))",
           "Main runners and cross tees that form the grid",
           "Wall angle around the edges of the room",
           "Hanger wires or rods fixed to the slab above"
@@ -2536,7 +2920,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If you are not sure, lift a corner in a quiet spot or ask the building for the original fit-out drawings."
+        "text": "If you are not sure, lift a corner in a quiet spot or ask the building for the original fit-out drawings. The same choices come up in [hotel room strip-outs](/blog/hotel-room-strip-out-dubai)."
       },
       {
         "type": "h2",
@@ -4198,7 +4582,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Check the insulation, cables and fittings above as well: wet insulation holds water, and anything electrical that got wet should be checked before it is used again."
+        "text": "Check the insulation, cables and fittings above as well: wet insulation holds water, and anything electrical that got wet should be checked before it is used again. Leaks often show up above [metal and PVC bathroom ceilings](/blog/timber-metal-pvc-panel-ceiling-removal)."
       },
       {
         "type": "h2",
@@ -5022,7 +5406,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Roofs often carry air-conditioning units, water tanks, solar panels, antennas and pipes. Anything in or near the area being removed has to be disconnected and moved first, by the right trades: see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
+        "text": "Roofs often carry air-conditioning units, water tanks, solar panels, antennas and pipes. Anything in or near the area being removed, including [canopies and overhangs](/blog/concrete-canopy-carport-roof-removal), has to be disconnected and moved first, by the right trades: see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai)."
       },
       {
         "type": "h2",
@@ -5543,7 +5927,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route. For shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai); for your own household, see [staying at home during removal work](/blog/staying-at-home-during-renovation-removal-work)."
+        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route. For shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai); for your own household, see [staying at home during removal work](/blog/staying-at-home-during-renovation-removal-work); for hotels, see [stripping out hotel rooms while the hotel stays open](/blog/hotel-room-strip-out-dubai)."
       },
       {
         "type": "p",
@@ -5888,7 +6272,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for office tenants and facility managers handing a unit back at the end of a lease in Dubai. It covers what the lease and the law ask for, the usual handback standards, permits, waste records and the final inspection. For homes, see [moving out of a rental in Dubai](/blog/restore-rented-apartment-original-condition-dubai) instead; for warehouses, see [industrial unit strip-out](/blog/warehouse-industrial-unit-strip-out-dubai), and for shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai)."
+        "text": "This guide is for office tenants and facility managers handing a unit back at the end of a lease in Dubai. It covers what the lease and the law ask for, the usual handback standards, permits, waste records and the final inspection. For homes, see [moving out of a rental in Dubai](/blog/restore-rented-apartment-original-condition-dubai) instead; for warehouses, see [industrial unit strip-out](/blog/warehouse-industrial-unit-strip-out-dubai), and for shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai); for hotels, see [hotel room strip-out](/blog/hotel-room-strip-out-dubai)."
       },
       {
         "type": "p",
@@ -8897,7 +9281,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "They are built differently, so say which you have. A [grid ceiling](/blog/tile-and-grid-ceiling-removal-planning) has lay-in tiles sitting in a suspended metal grid. A gypsum ceiling, also called plasterboard or drywall, is made of boards fixed to a hidden frame and finished to a smooth surface. Many spaces have both, for example a grid in open areas and gypsum around the edges or in feature areas."
+        "text": "They are built differently, so say which you have. A [grid ceiling](/blog/tile-and-grid-ceiling-removal-planning) has lay-in tiles sitting in a suspended metal grid. A gypsum ceiling, also called plasterboard or drywall, is made of boards fixed to a hidden frame and finished to a smooth surface. Many spaces have both, for example a grid in open areas and gypsum around the edges or in feature areas; kitchens and bathrooms often have [metal or PVC panel ceilings](/blog/timber-metal-pvc-panel-ceiling-removal)."
       },
       {
         "type": "p",

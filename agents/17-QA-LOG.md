@@ -4,6 +4,57 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2026-12-31 · I-57, I-58 and I-59 (new, below the pass mark)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-57 | `/blog/timber-metal-pvc-panel-ceiling-removal` | `/media/svc-ceiling.jpg` (also I-14, I-17, I-41) |
+| I-58 | `/blog/concrete-canopy-carport-roof-removal` | `/media/svc-building.jpg` (also I-2, I-22, I-43) |
+| I-59 | `/blog/hotel-room-strip-out-dubai` | `/media/blog-stripout.jpg` (also E-2, I-33) |
+
+### Owner decision
+
+Owner's standing choice (2026-12-26) to publish three articles per request below the pass mark, within confirmed services (ceiling finishes; partial removal of a roof structure; strip-outs). I-59 is a sector variant of the occupied-building and strip-out guides: the kind of page the plan warns can drift towards doorway content, so it is on the watch list. It states no tourism-authority requirement (none sourced).
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-57 | I-58 | I-59 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos and structural wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 3 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 45 / 156 | 42 / 155 | 52 / 159 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-57 from E-6, I-26, I-45; I-58 from I-9, I-49, I-50; I-59 from I-6, I-19, I-37 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 122 static pages |
+| Smoke test (all 111 sitemap URLs, clean server) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-57 | I-58 | I-59 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 1 | 1 | 1 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **11** | **11** | **11** |
+
+Watch list (`13` §7) now 20 pages: add I-57 vs the ceiling service; I-58 vs I-9 and the roof service; I-59 vs I-19 and the strip-out service.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/timber-metal-pvc-panel-ceiling-removal https://dubaidemolitionwaste.com/blog/concrete-canopy-carport-roof-removal https://dubaidemolitionwaste.com/blog/hotel-room-strip-out-dubai`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+
+---
+
 ## 2026-12-30 · I-54, I-55 and I-56 (new, below the pass mark)
 
 | ID | URL | Image (existing file reused) |
