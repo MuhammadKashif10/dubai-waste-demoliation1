@@ -106,6 +106,9 @@ _Created 2026-12-05. The single source of truth for which URL targets which keyw
 | I-57 | `/blog/timber-metal-pvc-panel-ceiling-removal` | removing timber, metal and PVC panel ceilings | aluminium ceiling removal bathroom · wooden slat ceiling removal · PVC ceiling panel removal | I-how | `/services/ceiling-and-false-ceiling-removal` | P3 |
 | I-58 | `/blog/concrete-canopy-carport-roof-removal` | removing a concrete canopy or carport roof | entrance canopy demolition · carport slab removal · cantilever canopy removal | I-how | `/services/roof-demolition` | P3 |
 | I-59 | `/blog/hotel-room-strip-out-dubai` | hotel room strip-out Dubai | hotel refurbishment strip-out · stripping out hotel floors · FF&E removal hotel | I-how | `/services/interior-demolition-and-strip-out` | P3 |
+| I-60 | `/blog/combining-two-apartments-dubai` | combining two apartments Dubai | joining two apartments · removing the wall between apartments · merging units approval | I-how | `/services/wall-and-partition-demolition` | P3 |
+| I-61 | `/blog/large-format-porcelain-tile-removal` | removing large-format porcelain tiles | porcelain slab removal · big tile removal · large wall tile removal | I-how | `/services/floor-and-wall-tile-removal` | P3 |
+| I-62 | `/blog/school-nursery-strip-out-holidays` | school strip-out during the holidays Dubai | nursery refurbishment strip-out · classroom strip-out · summer school works | I-how | `/services/interior-demolition-and-strip-out` | P3 (sector variant) |
 
 I-8 (`marble removal or polishing`) was merged into `/blog/before-marble-and-granite-come-up` on 2026-12-05 (rule in `14` §3); its keywords are now secondaries of that post (§3). I-10 to I-21 were added on 2026-12-05 with the 30-day plan (`30-DAY-SEO-CONTENT-PLAN.md`).
 

@@ -4,6 +4,66 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2027-01-01 · I-60, I-61 and I-62 (new, below the pass mark)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-60 | `/blog/combining-two-apartments-dubai` | `/media/svc-partition.jpg` (also I-1, I-36, I-44) |
+| I-61 | `/blog/large-format-porcelain-tile-removal` | `/media/svc-granite.jpg` (also I-7, I-27) |
+| I-62 | `/blog/school-nursery-strip-out-holidays` | `/media/services-header.jpg` (also I-6, I-37) |
+
+### Owner decision
+
+Owner's standing choice (2026-12-26) to publish three articles per request below the pass mark, within confirmed services. I-60 states no DLD procedure for merging titles; it tells owners to ask DLD and the developer. I-62 is a sector variant (watch list) and states no education-authority requirement (none sourced).
+
+### Consistency fix
+
+I-56 (mosaic) said a large tile "comes off in one piece"; corrected to "in a few big pieces" to match I-61.
+
+### Source re-check deadline
+
+`13` §3 requires every regulatory statement to link a level A source re-checked within 30 days. The level A sources (O-5, O-16, O-17, O-19, O-20, O-23) were read on 2026-12-05, so that window closes on **2027-01-04**. This environment cannot reach dlp.dubai.gov.ae or dda.gov.ae. Before any further regulatory article, or as part of the 3-month refresh (`13` §6), the sources need to be re-read by hand and `03` updated.
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-60 | I-61 | I-62 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced; "checked" shows December 2026 (the actual reading) | ✓ | ✓ | ✓ | |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | |
+| Waste rule; asbestos and structural wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 3 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | |
+| Title ≤ 60; description 120–160 | 56 / 158 | 51 / 154 | 55 / 160 | I-61 description shortened in QA (was 162) |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-60 from I-10, I-12, I-48; I-61 from I-7, I-28, I-56; I-62 from I-19, I-22, I-38 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 125 static pages |
+| Smoke test (all 114 sitemap URLs, clean server) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-60 | I-61 | I-62 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 2 | 1 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 2 | 1 | 1 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **12** | **10** | **11** |
+
+I-60 reaches the pass mark (a distinct question with level A sourcing). Watch list (`13` §7) now 22 pages: add I-61 vs I-7 and the tile service; I-62 vs I-19 and I-59.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/combining-two-apartments-dubai https://dubaidemolitionwaste.com/blog/large-format-porcelain-tile-removal https://dubaidemolitionwaste.com/blog/school-nursery-strip-out-holidays`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] **By 2027-01-04:** re-read the level A sources (Dubai Legislation Portal, DDA) and update `03`
+
+---
+
 ## 2026-12-31 · I-57, I-58 and I-59 (new, below the pass mark)
 
 | ID | URL | Image (existing file reused) |

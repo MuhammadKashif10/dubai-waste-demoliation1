@@ -37,6 +37,361 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "school-nursery-strip-out-holidays",
+    "title": "Strip-outs in schools and nurseries during the holidays",
+    "category": "Planning",
+    "excerpt": "How to plan a strip-out in a school or nursery in Dubai during the holidays: fitting the break, keeping people apart from the work, routes, safety and handover.",
+    "answer": "A strip-out in a school or nursery is usually squeezed into the holidays, so the programme has to fit the break with time left for the fit-out and a safe handover before pupils return. Even in the holidays, staff, cleaners or summer activities may be on site, so the work area must be fully separated, with its own entrance and routes where possible. Summer holidays also overlap the UAE midday break for outdoor work, which affects loading and any outdoor tasks.",
+    "image": "/media/services-header.jpg",
+    "imageAlt": "Open-plan floor stripped back to bare concrete, with columns and overhead cable trays",
+    "publishedAt": "2027-01-01",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "ceiling-and-false-ceiling-removal",
+      "floor-and-wall-tile-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for school and nursery owners, operators and facility managers planning a strip-out ahead of refurbishment. It covers timing, separating the work from anyone on site, safety and handover. For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "Fitting the work into the break"
+      },
+      {
+        "type": "p",
+        "text": "Work back from the first day of term. The programme has to leave time for the strip-out, the fit-out, cleaning and checks, and a margin for surprises found once finishes come off. Decide early what is stripped, because approvals and contractor booking can take much of the break if they start late."
+      },
+      {
+        "type": "p",
+        "text": "In summer, the UAE midday break stops outdoor work in direct sunlight in the middle of the day, which affects loading and any outdoor tasks: see [planning demolition work around the UAE midday break](/blog/midday-break-demolition-planning-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Keeping people away from the work"
+      },
+      {
+        "type": "p",
+        "text": "Schools are rarely empty in the holidays: staff, cleaners, maintenance teams or summer activities may be in the building. Separate the work area completely, ideally with its own entrance, and keep workers and debris on their own routes. Follow the school’s own rules for contractors on site. For the general principles, see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works)."
+      },
+      {
+        "type": "h2",
+        "text": "What usually comes out?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Classroom finishes: flooring, wall panels and boards",
+          "Ceilings and lighting, where the design replaces them",
+          "Partitions, to change room layouts",
+          "Toilets and washrooms, in a washroom refurbishment: see [bathroom strip-out before renovation](/blog/bathroom-strip-out-before-renovation)",
+          "Fixed furniture and storage"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Safety and older buildings"
+      },
+      {
+        "type": "p",
+        "text": "Fire alarms and detection must keep protecting any part of the building in use. Agree with the school and its fire-safety contractor how the work area is handled. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property during construction works (Article 16)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Permits, waste and handover"
+      },
+      {
+        "type": "p",
+        "text": "Ask the authority or your contractor whether a permit applies: Dubai Municipality requires a decoration works permit for decoration works in commercial, professional and similar units larger than 100 square metres ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)). Plan waste collections outside any hours when people are arriving or leaving, and keep the weight receipts Dubai Municipality’s [guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) require. At the end, hand the space over clean and safe: see [handing over to the fit-out contractor](/blog/strip-out-handover-to-fit-out)."
+      },
+      {
+        "type": "h2",
+        "text": "School strip-out checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Programme worked back from the first day of term",
+          "Scope and approvals settled early",
+          "Work area fully separated; own entrance and routes",
+          "School’s contractor rules followed",
+          "Fire systems kept working for areas in use",
+          "Summer midday break allowed for; waste collections timed; handover planned"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the areas involved and the dates of the break."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "large-format-porcelain-tile-removal",
+    "title": "Removing large-format porcelain tiles: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before large-format porcelain tiles or slabs come up: full adhesive beds, weight, sharp edges, wall tiles, the surface left behind and waste.",
+    "answer": "Large-format porcelain tiles and slabs are usually laid on a full bed of adhesive, so they rarely lift in one piece: they crack into large, heavy, sharp pieces, and the adhesive stays behind. On walls, a loosened piece can fall suddenly. Plan protection for the workers and the floors around, controlled removal on walls, how the adhesive and surface will be prepared for the next finish, and how the heavy waste will leave the building.",
+    "image": "/media/svc-granite.jpg",
+    "imageAlt": "Dark polished stone floor tiles ending at an exposed strip of bare screed",
+    "publishedAt": "2027-01-01",
+    "relatedServices": [
+      "floor-and-wall-tile-removal",
+      "marble-and-granite-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for homeowners, landlords and fit-out managers removing big porcelain tiles or thin porcelain slabs from floors or walls. It covers what makes them different from smaller tiles and what to plan. For the work itself, see our [floor and wall tile removal service](/services/floor-and-wall-tile-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "What makes large-format tiles different?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A full adhesive bed: large tiles are laid with adhesive under the whole tile, so they bond strongly",
+          "Weight: a single large tile is heavy, and pieces are awkward to handle",
+          "Hardness: porcelain is dense, so it cracks into large, sharp fragments rather than lifting cleanly",
+          "Levelling systems: clips and wedges used to keep tiles flat may be left in the joints"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tiles on walls"
+      },
+      {
+        "type": "p",
+        "text": "Large tiles on walls, such as in bathrooms, lobbies and feature walls, are the highest-risk part. A tile loosened at one edge can drop suddenly. Removal works from the top down, with pieces supported and lowered, and the area below kept clear. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers and others during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Protecting people and finishes"
+      },
+      {
+        "type": "p",
+        "text": "Workers need gloves, eye protection and suitable footwear against sharp edges. Protect any floor or wall that stays, especially where the tiles meet stone, timber or a threshold: see [removing skirting and thresholds](/blog/skirting-and-threshold-removal)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "What is left underneath?"
+      },
+      {
+        "type": "p",
+        "text": "Usually a thick, hard adhesive bed over the screed or wall. Whether it must come off depends on the next finish. Agree with the next installer what the surface needs to be, because grinding off a full adhesive bed takes time and produces dust. See [remove old tiles or tile over them?](/blog/remove-tiles-or-tile-over) for the removal depths."
+      },
+      {
+        "type": "h2",
+        "text": "Approvals and waste"
+      },
+      {
+        "type": "p",
+        "text": "In an apartment, building management sets working hours for noisy work, and occupiers follow the building’s rules ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 6). For commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)). Broken porcelain is heavy, sharp waste: bag it securely and plan lift use and collections. See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Large-format tile checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Floors and walls involved, and tile sizes, listed",
+          "Wall tiles removed from the top down with the area below clear",
+          "Workers protected against sharp edges",
+          "Surface preparation agreed with the next installer",
+          "Finishes that stay protected",
+          "Building rules checked; heavy waste bagged and collected"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For small tiles, see [removing mosaic tiles](/blog/mosaic-tile-removal). Call or WhatsApp us with the location, the area, the tile size and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 6 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "combining-two-apartments-dubai",
+    "title": "Combining two apartments in Dubai: the wall between them",
+    "category": "Planning",
+    "excerpt": "What to check before removing the wall between two apartments in Dubai: whether it is structural or a separating wall, approvals, fire and sound, and records.",
+    "answer": "Combining two apartments in Dubai means opening or removing the wall between them, and that wall is rarely an ordinary partition: it may be structural, and it usually separates the units for fire and sound. Under Law No. 6 of 2019, substantial changes to the structure need approval from the Master Developer, the Dubai Land Department and the competent authority, and building management will have its own requirements. Get an engineer’s assessment and those approvals before any design or quote.",
+    "image": "/media/svc-partition.jpg",
+    "imageAlt": "Open office floor where internal partitions have been taken down",
+    "publishedAt": "2027-01-01",
+    "relatedServices": [
+      "wall-and-partition-demolition",
+      "interior-demolition-and-strip-out",
+      "partial-and-complete-building-demolition"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners of two neighbouring apartments, side by side or one above the other, who want to join them into one home. It covers the wall between the units, the approvals and what else to check. For changes inside a single apartment, see [renovating an apartment in Dubai: the approvals you need](/blog/apartment-renovation-approval-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "What kind of wall is between the units?"
+      },
+      {
+        "type": "p",
+        "text": "Often more than a partition. The wall between two apartments may be part of the building’s structure, and it is usually built to separate the units for fire and sound. Under [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), structural walls are common parts of the building (Article 7), and each unit’s boundaries are set out in the building’s records (Article 9). Have a structural engineer confirm what the wall is before anything else: see [is that wall load-bearing?](/blog/load-bearing-wall-dubai)"
+      },
+      {
+        "type": "h2",
+        "text": "Which approvals are needed?"
+      },
+      {
+        "type": "p",
+        "text": "Under Article 39 of Law No. 6 of 2019, substantial alterations to the structure or external appearance need approval from the Master Developer, the Dubai Land Department (DLD) and the competent authority. Building management will have its own procedure, and modifications are construction works that need a permit ([Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), Articles 3 and 4)."
+      },
+      {
+        "type": "p",
+        "text": "Ask the DLD and the developer too whether the two units need to be formally combined in the ownership records, and what that means for service accounts and fees. Tenants need the landlord’s permission first ([Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html), Article 19)."
+      },
+      {
+        "type": "h2",
+        "text": "Fire and sound separation"
+      },
+      {
+        "type": "p",
+        "text": "A wall between apartments helps stop fire and noise passing from one home to the next. Opening it changes the building’s fire compartments, so building management and its fire-safety consultant need to agree how fire separation to corridors and other units is kept. Units one above the other raise the same question for the floor slab between them."
+      },
+      {
+        "type": "h2",
+        "text": "What else has to change?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Services: two sets of electricity, water and air-conditioning, and possibly two kitchens, to combine or remove",
+          "Doors: one front door may be closed up, which changes the corridor side too",
+          "Floors: the two units may have different finishes or levels",
+          "Stairs, for units one above the other: a new opening in the slab needs an engineered design"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For a new doorway rather than removing the whole wall, see [making an opening in a wall](/blog/make-opening-in-wall-dubai). For the finishes, see [making good after partition removal](/blog/making-good-after-partition-removal)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "Combining apartments checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Engineer’s assessment of the separating wall or slab",
+          "Approvals from the Master Developer, DLD and the competent authority where the structure changes",
+          "Building management procedure, and fire separation agreed with its fire-safety consultant",
+          "Ownership records and service accounts checked with DLD and the developer",
+          "Permit in place; services, doors and floors planned"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "When the approvals are in place, call or WhatsApp us with the building, both unit numbers, the engineer’s design and photos. For the work itself, see our [wall and partition demolition service](/services/wall-and-partition-demolition)."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Articles 7, 9 and 39 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3 and 4 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Article 19 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "hotel-room-strip-out-dubai",
     "title": "Stripping out hotel rooms while the hotel stays open",
     "category": "Planning",
@@ -445,7 +800,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A mosaic is made of many small pieces, each bonded with adhesive and surrounded by grout. Where a large tile comes off in one piece, a mosaic comes off in fragments, and the adhesive under it covers the whole surface. Expect more time per square metre, more noise and more dust than with large-format tiles."
+        "text": "A mosaic is made of many small pieces, each bonded with adhesive and surrounded by grout. Where a [large tile](/blog/large-format-porcelain-tile-removal) comes off in a few big pieces, a mosaic comes off in fragments, and the adhesive under it covers the whole surface. Expect more time per square metre, more noise and more dust than with large-format tiles."
       },
       {
         "type": "h2",
@@ -1421,7 +1776,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Check before anything else. A wall between two rooms can carry load, especially in villas, and only a structural engineer can confirm it: see [is that wall load-bearing?](/blog/load-bearing-wall-dubai) In an apartment building, structural walls are common parts of the building, while non-load-bearing internal walls belong to the unit ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Articles 7 and 9). If the wall is structural, an opening may still be possible with an engineer’s design: see [making an opening in a wall](/blog/make-opening-in-wall-dubai)."
+        "text": "Check before anything else. A wall between two rooms can carry load, especially in villas (a wall between two apartments is a different matter: see [combining two apartments](/blog/combining-two-apartments-dubai)), and only a structural engineer can confirm it: see [is that wall load-bearing?](/blog/load-bearing-wall-dubai) In an apartment building, structural walls are common parts of the building, while non-load-bearing internal walls belong to the unit ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Articles 7 and 9). If the wall is structural, an opening may still be possible with an engineer’s design: see [making an opening in a wall](/blog/make-opening-in-wall-dubai)."
       },
       {
         "type": "h2",
@@ -2774,7 +3129,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Because it is where responsibility changes hands. Anything left unfinished, unsafe or undocumented at this point becomes a dispute later: who removes leftover debris, who repairs a damaged slab, who reconnects a service that was cut, especially after a [fire-damage strip-out](/blog/strip-out-after-fire-damage). A short, written handover avoids most of that."
+        "text": "Because it is where responsibility changes hands. Anything left unfinished, unsafe or undocumented at this point becomes a dispute later: who removes leftover debris, who repairs a damaged slab, who reconnects a service that was cut, especially after a [fire-damage strip-out](/blog/strip-out-after-fire-damage). A short, written handover avoids most of that, and matters most when a deadline is fixed, such as the start of term after a [school holiday strip-out](/blog/school-nursery-strip-out-holidays)."
       },
       {
         "type": "h2",
@@ -4317,7 +4672,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Map it before deciding anything. Tapping each tile lightly with something hard, such as the handle of a screwdriver, shows which ones sound hollow. Mark them with tape and photograph the floor, so the extent is clear to anyone quoting."
+        "text": "Map it before deciding anything. Tapping each tile lightly with something hard, such as the handle of a screwdriver, shows which ones sound hollow. Mark them with tape and photograph the floor, so the extent is clear to anyone quoting. Hollow spots under [large-format tiles](/blog/large-format-porcelain-tile-removal) are common where the adhesive bed was incomplete."
       },
       {
         "type": "ul",
@@ -5077,7 +5432,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A summer rule that stops work outdoors in direct sunlight during the hottest hours of the day, to protect workers from heat stress. It is set each year by the Ministry of Human Resources and Emiratisation; see its [midday break guidance](https://mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break)."
+        "text": "A summer rule that stops work outdoors in direct sunlight during the hottest hours of the day, to protect workers from heat stress. It is set each year by the Ministry of Human Resources and Emiratisation; see its [midday break guidance](https://mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break). It often overlaps [school holiday strip-outs](/blog/school-nursery-strip-out-holidays)."
       },
       {
         "type": "p",
@@ -5927,7 +6282,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route. For shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai); for your own household, see [staying at home during removal work](/blog/staying-at-home-during-renovation-removal-work); for hotels, see [stripping out hotel rooms while the hotel stays open](/blog/hotel-room-strip-out-dubai)."
+        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route (for schools, see [holiday strip-outs](/blog/school-nursery-strip-out-holidays)). For shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai); for your own household, see [staying at home during removal work](/blog/staying-at-home-during-renovation-removal-work); for hotels, see [stripping out hotel rooms while the hotel stays open](/blog/hotel-room-strip-out-dubai)."
       },
       {
         "type": "p",
@@ -6858,7 +7213,7 @@ export const posts: Post[] = [
       {
         "type": "ul",
         "items": [
-          "Tiles sound, flat, dry and the height works: tiling over may be possible, if the new products allow it.",
+          "Tiles sound, flat, dry and the height works: tiling over may be possible, if the new products allow it (harder with [large-format tiles](/blog/large-format-porcelain-tile-removal)).",
           "Any loose, hollow or cracked tiles: remove them.",
           "Wet area with leaks or unknown waterproofing: remove the tiles.",
           "Height problems at doors, thresholds or units: remove the tiles.",
@@ -7319,7 +7674,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Not the individual owner. Under [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), which governs jointly owned property in Dubai, the structural components of a building, including main supports, columns and structural walls, are common parts (Article 7). Your unit includes its non-load-bearing internal walls, but not the structure (Article 9)."
+        "text": "Not the individual owner. Under [Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), which governs jointly owned property in Dubai, the structural components of a building, including main supports, columns and structural walls, are common parts (Article 7), which matters most when [combining two apartments](/blog/combining-two-apartments-dubai). Your unit includes its non-load-bearing internal walls, but not the structure (Article 9)."
       },
       {
         "type": "p",
@@ -7991,7 +8346,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "For substantial changes to the structure or the outside of the building. Article 39(a) says an occupant may make substantial alterations or modifications to the structure or external appearance of the unit, or to any part of the jointly owned property, only after approval from the Master Developer, the Dubai Land Department (DLD) and the competent authority. This applies on top of the construction laws, not instead of them."
+        "text": "For substantial changes to the structure or the outside of the building. Article 39(a) says an occupant may make substantial alterations or modifications to the structure or external appearance of the unit, or to any part of the jointly owned property, only after approval from the Master Developer, the Dubai Land Department (DLD) and the competent authority. This applies on top of the construction laws, not instead of them. Joining two units is a common example: see [combining two apartments](/blog/combining-two-apartments-dubai)."
       },
       {
         "type": "p",
