@@ -4,6 +4,58 @@ _One entry per release, newest first. Each entry records the `13` §3 pre-publis
 
 ---
 
+## 2027-01-02 · I-63, I-64 and I-65 (new, below the pass mark)
+
+| ID | URL | Image (existing file reused) |
+| --- | --- | --- |
+| I-63 | `/blog/epoxy-resin-floor-coating-removal` | `/media/services-header.jpg` (also I-6, I-37, I-62) |
+| I-64 | `/blog/fire-damaged-building-demolition-dubai` | `/media/svc-waste.jpg` (also I-5) |
+| I-65 | `/blog/clinic-medical-unit-strip-out-dubai` | `/media/svc-stripout.jpg` (also I-10, I-24, I-48) |
+
+### Owner decision
+
+Owner's standing choice (2026-12-26) to publish three articles per request below the pass mark, within confirmed services. I-64 states no emergency-demolition procedure (none sourced). I-65 leaves clinical waste, medical gases and lead-lined rooms to the operator and specialists, claims none of that work for the business, and states no health-authority requirement (none sourced). Published inside the 30-day source window (closes 2027-01-04).
+
+### Pre-publish checklist (`13` §3)
+
+| Check | I-63 | I-64 | I-65 | Note |
+| --- | --- | --- | --- | --- |
+| Primary keyword unique, recorded in `08` and `14` first | ✓ | ✓ | ✓ | |
+| Regulatory statements sourced | ✓ | ✓ | ✓ | |
+| No banned words; British spelling; phone only, no email | ✓ | ✓ | ✓ | "laboratory" flagged by the script's pattern; correct British spelling |
+| Waste rule; asbestos and structural wording | ✓ | ✓ | ✓ | |
+| "In short" answer of 2–4 sentences | 3 | 3 | 3 | |
+| Paragraphs of 4 sentences or fewer | ✓ | ✓ | ✓ | One I-64 paragraph split in QA |
+| Title ≤ 60; description 120–160 | 53 / 159 | 44 / 158 | 47 / 160 | |
+| At least 3 contextual inbound links | 3 | 3 | 3 | I-63 from I-34, I-37, I-47; I-64 from I-3, I-18, I-53; I-65 from I-6, I-19, I-59 |
+| Typecheck, lint, build | ✓ | ✓ | ✓ | 128 static pages |
+| Smoke test (all 117 sitemap URLs, clean server) | ✓ | ✓ | ✓ | 0 issues, 0 broken internal links |
+| Mobile at 390 px | ✓ | ✓ | ✓ | No overflow, image loads, no console errors |
+
+### Scorecard (`13` §8)
+
+| # | Criterion | I-63 | I-64 | I-65 |
+| --- | --- | --- | --- | --- |
+| 1 | Accuracy and sourcing | 1 | 2 | 2 |
+| 2 | No invented business claims | 2 | 2 | 2 |
+| 3 | Unique intent | 1 | 1 | 1 |
+| 4 | Answer-first and citable | 2 | 2 | 2 |
+| 5 | First-hand experience | 0 | 0 | 0 |
+| 6 | Structure and readability | 2 | 2 | 2 |
+| 7 | Internal links and CTA | 2 | 2 | 2 |
+| | **Total** | **10** | **11** | **11** |
+
+Watch list (`13` §7) now 25 pages: add I-63 vs I-37 and the strip-out service; I-64 vs I-53 and I-43; I-65 vs I-6 and I-59.
+
+### Post-publish actions (owner)
+
+- [ ] Confirm the 3 URLs return 200 on the live site
+- [ ] `npm run indexnow -- https://dubaidemolitionwaste.com/blog/epoxy-resin-floor-coating-removal https://dubaidemolitionwaste.com/blog/fire-damaged-building-demolition-dubai https://dubaidemolitionwaste.com/blog/clinic-medical-unit-strip-out-dubai`
+- [ ] Search Console → URL Inspection → Request indexing, for each URL
+- [ ] **By 2027-01-04:** re-read the level A sources and update `03` (see 2027-01-01 entry)
+
+---
+
 ## 2027-01-01 · I-60, I-61 and I-62 (new, below the pass mark)
 
 | ID | URL | Image (existing file reused) |

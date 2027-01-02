@@ -37,6 +37,378 @@ export const categories = ['Planning', 'Removal', 'Demolition', 'Construction wa
 // replace each article and set its publish date before launch.
 export const posts: Post[] = [
   {
+    "slug": "clinic-medical-unit-strip-out-dubai",
+    "title": "Stripping out a clinic or medical unit in Dubai",
+    "category": "Planning",
+    "excerpt": "What to plan before a clinic or medical unit in Dubai is stripped out: clearing medical waste and equipment first, medical gases, lead-lined rooms and handback.",
+    "answer": "Before a clinic or medical unit in Dubai is stripped out, the operator must clear everything medical: clinical waste, medicines, equipment and records are not construction waste and are not part of the strip-out. Specialist items, such as medical gas pipework and lead-lined X-ray rooms, need to be decommissioned and removed by suitable specialists. Only then does the normal strip-out begin, following the lease’s handback requirements and any permit that applies.",
+    "image": "/media/svc-stripout.jpg",
+    "imageAlt": "Empty concrete floor with columns and beams carrying the slab above, and a large window at the far end",
+    "publishedAt": "2027-01-02",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "wall-and-partition-demolition",
+      "ceiling-and-false-ceiling-removal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for clinic owners, practice managers and landlords clearing a clinic, dental practice, laboratory or other medical unit, at the end of a lease or before a refit. It covers what must happen before the strip-out and what is different about medical fit-outs. For the strip-out itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+      },
+      {
+        "type": "h2",
+        "text": "What must the operator clear first?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Clinical and medical waste, through the operator’s licensed medical waste arrangements",
+          "Medicines and controlled items",
+          "Medical equipment, including anything that needs specialist disconnection",
+          "Patient records and other confidential material"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "None of this is construction waste, and none of it should be left for the strip-out contractor. Confirm in writing that the unit has been cleared before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Specialist items"
+      },
+      {
+        "type": "p",
+        "text": "Medical fit-outs often contain items that need specialists before any general strip-out:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Medical gas pipework and outlets, which must be decommissioned and made safe",
+          "X-ray and imaging rooms, where walls and doors may be lined with lead that must be removed by suitable specialists and kept apart from ordinary waste",
+          "Specialist water, drainage and ventilation systems"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep specialist and hazardous material separate from construction waste: Dubai Municipality’s [guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf) treat hazardous construction waste separately. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "The lease and the handback"
+      },
+      {
+        "type": "p",
+        "text": "Medical units are often heavily fitted out, with partitions, sinks, special floors and ceilings. The lease says what must be removed, and [Law No. (26) of 2007](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html) asks the tenant to return the property in the condition received, apart from ordinary wear and tear (Article 21), and not to remove improvements unless agreed with the landlord (Article 23). See [office strip-out at lease end](/blog/office-strip-out-lease-end-dubai)."
+      },
+      {
+        "type": "h2",
+        "text": "Permits and the building"
+      },
+      {
+        "type": "p",
+        "text": "For commercial and professional units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)), and Dubai Development Authority areas use DDA’s [fit-out permit](https://dda.gov.ae/en/planning-development/construction/permits-nocs). Building management sets working hours and access, and in a medical building other clinics may still be operating: see [preparing an occupied building for demolition works](/blog/preparing-occupied-building-for-demolition-works). [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers and others during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Clinic strip-out checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Clinical waste, medicines, equipment and records cleared by the operator, confirmed in writing",
+          "Medical gases decommissioned by specialists",
+          "Lead-lined rooms and other specialist items removed by suitable specialists",
+          "Handback scope agreed with the landlord",
+          "Permit and building management approval checked",
+          "Construction waste kept apart from anything hazardous"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For partitions, see [wall and partition demolition](/services/wall-and-partition-demolition). Call or WhatsApp us with the location, the unit size and confirmation that the medical items have been cleared."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in Dubai, Articles 21 and 23 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Construction permits and NOCs (Fit-Out Permit)",
+            "url": "https://dda.gov.ae/en/planning-development/construction/permits-nocs",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fire-damaged-building-demolition-dubai",
+    "title": "Demolishing a fire-damaged building in Dubai",
+    "category": "Demolition",
+    "excerpt": "What happens when a fire-damaged building in Dubai may need demolishing: the engineer’s verdict, safety, permits, insurers, neighbours and hazardous residues.",
+    "answer": "Whether a fire-damaged building in Dubai is repaired or demolished is decided by a structural engineer, not by how it looks: intense heat can weaken concrete and steel in ways that are not visible. If demolition is needed, nobody should enter until the building is declared safe, the demolition still needs a permit, and the method may have to keep workers out of the damaged structure. Involve insurers before anything is removed, and plan protection for neighbours, roads and pavements.",
+    "image": "/media/svc-waste.jpg",
+    "imageAlt": "Sorted piles of broken concrete, blocks and aggregate on a cleared, level site",
+    "publishedAt": "2027-01-02",
+    "relatedServices": [
+      "partial-and-complete-building-demolition",
+      "roof-demolition",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners, landlords and developers whose villa or building has been badly damaged by fire. It covers how the repair-or-demolish decision is made and what is different about demolishing a fire-damaged structure. For an interior that can be saved, see [stripping out after a fire](/blog/strip-out-after-fire-damage). For the work itself, see our [partial and complete building demolition service](/services/partial-and-complete-building-demolition)."
+      },
+      {
+        "type": "h2",
+        "text": "Repair or demolish: who decides?"
+      },
+      {
+        "type": "p",
+        "text": "A structural engineer, after the building has been made safe to inspect. Heat can crack and weaken concrete, damage reinforcement and distort steel, sometimes without obvious signs. The engineer says whether the structure can be repaired, whether part of it must come down, or whether the whole building should be demolished. See also [demolish or renovate your villa?](/blog/demolish-or-renovate-villa-dubai)"
+      },
+      {
+        "type": "h2",
+        "text": "Safety comes first"
+      },
+      {
+        "type": "p",
+        "text": "Nobody should go into a badly fire-damaged building until the fire service or the engineer says it is safe. If the structure is unstable, the demolition method may need to keep people out of it, working from outside and from the top down in a planned sequence. Keep the site fenced and the public away. [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers, passers-by and neighbouring property, and makes the contractor and the supervising engineer jointly liable (Articles 16 and 19)."
+      },
+      {
+        "type": "h2",
+        "text": "Permits and insurers"
+      },
+      {
+        "type": "p",
+        "text": "Demolition still needs a permit from the authority that regulates the plot ([Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html), Articles 3 and 4). For mechanical demolition in Dubai Development Authority areas, the [demolition permit](https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit) asks for a method statement, a study of the impact on neighbouring buildings and utility NOCs (checked December 2026). See the [demolition permit in Dubai](/blog/demolition-permit-dubai)."
+      },
+      {
+        "type": "p",
+        "text": "Insurers usually want to inspect and record the damage before anything is removed. Agree with them, and with the owners’ association or building management in a shared building, before demolition starts."
+      },
+      {
+        "type": "h2",
+        "text": "Neighbours, roads and services"
+      },
+      {
+        "type": "p",
+        "text": "Fire-damaged buildings can shed debris, so protection for neighbouring buildings, pavements and roads matters even more than usual. Every service must be disconnected and made safe: see [disconnecting utilities before demolition](/blog/disconnect-utilities-before-demolition-dubai). The [method statement](/blog/demolition-method-statement-dubai) should explain the sequence and the protection."
+      },
+      {
+        "type": "h2",
+        "text": "Burnt materials and waste"
+      },
+      {
+        "type": "p",
+        "text": "Fire leaves ash, burnt finishes and wet, mixed debris. Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "p",
+        "text": "Other waste goes to facilities designated by Dubai Municipality, with a weight receipt for each trip ([guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf)), and the contractor must clear the debris when the works finish (Local Order No. 3 of 1999, Article 24)."
+      },
+      {
+        "type": "h2",
+        "text": "Fire-damaged building checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Building declared safe to inspect; site fenced",
+          "Structural engineer’s verdict: repair, partial or full demolition",
+          "Insurers and building management involved before removal",
+          "Permit, NOCs and a method statement suited to an unstable structure",
+          "Services disconnected; neighbours, roads and pavements protected",
+          "Hazardous material identified; waste receipts kept"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For multi-storey buildings, see [how a multi-storey building is demolished](/blog/building-demolition-process-dubai). Call or WhatsApp us with the location and the engineer’s findings once the building has been assessed."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Articles 3, 4, 16, 19 and 24 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Development Authority, Demolition Permit",
+            "url": "https://dda.gov.ae/planning-development/construction/permits-nocs/demolition-permit",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "epoxy-resin-floor-coating-removal",
+    "title": "Removing epoxy and resin floor coatings: what to plan",
+    "category": "Removal",
+    "excerpt": "What to plan before an epoxy or resin floor coating comes off: why it bonds so hard, grinding and dust, the slab underneath, contamination and the next finish.",
+    "answer": "Epoxy and resin floor coatings are thin but bond very strongly to the concrete, so they are usually removed by grinding or scarifying the surface rather than being lifted. Plan dust control, because grinding produces fine dust, agree with the next flooring contractor what the slab needs to be like afterwards, and check whether the floor is contaminated with oil or chemicals, as is common in garages, workshops and warehouses. In a shared building, agree noisy-work hours with building management.",
+    "image": "/media/services-header.jpg",
+    "imageAlt": "Open-plan floor stripped back to bare concrete, with columns and overhead cable trays",
+    "publishedAt": "2027-01-02",
+    "relatedServices": [
+      "interior-demolition-and-strip-out",
+      "floor-and-wall-tile-removal",
+      "construction-waste-collection-transportation-disposal"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "This guide is for owners and managers of warehouses, workshops, garages, showrooms and commercial kitchens with epoxy, polyurethane or other resin floors. It covers why these coatings are hard to remove, how removal usually works, and what to plan. For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out), which includes flooring."
+      },
+      {
+        "type": "h2",
+        "text": "Why are resin floors hard to remove?"
+      },
+      {
+        "type": "p",
+        "text": "A resin coating soaks into the surface of the concrete as it cures and bonds to it very strongly. It cannot be peeled or scraped off like vinyl or carpet adhesive. The usual approach is to grind or scarify the top of the slab until the coating has gone."
+      },
+      {
+        "type": "h2",
+        "text": "What does removal involve?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Clear the floor and protect walls, doors and anything that stays",
+          "Check the slab for cracks, joints and fixings in the way",
+          "Grind or scarify the coating off, working with dust extraction",
+          "Clean the slab and check it against what the next finish needs"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Dust and noise"
+      },
+      {
+        "type": "p",
+        "text": "Grinding is loud and produces fine dust that spreads well beyond the floor being worked on. Use extraction, seal the area, and protect stock, equipment and neighbouring units. In a shared building, building management usually limits noisy work to set hours, and occupiers follow the building’s rules ([Law No. (6) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html), Article 6). [Local Order No. (3) of 1999](https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html) deals with the safety of workers and others during construction works (Article 16)."
+      },
+      {
+        "type": "h2",
+        "text": "Contamination and older coatings"
+      },
+      {
+        "type": "p",
+        "text": "Floors in garages, workshops and warehouses may hold oil, fuel or chemical residues, especially at joints and drains. Identify them before grinding, because contaminated material has to be handled separately from ordinary waste. See [warehouse and industrial unit strip-out](/blog/warehouse-industrial-unit-strip-out-dubai)."
+      },
+      {
+        "type": "p",
+        "text": "Dubai Municipality’s guidelines list asbestos-containing construction materials as hazardous construction waste, which needs a hazardous waste transport vehicle permit. If material suspected to contain asbestos is found, work in that area should stop and the material should not be disturbed until a specialist has surveyed it. A specialist then removes it."
+      },
+      {
+        "type": "h2",
+        "text": "What is left underneath?"
+      },
+      {
+        "type": "p",
+        "text": "A roughened concrete surface, sometimes with damage from the old coating or from years of use. Agree with the next flooring contractor what the slab must be: clean and sound for a new coating, or flat and smooth for tiles or vinyl. Repairs and levelling may be needed. For glued floors, see [removing office carpet and vinyl](/blog/office-carpet-vinyl-flooring-removal)."
+      },
+      {
+        "type": "h2",
+        "text": "Approvals and waste"
+      },
+      {
+        "type": "p",
+        "text": "For commercial units larger than 100 square metres, Dubai Municipality requires a decoration works permit ([Administrative Resolution No. (85) of 2019](https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html)). Resin dust and chips are construction waste: keep contaminated material apart and use a carrier that takes it to designated facilities with a weight receipt for each trip ([guidelines](https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf)). See our [construction waste collection service](/services/construction-waste-collection-transportation-disposal)."
+      },
+      {
+        "type": "h2",
+        "text": "Resin floor checklist"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Floor cleared; walls and equipment protected",
+          "Contamination checked before grinding",
+          "Dust extraction and sealing planned",
+          "Noisy-work hours agreed with building management",
+          "Required slab condition agreed with the next contractor",
+          "Permit checked; contaminated waste kept separate"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Call or WhatsApp us with the location, the floor area, the type of coating and photos."
+      },
+      {
+        "type": "p",
+        "text": "This guide is general information, not legal advice. Laws and procedures change, so confirm the current position with your landlord, building management or the relevant authority before work starts."
+      },
+      {
+        "type": "h2",
+        "text": "Sources"
+      },
+      {
+        "type": "sources",
+        "items": [
+          {
+            "label": "Law No. (6) of 2019 Concerning Ownership of Jointly Owned Real Property in Dubai, Article 6 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Law%20No.%20%286%29%20of%202019%20Concerning%20Ownership%20of%20Jointly%20Owned%20Real%20Property%20in%20the%20Emirate%20of%20Dubai.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Local Order No. (3) of 1999 Regulating Construction Works, Article 16 (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/Local%20Order%20No.%20%283%29%20of%201999%20Regulating%20Construction%20Works.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Administrative Resolution No. (85) of 2019 Concerning the Licensing of Decoration Works (Dubai Legislation Portal)",
+            "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2019/Administrative%20Resolution%20No.%20%2885%29%20of%202019.html",
+            "checked": "December 2026"
+          },
+          {
+            "label": "Dubai Municipality, Technical Guidelines on Construction and Demolition Waste Collection and Transportation Services (2024)",
+            "url": "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf",
+            "checked": "December 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "school-nursery-strip-out-holidays",
     "title": "Strip-outs in schools and nurseries during the holidays",
     "category": "Planning",
@@ -434,7 +806,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Decide what is being kept, sold or donated before the strip-out, so it is removed carefully and stored separately."
+        "text": "Decide what is being kept, sold or donated before the strip-out, so it is removed carefully and stored separately. (For medical units, see [stripping out a clinic](/blog/clinic-medical-unit-strip-out-dubai).)"
       },
       {
         "type": "h2",
@@ -1145,7 +1517,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for homeowners, tenants, landlords and facility managers dealing with a fire-damaged apartment, villa, office or shop. It covers what has to happen before the strip-out, and what the strip-out involves. For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
+        "text": "This guide is for homeowners, tenants, landlords and facility managers dealing with a fire-damaged apartment, villa, office or shop (if the whole building may need to come down, see [demolishing a fire-damaged building](/blog/fire-damaged-building-demolition-dubai)). It covers what has to happen before the strip-out, and what the strip-out involves. For the work itself, see our [interior demolition and strip-out service](/services/interior-demolition-and-strip-out)."
       },
       {
         "type": "h2",
@@ -1907,7 +2279,7 @@ export const posts: Post[] = [
           "Envelope: metal cladding and roof sheeting, sometimes older sheeting that needs checking",
           "Services: heavy power supplies, gas, compressed air and process pipework",
           "Contents: mezzanines, racking, cranes and machinery bases",
-          "Contamination: possible oil, fuel or chemical residues in floors, drains and tanks"
+          "Contamination: possible oil, fuel or chemical residues in floors, drains, tanks and [resin floor coatings](/blog/epoxy-resin-floor-coating-removal)"
         ]
       },
       {
@@ -2434,7 +2806,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Before any work, the building should be surveyed: its structure, its services, its neighbours and anything hazardous inside it. Drawings, if they exist, help."
+        "text": "Before any work, the building should be surveyed: its structure, its services, its neighbours and anything hazardous inside it. Drawings, if they exist, help. After a fire, see [demolishing a fire-damaged building](/blog/fire-damaged-building-demolition-dubai)."
       },
       {
         "type": "p",
@@ -3283,7 +3655,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Glued carpet and vinyl leave adhesive on the floor. Whether it must come off depends on the next finish: some new floors can go over a thin, firm residue, others need a clean, smooth surface, which can mean scraping, grinding or a levelling compound. Agree the required condition with the next flooring contractor, or with the landlord for a handback, before you get quotes."
+        "text": "Glued carpet and vinyl leave adhesive on the floor. Whether it must come off depends on the next finish: some new floors can go over a thin, firm residue, others need a clean, smooth surface, which can mean scraping, grinding or a levelling compound (for resin floors, see [removing epoxy and resin floor coatings](/blog/epoxy-resin-floor-coating-removal)). Agree the required condition with the next flooring contractor, or with the landlord for a handback, before you get quotes."
       },
       {
         "type": "h2",
@@ -3703,7 +4075,7 @@ export const posts: Post[] = [
           "Pallet racking and shelving",
           "Machinery, equipment bases and fixed plant",
           "Extra power, compressed air or process services added by the tenant",
-          "Floor markings, coatings and fixings in the slab"
+          "Floor markings, [resin coatings](/blog/epoxy-resin-floor-coating-removal) and fixings in the slab"
         ]
       },
       {
@@ -6164,7 +6536,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If the structure is sound and can take the changes, renovation is usually worth considering. If it needs extensive repair, or cannot take the changes you want, rebuilding may make more sense. See [is that wall load-bearing?](/blog/load-bearing-wall-dubai) for why the engineer’s view matters. If only the roof is failing, see [replacing a damaged concrete roof](/blog/replace-damaged-concrete-roof-dubai)."
+        "text": "If the structure is sound and can take the changes, renovation is usually worth considering. If it needs extensive repair, or cannot take the changes you want, for example after a [fire](/blog/fire-damaged-building-demolition-dubai), rebuilding may make more sense. See [is that wall load-bearing?](/blog/load-bearing-wall-dubai) for why the engineer’s view matters. If only the roof is failing, see [replacing a damaged concrete roof](/blog/replace-damaged-concrete-roof-dubai)."
       },
       {
         "type": "h2",
@@ -6282,7 +6654,7 @@ export const posts: Post[] = [
     "body": [
       {
         "type": "p",
-        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route (for schools, see [holiday strip-outs](/blog/school-nursery-strip-out-holidays)). For shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai); for your own household, see [staying at home during removal work](/blog/staying-at-home-during-renovation-removal-work); for hotels, see [stripping out hotel rooms while the hotel stays open](/blog/hotel-room-strip-out-dubai)."
+        "text": "This guide is for apartment owners, office tenants, and facility and building managers planning removal or demolition work while the rest of the building stays in use. It covers who needs to know, how common areas are protected, dust and noise, neighbours and the debris route (for schools, see [holiday strip-outs](/blog/school-nursery-strip-out-holidays)). For shops in malls, see [mall shop strip-out](/blog/mall-shop-strip-out-dubai); for your own household, see [staying at home during removal work](/blog/staying-at-home-during-renovation-removal-work); for hotels, see [stripping out hotel rooms while the hotel stays open](/blog/hotel-room-strip-out-dubai), and for medical buildings, [stripping out a clinic](/blog/clinic-medical-unit-strip-out-dubai)."
       },
       {
         "type": "p",
@@ -6639,7 +7011,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The lease comes first. Office leases often describe the condition the unit must be returned in, and some include a handback specification or reinstatement clause. Read it, and any fit-out approval you received when you moved in, before planning anything."
+        "text": "The lease comes first. Office leases, and those for [clinics and medical units](/blog/clinic-medical-unit-strip-out-dubai), often describe the condition the unit must be returned in, and some include a handback specification or reinstatement clause. Read it, and any fit-out approval you received when you moved in, before planning anything."
       },
       {
         "type": "p",
